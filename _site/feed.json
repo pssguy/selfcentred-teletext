@@ -2,20 +2,20 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-11-28T23:39:36Z",
+      "fetchedAt": "2026-11-29T07:20:08Z",
       "sections": {
         "top": [
+          {
+            "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+            "desc": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+            "pubDate": "2026-11-29T07:19:21Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
             "desc": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
             "pubDate": "2026-11-28T21:22:56Z",
             "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
-            "desc": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
-            "pubDate": "2026-11-28T21:06:28Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "'No present quite like a book,' says Queen Camilla in open letter to nation",
@@ -24,38 +24,62 @@
             "link": "https://www.bbc.co.uk/news/articles/cqm25dee40zxo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "The Beach Boys co-founder Mike Love dies aged 85",
+            "desc": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
+            "pubDate": "2026-11-29T05:58:50Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Huw Edwards says he sometimes regrets pleading guilty to making indecent images of children",
+            "desc": "The disgraced former newsreader denies his Observer interview is part of a campaign to rehab his image.",
+            "pubDate": "2026-11-29T02:37:22Z",
+            "link": "https://www.bbc.co.uk/news/articles/crp3evzxy71lo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
+            "desc": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
+            "pubDate": "2026-11-29T06:55:43Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
             "desc": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
             "pubDate": "2026-11-28T16:18:15Z",
             "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Argentina's bid to stop Falklands oil drilling rejected",
-            "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-            "pubDate": "2026-11-28T18:01:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
-            "desc": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
-            "pubDate": "2026-11-28T16:53:20Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'I don't know what I'd do without it': Is this the end for Poundland?",
-            "desc": "With baskets loaded full of bargains, shoppers at the much-loved chain tell the BBC the high street doesn't need more empty shops.",
-            "pubDate": "2026-11-28T01:12:28Z",
-            "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-            "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-            "pubDate": "2026-11-28T10:34:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
+            "title": "Coming off the pill: Why it's no longer the automatic choice when it comes to contraception",
+            "desc": "The proportion of young women taking the pill has dropped over the past decade - and experts say the reasons are complex.",
+            "pubDate": "2026-11-29T00:06:11Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm98x7ky84g7o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
+            "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
+            "desc": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
+            "pubDate": "2026-11-29T07:19:21Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'They just kept killing': Ex-president's murder trial to re-open memories of violent drug war",
+            "desc": "It offers thousands of victims of Rodrigo Duterte's anti-drug campaign the accountability denied since the killings began.",
+            "pubDate": "2026-11-28T23:14:55Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqlym41jnezgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+            "desc": "But the ruling DPP, a party which Beijing views as separatists, won in other areas considered strongholds for the opposition.",
+            "pubDate": "2026-11-29T02:17:31Z",
+            "link": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Google halts 'illegal construction' of Belgian AI data centre",
+            "desc": "The legal row comes as global backlash against data centres grows over environmental concerns.",
+            "pubDate": "2026-11-29T02:28:05Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9m2jz4vnmreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Argentina's bid to stop Falklands oil drilling rejected",
             "desc": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
             "pubDate": "2026-11-28T18:01:05Z",
@@ -68,40 +92,16 @@
             "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+            "desc": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+            "pubDate": "2026-11-28T19:54:16Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
             "desc": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
             "pubDate": "2026-11-28T10:34:58Z",
             "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
-            "desc": "The ChatGPT-maker alleges that tech giant Apple stole trade secrets through a former employee.",
-            "pubDate": "2026-11-28T11:35:34Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-            "desc": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-            "pubDate": "2026-11-28T14:10:01Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Australian wrestler Bronson Reed dies aged 38, WWE says",
-            "desc": "Tributes have flooded in for the 38-year-old Australian who is survived by his pregnant wife, Paige, their daughter.",
-            "pubDate": "2026-11-28T07:31:14Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Spanish PM and rivals rally supporters in final pitch for votes",
-            "desc": "Prime Minister Pedro Sánchez wants to defy the polls, and his main rivals accuse him of not telling the truth and of \"betrayal\".",
-            "pubDate": "2026-11-27T21:55:53Z",
-            "link": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Eight killed in Peruvian military helicopter crash",
-            "desc": "The pilot was the sole survivor of the crash during a rescue mission in a remote area known for drug trafficking.",
-            "pubDate": "2026-11-28T04:19:16Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwp9d85mlp88o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
@@ -218,16 +218,10 @@
             "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
-            "desc": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.",
-            "pubDate": "2026-11-28T17:04:43Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Difficult to be positive after Brentford loss - Pochettino",
-            "desc": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
-            "pubDate": "2026-11-28T17:42:12Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss"
+            "title": "Arsenal v Man City: The title showdown that probably doesn't matter",
+            "desc": "Arsenal and Manchester City face each other in a title showdown which may end up being meaningless.",
+            "pubDate": "2026-11-29T06:25:57Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ck9q8yj9893do?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "England's inability to switch attack tracks exposed by savvy All Blacks",
@@ -236,36 +230,72 @@
             "link": "https://www.bbc.co.uk/sport/rugby-union/articles/crq8le31gj98o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Derby day arrives as Liverpool find belief again with Iraola",
+            "desc": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
+            "pubDate": "2026-11-29T06:08:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Russell beats champion Antonelli to Qatar pole",
             "desc": "George Russell leads Kimi Antonelli to a one-two as Mercedes dominated qualifying at the Qatar Grand Prix.",
             "pubDate": "2026-11-28T19:17:57Z",
             "link": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Watch Saturday's Scottish Premiership highlights",
-            "desc": "Watch highlights of Saturday's Scottish Premiership games as Rangers go top by beating Falkirk, St Johnstone fire seven past Dundee United, while there are wins for Aberdeen, Kilmarnock and Motherwell.",
-            "pubDate": "2026-11-28T22:28:25Z",
-            "link": "https://www.bbc.co.uk/sport/videos/cq0k6ndr73zko?at_medium=RSS&at_campaign=rss"
+            "title": "Why counter-attacks will be crucial for Man City against Arsenal - Pulis",
+            "desc": "BBC Sport columnist Tony Pulis explains what Arsenal and Manchester City do without the ball could decide Sunday's clash of the Premier League giants.",
+            "pubDate": "2026-11-29T06:51:26Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c60md827w38mo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "New Zealand v India - second Test scorecard",
-            "desc": "Latest scorecard from the second Test between New Zealand and India in Christchurch.",
-            "pubDate": "2026-11-26T00:00:00Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-242119?at_medium=RSS&at_campaign=rss"
+            "title": "Difficult to be positive after Brentford loss - Pochettino",
+            "desc": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.",
+            "pubDate": "2026-11-28T17:42:12Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-11-28T23:39:37Z",
+      "fetchedAt": "2026-11-29T07:20:09Z",
       "sections": {
         "top": [
           {
-            "title": "Danielle Smith warns of party fracture in speech to UCP received by cheers and boos",
+            "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
             "desc": "",
             "pubDate": "2026-11-28T11:49:43Z",
             "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss"
+          },
+          {
+            "title": "The Beach Boys' Mike Love dead at 85",
+            "desc": "Mike Love, the charismatic, sometimes cantankerous frontman of the Beach Boys, who sang some of their biggest hits and was the one constant in the group's touring lineup for more than six decades, has died. He was 85.",
+            "pubDate": "2026-11-28T23:50:16Z",
+            "link": "https://www.cbc.ca/news/entertainment/mike-love-the-beach-boys-dead-9.7440817?cmp=rss"
+          },
+          {
+            "title": "U.S. says no rise in local water contamination after army blows up lead azide stockpile",
+            "desc": "Initial laboratory results indicate the controlled detonation of nearly five tonnes of dangerous lead azide in southeastern Iowa has not caused a rise in the heavy metal in the bodies of water that supply drinking water to the area, the U.S. environmental agency said Saturday.",
+            "pubDate": "2026-11-28T21:35:16Z",
+            "link": "https://www.cbc.ca/news/world/iowa-army-lead-detonation-9.7440782?cmp=rss"
+          },
+          {
+            "title": "TikTok has hundreds of videos giving advice about autism. This Ontario student fact-checked 200 of them",
+            "desc": "With social media playing a big role in how people get information, a University of Waterloo student says it's important to fact-check the content you're watching. That's why Imogen Sloss analyzed 200 autism videos on TikTok to help families make informed decisions around the advice they receive online.",
+            "pubDate": "2026-11-28T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/tiktok-has-hundreds-of-videos-giving-advice-about-autism-this-waterloo-student-fact-checked-200-of-them-9.7437129?cmp=rss"
+          },
+          {
+            "title": "Melania Trump says she helped another group of children return to Ukraine. The reality is more complicated",
+            "desc": "Nine children and a 29-year-old woman with disabilites returned to Ukraine on Friday via Belarus, part of a reunification mission to unite families separated by Russia's war with Ukraine.",
+            "pubDate": "2026-11-28T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/ukraine-russia-children-return-9.7438984?cmp=rss"
+          },
+          {
+            "title": "Canada is spending billions on defence. But is it getting ready for war?",
+            "desc": "As NATO commanders warn of a growing risk of military confrontation with Russia, Canada is wrestling with budget restraint, shrinking its full-time army reserve workforce and reshaping military procurement around economic ambitions. Despite historic promises of defence spending, an uncomfortable question hangs over the Carney government: Is Canada preparing for war?",
+            "pubDate": "2026-11-28T04:00:00Z",
+            "link": "https://www.cbc.ca/news/politics/defence-canada-nato-europe-war-russia-9.7439845?cmp=rss"
           },
           {
             "title": "Quebec premier slams Kinew's description of secularism law as 'legislative racism'",
@@ -278,36 +308,6 @@
             "desc": "Israeli Prime ‌Minister Benjamin Netanyahu said on Saturday he would be willing to temporarily relinquish power in a unity government led first by Gadi Eisenkot, the latest sign that the former ​military chief may be close to forming ​an opposition-backed coalition intent on ousting Netanyahu.",
             "pubDate": "2026-11-28T17:40:46Z",
             "link": "https://www.cbc.ca/news/world/netanyahu-eisenkot-israel-unity-government-9.7440662?cmp=rss"
-          },
-          {
-            "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
-            "desc": "After 52 weeks, Marilyn Chicksi was the final winner in the Peel River Music Festival's Chase the Ace fundraiser, one that became what organizers say may be the biggest pot ever seen in the N.W.T.",
-            "pubDate": "2026-11-28T17:02:27Z",
-            "link": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595?cmp=rss"
-          },
-          {
-            "title": "World Aquatics moving 2 World Cup events out of Canada over stance on Russia, Belarus in international sports",
-            "desc": "The world governing body for aquatic sports has decided to move a pair of events out of Canada due to the federal government's stance that Russian and Belarusian athletes can't enter the country unless they compete as neutral athletes.",
-            "pubDate": "2026-11-28T10:17:12Z",
-            "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213?cmp=rss"
-          },
-          {
-            "title": "Did that tip seem steep? The math might have included the tax",
-            "desc": "You've heard of \"tipflation\" and \"tip creep.\" But what may not be clear when you're prompted to tip your barista, hairdresser or even your mechanic is that you're often tipping on the total — tax included.",
-            "pubDate": "2026-11-28T04:00:00Z",
-            "link": "https://www.cbc.ca/radio/costofliving/tipping-on-tax-9.7430587?cmp=rss"
-          },
-          {
-            "title": "Montréal Carabins beat Western with last-second field goal to repeat as Vanier Cup champions",
-            "desc": "Étienne Jacques kicked a 36-yard field goal with 1.6 seconds left on the clock for the Montréal Carabins in a 19-16 win over the Western Mustangs in Saturday's Vanier Cup.",
-            "pubDate": "2026-11-28T18:00:18Z",
-            "link": "https://www.cbc.ca/sports/football/2026-vanier-cup-recap-carabins-mustangs-9.7440675?cmp=rss"
-          },
-          {
-            "title": "Hundreds gather in Montreal to demand end to oath to King in Quebec's National Assembly",
-            "desc": "The Quebec Court of Appeal will rule on Monday on whether legislators can begin their session as planned without swearing the oath. The Parti Québécois government has appealed a lower court ruling that suspended the law which made the oath optional for MNAs.",
-            "pubDate": "2026-11-28T17:30:34Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/protest-quebec-oath-to-the-king-9.7440509?cmp=rss"
           }
         ],
         "world": [
@@ -362,16 +362,16 @@
         ],
         "canada": [
           {
-            "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
-            "desc": "The so-called \"unity\" slate of candidates swept all eight open board seats for the United Conservative Party Saturday, delivering on Alberta Premier Danielle Smith's call for the party to put bygones aside earlier in the day.",
-            "pubDate": "2026-11-28T13:24:34Z",
-            "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss"
-          },
-          {
             "title": "Quebec premier slams Kinew's description of secularism law as 'legislative racism'",
             "desc": "",
             "pubDate": "2026-11-27T05:48:20Z",
             "link": "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421?cmp=rss"
+          },
+          {
+            "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
+            "desc": "The so-called \"unity\" slate of candidates swept all eight open board seats for the United Conservative Party Saturday, delivering on Alberta Premier Danielle Smith's call for the party to put bygones aside earlier in the day.",
+            "pubDate": "2026-11-28T13:24:34Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss"
           },
           {
             "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
@@ -404,10 +404,10 @@
             "link": "https://www.cbc.ca/news/canada/montreal/inuit-midwives-kuujjuaq-nunavik-labour-services-maternity-9.7437876?cmp=rss"
           },
           {
-            "title": "14 B.C. premiers have now signed this one-of-a-kind $1 bill since 1971",
-            "desc": "Every time Earl Brown has met a B.C. premier, he's had them sign the same one-dollar bill. It was first signed by W.A.C. Bennett in 1971, and this week, he added Lorne Doerkson's signature to his collection.",
-            "pubDate": "2026-11-28T09:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/lorne-doerkson-bc-premiers-buck-signature-9.7434884?cmp=rss"
+            "title": "Adrian Morejon agrees to 5-year, $115M US deal with Blue Jays, record for reliever: reports",
+            "desc": "Adrian Morejon agreed to a $115 million US, five-year contract with the Toronto Blue Jays, a person familiar with the negotiations told The Associated Press on Saturday, a record contract for a relief pitcher.",
+            "pubDate": "2026-11-28T19:26:38Z",
+            "link": "https://www.cbc.ca/sports/baseball/mlb/adrian-morejon-blue-jays-record-contract-9.7440741?cmp=rss"
           }
         ],
         "bc": [
@@ -462,52 +462,52 @@
         ],
         "local": [
           {
-            "title": "Reports: Blue Jays agree to record deal with left-handed reliever Adrian Morejon",
-            "desc": "TORONTO — The Toronto Blue Jays and free-agent left-handed reliever Adrian Morejon agreed to a five-year contract Saturday, according to multiple reports.  Both The Associated Press and MLB.",
-            "pubDate": "2026-11-28T23:32:56Z",
-            "link": "https://www.nsnews.com/national-sports/reports-blue-jays-agree-to-record-deal-with-left-handed-reliever-adrian-morejon-13071206"
+            "title": "Karlsson has hat trick, moves to No. 2 in Vegas career scoring as Golden Knights beat Canadiens",
+            "desc": "LAS VEGAS (AP) — William Karlsson scored three goals to move into second place on Vegas’ career points list, helping the Golden Knights beat the Montreal Canadiens 6-2 on Saturday.",
+            "pubDate": "2026-11-29T06:40:18Z",
+            "link": "https://www.nsnews.com/national-sports/karlsson-has-hat-trick-moves-to-no-2-in-vegas-career-scoring-as-golden-knights-beat-canadiens-13071550"
           },
           {
-            "title": "Matvei Michkov returns to Philadelphia Flyers' lineup after mystery benching",
-            "desc": "PHILADELPHIA (AP) — Flyers leading scorer Matvei Michkov was back in Philadelphia's lineup for Saturday's game against the New York Islanders after  being scratched from Friday’s 5-2 win  over Vancouver because of what the team described as an intern",
-            "pubDate": "2026-11-28T23:07:47Z",
-            "link": "https://www.nsnews.com/national-sports/matvei-michkov-returns-to-philadelphia-flyers-lineup-after-mystery-benching-13071289"
+            "title": "Draisaitl scores in overtime to lift Oilers to 3-2 win over Kraken",
+            "desc": "SEATTLE (AP) — Leon Draisaitl  scored 10 seconds into overtime  and the Edmonton Oilers overcame a two-goal, third-period deficit to beat the Seattle Kraken 3-2 on Saturday night and snap a five-game losing streak.",
+            "pubDate": "2026-11-29T06:34:12Z",
+            "link": "https://www.nsnews.com/national-sports/draisaitl-scores-in-overtime-to-lift-oilers-to-3-2-win-over-kraken-13071592"
           },
           {
-            "title": "US shoppers spent billions on Black Friday while seeking wide-ranging deals",
-            "desc": "U.S. consumers spent a record high amount online  on Black Friday , and fewer people shopped in person on the single busiest day for brick-and-mortar stores, according to preliminary figures released Saturday.",
-            "pubDate": "2026-11-28T22:34:32Z",
-            "link": "https://www.nsnews.com/the-mix/us-shoppers-spent-billions-on-black-friday-while-seeking-wide-ranging-deals-13071205"
+            "title": "Mike Love, Beach Boys co-founder who sang lead on 'California Girls' and other hits, dies at 85",
+            "desc": "Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s longtime frontman on stage, has died. He was 85.",
+            "pubDate": "2026-11-29T06:14:51Z",
+            "link": "https://www.nsnews.com/the-mix/mike-love-beach-boys-co-founder-who-sang-lead-on-california-girls-and-other-hits-dies-at-85-13071591"
           },
           {
-            "title": "Montreal Carabins repeat as Vanier Cup champions, beat Western 19-16",
-            "desc": "QUÉBEC — Étienne Jacques kicked a 36-yard field goal with 1.6 seconds left on the clock for the Montreal Carabins in a 19-16 win over the Western Mustangs in Saturday's Vanier Cup.",
-            "pubDate": "2026-11-28T22:21:53Z",
-            "link": "https://www.nsnews.com/national-sports/montreal-carabins-repeat-as-vanier-cup-champions-beat-western-19-16-13071035"
+            "title": "Scores and sports schedule for Saturday, Nov. 28, 2026",
+            "desc": "Saturday's Scoreboard    NHL   Edmonton 3 Seattle 2  Pittsburgh 3 Toronto 2 (OT)  Vegas 6 Montreal 2  New Jersey 2 Winnipeg 1  N.Y. Rangers 1 Calgary 0  Carolina 3 Ottawa 2  Tampa Bay 2 Florida 1  Nashville 3 Detroit 2  Washington 4 St.",
+            "pubDate": "2026-11-29T06:10:47Z",
+            "link": "https://www.nsnews.com/national-sports/scores-and-sports-schedule-for-saturday-nov-28-2026-13071593"
           },
           {
-            "title": "PWHL's Vancouver Goldeneyes sign defenders Knowles, Messier to one-year contracts",
-            "desc": "VANCOUVER — The Vancouver Goldeneyes have signed defenders Olivia Knowles and Ashley Messier to one-year contracts.  Vancouver selected Messier in the sixth round (61st overall) in this year's PWHL draft.",
-            "pubDate": "2026-11-28T21:40:33Z",
-            "link": "https://www.nsnews.com/national-sports/pwhls-vancouver-goldeneyes-sign-defenders-knowles-messier-to-one-year-contracts-13071173"
+            "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
+            "desc": "Mike Love , a founding member of the  Beach Boys  who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls,” and was the group’s longtime frontman on stage, has died. He was 85.",
+            "pubDate": "2026-11-29T05:17:49Z",
+            "link": "https://www.nsnews.com/the-mix/mike-love-co-founder-of-beach-boys-and-lead-singer-of-california-girls-has-died-at-85-13071549"
           },
           {
-            "title": "'Space vegan poutine': Gravy-soaked fries set to launch to space for Joshua Kutryk",
-            "desc": "It wasn't cooked the way Canadians typically make it.  But the poutine that's set to launch into space for astronaut Joshua Kutryk on Sunday will surely taste like the classic Canadian dish, says the Quebec-based chef who prepared it.",
-            "pubDate": "2026-11-28T21:34:13Z",
-            "link": "https://www.nsnews.com/the-mix/space-vegan-poutine-gravy-soaked-fries-set-to-launch-to-space-for-joshua-kutryk-13071121"
+            "title": "Hendrix Lapierre scores in OT as Penguins rally to beat Maple Leafs 3-2",
+            "desc": "PITTSBURGH (AP) — Hendrix Lapierre scored with 1:25 left in overtime and the Pittsburgh Penguins rallied to beat the Toronto Maple Leafs 3-2 on Saturday night.",
+            "pubDate": "2026-11-29T03:11:26Z",
+            "link": "https://www.nsnews.com/national-sports/hendrix-lapierre-scores-in-ot-as-penguins-rally-to-beat-maple-leafs-3-2-13071481"
           },
           {
-            "title": "'Space vegan poutine': Gravy-soaked fries set to launch to space for Joshua Kutryk",
-            "desc": "It wasn't cooked the way Canadians typically make it.  But the poutine that's set to launch into space for astronaut Joshua Kutryk on Sunday will surely taste like the classic Canadian dish, says the Quebec-based chef who prepared it.",
-            "pubDate": "2026-11-28T21:34:13Z",
-            "link": "https://www.nsnews.com/national-news/space-vegan-poutine-gravy-soaked-fries-set-to-launch-to-space-for-joshua-kutryk-13071150"
+            "title": "Laba's goal, Korpisalo's 30 saves power Rangers to 1-0 win over Flames",
+            "desc": "NEW YORK (AP) — Noah Laba scored his first goal of the season early in the third period and Joonas Korpisalo made 30 saves as the New York Rangers beat the Calgary Flames 1-0 on Saturday night.",
+            "pubDate": "2026-11-29T03:04:59Z",
+            "link": "https://www.nsnews.com/national-sports/labas-goal-korpisalos-30-saves-power-rangers-to-1-0-win-over-flames-13071459"
           },
           {
-            "title": "Canadian women's soccer team clinches spots in 2027 World Cup, 2028 Olympic Games",
-            "desc": "Moments after clinching spots in two of soccer's biggest showcases, the head coach of Canada's women's soccer team was already looking ahead.",
-            "pubDate": "2026-11-28T21:23:01Z",
-            "link": "https://www.nsnews.com/national-sports/canadian-womens-soccer-team-clinches-spots-in-2027-world-cup-2028-olympic-games-13070996"
+            "title": "Aho's early goal sparks Hurricanes past Senators 3-2",
+            "desc": "RALEIGH, N.C. (AP) — Sebastian Aho opened the scoring with a goal on the first shift and the Carolina Hurricanes held on to beat the Ottawa Senators 3-2 to win their fourth game in a row on Saturday night.",
+            "pubDate": "2026-11-29T03:01:39Z",
+            "link": "https://www.nsnews.com/national-sports/ahos-early-goal-sparks-hurricanes-past-senators-3-2-13071460"
           }
         ]
       },
