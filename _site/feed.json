@@ -2,20 +2,26 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-11-29T17:46:10Z",
+      "fetchedAt": "2026-11-30T00:07:34Z",
       "sections": {
         "top": [
+          {
+            "title": "DWP deploys extra staff with services still offline after cyber attack",
+            "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+            "pubDate": "2026-11-29T22:13:56Z",
+            "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+            "desc": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+            "pubDate": "2026-11-29T20:01:22Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Man charged with 16-year-old girl's murder",
             "desc": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
             "pubDate": "2026-11-29T16:20:02Z",
             "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-            "desc": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-            "pubDate": "2026-11-29T16:05:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
@@ -30,28 +36,22 @@
             "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "No10 shelves immediate plans to strip Lord Mandelson of his peerage",
-            "desc": "The move comes despite a pledge from ex-prime minister Sir Keir Starmer to strip the peer of his title",
-            "pubDate": "2026-11-29T15:50:48Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
+            "title": "Arsenal not at their best - but do they have realistic title rivals?",
+            "desc": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+            "pubDate": "2026-11-29T20:30:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Israeli leadership rivals discuss differences but no more talks planned, reports say",
-            "desc": "Caretaker PM Benjamin Netanyahu and opposition leader Gadi Eisenkot had sought to bridge the \"substantial differences\" between them.",
-            "pubDate": "2026-11-29T14:47:03Z",
-            "link": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+            "title": "Harry Styles fan injured after falling from balcony at concert",
+            "desc": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+            "pubDate": "2026-11-29T21:00:57Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Actor and comedian Rosie O'Donnell 'in shock' after Russell Brand guilty verdict",
-            "desc": "The actor and comedian Rosie O’Donnell has told the BBC that she was “in shock” when she heard the Russell Brand verdict.",
-            "pubDate": "2026-11-29T06:56:11Z",
-            "link": "https://www.bbc.co.uk/news/videos/c6vg2rjz7050o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Switzerland votes to ease strict arms export rules",
-            "desc": "The move will allow arms sales to 36 Western countries even if they are at war, but opponents warn it threatens the country's neutrality.",
-            "pubDate": "2026-11-29T14:09:46Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm93r0zgwnreo?at_medium=RSS&at_campaign=rss"
+            "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+            "desc": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+            "pubDate": "2026-11-29T21:25:49Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
@@ -86,25 +86,31 @@
             "link": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Harry Styles fan injured after falling from balcony at concert",
+            "desc": "Audience members watched on in horror as the woman lost her balance while posing for a photo after the show in Melbourne.",
+            "pubDate": "2026-11-29T21:00:57Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6174pld80rko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Houthis say they targeted Saudi gas facilities and port of Jeddah",
+            "desc": "The attack comes as Saudi-led coalition forces say they targeted the Yemeni port of Ras Isa, controlled by the Houthis.",
+            "pubDate": "2026-11-29T21:25:49Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "The Beach Boys co-founder Mike Love dies aged 85",
             "desc": "He was known for the American band's hits including California Girls, Good Vibrations and I Get Around.",
             "pubDate": "2026-11-29T10:50:34Z",
             "link": "https://www.bbc.co.uk/news/articles/cw0k6n23453jo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Los Angeles hit by magnitude 5.0 earthquake and multiple aftershocks",
-            "desc": "Windows at Los Angeles International Airport (LAX) were shattered, while some stores and residents have reported damage.",
-            "pubDate": "2026-11-29T02:00:28Z",
-            "link": "https://www.bbc.co.uk/news/articles/cr8684v6p73wo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Bondi Beach shooting hero awarded top bravery honour in Australia",
-            "desc": "Ahmed al Ahmed tackled and disarmed one of the gunmen during the Bondi Beach shooting in Sydney last December.",
-            "pubDate": "2026-11-29T05:44:25Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmge320wven1o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "DWP deploys extra staff with services still offline after cyber attack",
+            "desc": "Claimants should call the government helpline if their payments are late or they are concerned about the attack.",
+            "pubDate": "2026-11-29T22:13:56Z",
+            "link": "https://www.bbc.co.uk/news/articles/cxvg275y9de8o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Education secretary says curriculum shake-up will help teenagers 'find their passion'",
             "desc": "The revamp means teenagers can choose creative or technical options and drop some humanities subjects.",
@@ -112,16 +118,16 @@
             "link": "https://www.bbc.co.uk/news/articles/ckp80j72nry5o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Huw Edwards documentary does him few favours - and leaves questions for Channel 4",
+            "desc": "The BBC's media editor Katie Razzall questions the public interest in the documentary about the disgraced former presenter.",
+            "pubDate": "2026-11-29T20:01:22Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqy7re6378k8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Man charged with 16-year-old girl's murder",
             "desc": "Milon Matubber is due before magistrates over the death of the teenager at a house in east London.",
             "pubDate": "2026-11-29T16:20:02Z",
             "link": "https://www.bbc.co.uk/news/articles/cw7v21gpmer4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Channel 4 hit with fresh criticism ahead of Huw Edwards documentary",
-            "desc": "The decision to broadcast Huw Edwards - Guilty is 'deeply disappointing' the education secretary says.",
-            "pubDate": "2026-11-29T16:05:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw62pqpzz2vzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Catherine wipes away tears listening to her children's messages during mountain challenge",
@@ -136,25 +142,31 @@
             "link": "https://www.bbc.co.uk/news/articles/cmqj5envp778o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Scottish health watchdog reviewing death certificates at scandal-hit hospital",
-            "desc": "It comes after the watchdog said the incorrect cause of death was recorded for a patient who died during surgery.",
-            "pubDate": "2026-11-29T15:08:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmvg2qy03xn2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "The backlash over 'fake' assistance dogs",
             "desc": "More people are using medical assistance dogs - but it's creating tensions",
             "pubDate": "2026-11-29T00:42:38Z",
             "link": "https://www.bbc.co.uk/news/articles/ck1l0e2rdyd1o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "More than 150,000 civil servants still chasing pensions a year after admin switch",
-            "desc": "Adele Dolby, from Bradford, is among thousands still waiting to receive their civil service pension.",
-            "pubDate": "2026-11-29T07:16:34Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvlyj6ljk4y2o?at_medium=RSS&at_campaign=rss"
+            "title": "Reform UK council leader voted out by own party",
+            "desc": "The vote comes two days after Norfolk County Council suspended its £215,000-a-year chief executive.",
+            "pubDate": "2026-11-29T21:11:11Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6y97n9ypqzzo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
+          {
+            "title": "Graduates from poor backgrounds earn thousands less over their careers, think tank says",
+            "desc": "Less privileged graduates face a 13% pay penalty ten years after leaving university, the Resolution Foundation has found.",
+            "pubDate": "2026-11-30T00:02:13Z",
+            "link": "https://www.bbc.co.uk/news/articles/crgqx4dl0xqvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "What's a tax code? And why you should check yours",
+            "desc": "Millions of people will receive their tax code digitally rather than through the post from February.",
+            "pubDate": "2026-11-30T00:01:31Z",
+            "link": "https://www.bbc.co.uk/news/articles/cjy5xpn0n9pko?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Harsh winter in Europe could drive energy prices 'even higher', agency boss warns",
             "desc": "The International Energy Agency's Dr Fatih Birol say it is \"impossible\" to imagine the energy system will return to how it was pre-war.",
@@ -162,10 +174,22 @@
             "link": "https://www.bbc.co.uk/news/articles/cm3vgznnkdqdo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "'I don't know what I'd do without it': Why shoppers and staff fear losing Poundland",
+            "desc": "With baskets loaded full of bargains, fans of the much-loved chain tell the BBC the high street doesn't need more empty shops.",
+            "pubDate": "2026-11-28T01:12:28Z",
+            "link": "https://www.bbc.co.uk/news/articles/c65y1l9j7j9ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
             "desc": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
             "pubDate": "2026-11-26T19:55:58Z",
             "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Why is there a shortage of 'wizard' elevator mechanics?",
+            "desc": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
+            "pubDate": "2026-11-27T00:02:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "From £250 job to £9,000 bill: Inside the rogue trader networks scamming customers at scale",
@@ -178,95 +202,65 @@
             "desc": "Details of the contribution towards EU running costs have been revealed in new legal documents.",
             "pubDate": "2026-11-26T23:17:12Z",
             "link": "https://www.bbc.co.uk/news/articles/ck2057x387ego?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Asia made a big AI bet on Nvidia. What happens now? ",
-            "desc": "Asian stocks have been on a rollercoaster ride after Jensen Huang's shock return as Nvidia CEO.",
-            "pubDate": "2026-11-26T23:08:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqevr4lnd1nxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Why is there a shortage of 'wizard' elevator mechanics?",
-            "desc": "The pay is good and there's lots of work, so what's behind the shortage of elevator mechanics?",
-            "pubDate": "2026-11-27T00:02:19Z",
-            "link": "https://www.bbc.co.uk/news/articles/c52e8k19y94mo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Why solo dining is a rising self-care trend",
-            "desc": "Catherine Smith says she finds solo dining empowering - but would you book a table for one?",
-            "pubDate": "2026-11-29T14:37:52Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw8dv11dp2yeo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Simon Jack: Is Poundland's US owner to blame for its collapse?",
-            "desc": "Poundland's management and MPs blame the retailer's owners, Gordon Brothers, but the US firm says without them the chain would have collapsed last year.",
-            "pubDate": "2026-11-26T13:40:46Z",
-            "link": "https://www.bbc.co.uk/news/articles/c62klzxvyzyqo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "sport": [
           {
-            "title": "How fast-moving Crocombe slowed it down to seal series win",
-            "desc": "Henry Crocombe is living a year on fast-forward and by helping England seal a series win over Australia he showed he can take another day in his stride.",
-            "pubDate": "2026-11-29T15:45:13Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cq70212p6rxeo?at_medium=RSS&at_campaign=rss"
+            "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+            "desc": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+            "pubDate": "2026-11-29T20:44:18Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Insipid Scotland mauled by Argentina in Nations Championship closer",
-            "desc": "Gregor Townsend's side are well beaten at Twickenham as Scotland slump to dismal defeat inflicted by Argentina.",
-            "pubDate": "2026-11-29T15:27:23Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw4gn5n5jk11o?at_medium=RSS&at_campaign=rss"
+            "title": "Arsenal not at their best - but do they have realistic title rivals?",
+            "desc": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
+            "pubDate": "2026-11-29T20:30:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Wasteful, ill-disciplined Sunderland are own worst enemies",
-            "desc": "It never rains but it pours for Sunderland – and that's not just a comment on winter in the north east of England.",
-            "pubDate": "2026-11-29T17:33:55Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6894d909gn3o?at_medium=RSS&at_campaign=rss"
+            "title": "Arsenal and Man City play out controversy-filled draw",
+            "desc": "Jurrien Timber grabs a late equaliser for Arsenal as they share the spoils with Man City in match featuring VAR involvement in several key decisions.",
+            "pubDate": "2026-11-29T20:00:10Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cwlym43dxnj7o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Dewsbury-Hall is Everton's jewel - but will he ever play for England?",
-            "desc": "Kiernan Dewsbury-Hall was Everton's shining light again but will make an appearance for England?",
-            "pubDate": "2026-11-29T15:43:50Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2r22dpg1o?at_medium=RSS&at_campaign=rss"
+            "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+            "desc": "Fate, destiny - whatever you want to call it - intervened again for George Russell just when it looked like things might finally go this way at a grand prix.",
+            "pubDate": "2026-11-29T21:39:57Z",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Who had a game to forget? - player ratings for Everton v Liverpool",
-            "desc": "How Everton and Liverpool's players rated in their Premier League match",
-            "pubDate": "2026-11-29T13:53:50Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cv62pzkpdklgo?at_medium=RSS&at_campaign=rss"
+            "title": "France beat Springboks to win Nations Championship in all-time classic",
+            "desc": "France beat South Africa in an all-time classic to claim the inaugural Nations Championship title at Twickenham.",
+            "pubDate": "2026-11-29T19:20:51Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6zxvkg8zxggo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Police at Man Utd training ground over fan protest",
-            "desc": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
-            "pubDate": "2026-11-29T14:59:24Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss"
+            "title": "Has Scotland got another three-team title race on its hands?",
+            "desc": "Heart of Midlothian's 3-1 win over reigning champions Celtic leaves Rangers top of the Scottish Premiership, so do we have a three-team title race for a second year running?",
+            "pubDate": "2026-11-29T23:16:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6y490y2j0vjo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
-            "desc": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
-            "pubDate": "2026-11-28T19:36:59Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+            "title": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
+            "desc": "Italy extend their extraordinary recent Davis Cup dominance by beating Carlos Alcaraz's Spain in a deciding doubles match to win a fourth successive title.",
+            "pubDate": "2026-11-29T23:53:23Z",
+            "link": "https://www.bbc.co.uk/sport/tennis/articles/c6174941dke1o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'100% sure there was contact' - Bellingham denies diving",
-            "desc": "Jude Bellingham denies diving after he was sent off during Real Madrid's 2-1 defeat by Alaves in La Liga on Saturday.",
-            "pubDate": "2026-11-29T15:11:52Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqx2xrx3ex90o?at_medium=RSS&at_campaign=rss"
+            "title": "Maddison stars in Spurs victory over 10-man Sunderland",
+            "desc": "James Maddison scores twice, including a goal directly from a corner, as Spurs defeat a struggling Sunderland were down to10 men for much of the game following Thomas Meunier's straight red card.",
+            "pubDate": "2026-11-29T20:00:07Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cmn0d262047zo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-11-29T17:46:11Z",
+      "fetchedAt": "2026-11-30T00:07:34Z",
       "sections": {
         "top": [
-          {
-            "title": "Hot with younger investors, ETF industry nears $1T in net assets in Canada",
-            "desc": "",
-            "pubDate": "2026-11-09T08:48:50Z",
-            "link": "https://www.cbc.ca/news/business/etfs-1trillion-canada-young-investors-9.7439258?cmp=rss"
-          },
           {
             "title": "The European city 'on the edge of the free world' seals its gates to Russia",
             "desc": "",
@@ -274,10 +268,28 @@
             "link": "https://www.cbc.ca/news/world/estonia-russia-border-closing-9.7438481?cmp=rss"
           },
           {
-            "title": "This suspected North Korean operative said he had an IT company in Toronto. It wasn't real",
-            "desc": "For the last year, the fifth estate has investigated multiple suspected North Korean operatives posing online as Canadian residents. They have been able to secure remote jobs in Canadian companies and government, their paycheques propping up the heavily sanctioned regime.",
-            "pubDate": "2026-11-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/suspected-north-korean-operative-software-company-9.7437137?cmp=rss"
+            "title": "Toronto police, security units shut down event allegedly run by listed terrorist group: TPS",
+            "desc": "Toronto police say an event allegedly organized by proscribed terrorist organization Masar Badil was shut down Sunday afternoon, with nearly 70 people arrested.",
+            "pubDate": "2026-11-29T17:38:59Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226?cmp=rss"
+          },
+          {
+            "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
+            "desc": "Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
+            "pubDate": "2026-11-29T16:52:36Z",
+            "link": "https://www.cbc.ca/news/politics/anita-anand-palestinian-elections-foreign-ministers-9.7441192?cmp=rss"
+          },
+          {
+            "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
+            "desc": "",
+            "pubDate": "2026-11-27T05:48:20Z",
+            "link": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096?cmp=rss"
+          },
+          {
+            "title": "Your house is like a rainforest",
+            "desc": "Our homes and indoor spaces could be home to more than 2,000 species of animals, according to a new study that used decades-long surveys from people snapping photos of bugs in and around their houses.",
+            "pubDate": "2026-11-27T13:50:02Z",
+            "link": "https://www.cbc.ca/player/play/9.7439125?cmp=rss"
           },
           {
             "title": "Millions of Canadians didn't turn their clocks back. How is that going?",
@@ -286,31 +298,25 @@
             "link": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334?cmp=rss"
           },
           {
-            "title": "Sask. couple's nightmare with leaking abandoned oil well serves as cautionary tale",
-            "desc": "Johanne Lee has been fighting for almost nine years to have a leaking well fixed on her property near Swift Current, Sask. There are more than 34,000 abandoned wells in Saskatchewan.",
-            "pubDate": "2026-11-29T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/saskatchewan/abandoned-oil-well-9.7439737?cmp=rss"
+            "title": "Spain's socialist PM concedes; conservatives, far-right poised to form coalition",
+            "desc": "Spanish Prime Minister Pedro Sánchez has conceded defeat ‌in Sunday's parliamentary election to the conservative ​People's Party, a spokesperson for the Socialist Party leader said.",
+            "pubDate": "2026-11-29T11:35:25Z",
+            "link": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss"
           },
           {
-            "title": "First Nation in Ontario turns to digital mapping to defend traditional territory in Ring of Fire mining area",
-            "desc": "A partnership between Neskantaga First Nation in Ontario and researchers in Canada and the U.K. to translate verbal histories onto digital maps could create a blueprint for Indigenous communities across the country to oppose the government's plans to fast-track major projects that could affect traditional practices.",
-            "pubDate": "2026-11-29T04:00:00Z",
-            "link": "https://www.cbc.ca/news/science/neskantaga-ring-of-fire-mapping-9.7439416?cmp=rss"
-          },
-          {
-            "title": "The Beach Boys' Mike Love dead at 85",
-            "desc": "Mike Love, the charismatic, sometimes cantankerous frontman of the Beach Boys, who sang some of their biggest hits and was the one constant in the group's touring lineup for more than six decades, has died. He was 85.",
-            "pubDate": "2026-11-28T23:50:16Z",
-            "link": "https://www.cbc.ca/news/entertainment/mike-love-the-beach-boys-dead-9.7440817?cmp=rss"
-          },
-          {
-            "title": "'Cancer does change you': Princess of Wales shares a personal story of diagnosis and recovery in documentary",
-            "desc": "Royal documentaries are nothing new, but an upcoming film that presents a personal look at what a cancer diagnosis and recovery have meant for Catherine, Princess of Wales, is being seen as a production with few precedents.",
-            "pubDate": "2026-11-29T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/princess-of-wales-documentary-cancer-india-visit-security-breach-9.7439254?cmp=rss"
+            "title": "Legal wording once intimidated me. Now, it's becoming a language I can explain",
+            "desc": "Adu Asare remembers what it felt like to sign a legal document without fully understanding what it meant. Now he's studying to be a paralegal, hoping to help those in his Ghanaian community make sense of legal and government documents.",
+            "pubDate": "2026-11-28T04:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/legal-language-immigration-paralegal-9.7433839?cmp=rss"
           }
         ],
         "world": [
+          {
+            "title": "Spain's socialist PM concedes; conservatives, far-right poised to form coalition",
+            "desc": "Spanish Prime Minister Pedro Sánchez has conceded defeat ‌in Sunday's parliamentary election to the conservative ​People's Party, a spokesperson for the Socialist Party leader said.",
+            "pubDate": "2026-11-29T11:35:25Z",
+            "link": "https://www.cbc.ca/news/world/spain-election-conservatives-housing-9.7441027?cmp=rss"
+          },
           {
             "title": "The European city 'on the edge of the free world' seals its gates to Russia",
             "desc": "The Estonian city of Narva, which sits across a narrow river from the Russian Federation, is poised to pay a heavy price for Vladimir Putin's confrontation with Europe as Estonia closes its land crossings with Russia. Families that could walk 10 minutes to see each other will now be faced with a detour of hundreds of kilometres, but advocates say there is no way to confront Moscow without some hurt at home.",
@@ -324,10 +330,10 @@
             "link": "https://www.cbc.ca/news/world/princess-of-wales-documentary-cancer-india-visit-security-breach-9.7439254?cmp=rss"
           },
           {
-            "title": "Spain voting in snap election dominated by housing concerns, possible far-right gains",
-            "desc": "Spaniards are voting Sunday in an election dominated by concerns over housing affordability that could see the far right enter the national government for the first time since Spain’s dictatorship ended more than a half-century ago.",
-            "pubDate": "2026-11-29T11:35:25Z",
-            "link": "https://www.cbc.ca/news/world/spain-election-housing-9.7441027?cmp=rss"
+            "title": "Anand joins other foreign ministers in call for Palestinian elections early next year",
+            "desc": "Canada has joined seven other countries in expressing \"deep regret\" over the postponement of Palestinian elections, saying they are essential to preserve democratic principles and must take place early next year.",
+            "pubDate": "2026-11-29T16:52:36Z",
+            "link": "https://www.cbc.ca/news/politics/anita-anand-palestinian-elections-foreign-ministers-9.7441192?cmp=rss"
           },
           {
             "title": "Ex-Philippine president Rodrigo Duterte faces ICC trial over drug war killings",
@@ -352,15 +358,21 @@
             "desc": "The world governing body for aquatic sports has decided to move a pair of events out of Canada due to the federal government's stance that Russian and Belarusian athletes can't enter the country unless they compete as neutral athletes.",
             "pubDate": "2026-11-28T10:17:12Z",
             "link": "https://www.cbc.ca/sports/olympics/summer/aquatics/world-cup-aquatics-diving-artistic-swimming-montreal-9.7438213?cmp=rss"
-          },
-          {
-            "title": "Explosion at a middle school in Afghanistan kills at least 10, injures 110",
-            "desc": "An explosion at a primary and middle school in the eastern Afghan province of Kunar Saturday killed 10 people and wounded another 110, most of them children, officials said, adding that the blast appeared to have originated in a neighbouring depot for explosives.",
-            "pubDate": "2026-11-28T05:29:19Z",
-            "link": "https://www.cbc.ca/news/world/afghanistan-school-explosion-9.7440205?cmp=rss"
           }
         ],
         "canada": [
+          {
+            "title": "Toronto police, security units shut down event allegedly run by listed terrorist group: TPS",
+            "desc": "Toronto police say an event allegedly organized by proscribed terrorist organization Masar Badil was shut down Sunday afternoon, with nearly 70 people arrested.",
+            "pubDate": "2026-11-29T17:38:59Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226?cmp=rss"
+          },
+          {
+            "title": "New Brunswick man completes 7 marathons in 7 days across 7 continents",
+            "desc": "Over seven days, in seven different continents, 67-year-old Pete Benson completed seven marathons for the Great World Race.",
+            "pubDate": "2026-11-29T05:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/new-brunswick/grand-manan-pete-benson-marathons-9.7438473?cmp=rss"
+          },
           {
             "title": "Millions of Canadians skipped the time change. How is life under permanent daylight time?",
             "desc": "Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an extra hour of daylight in the evening.",
@@ -386,31 +398,31 @@
             "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/little-person-housing-9.7436047?cmp=rss"
           },
           {
-            "title": "Quebec premier slams Kinew's description of secularism law as 'legislative racism'",
+            "title": "Quebec Conservative leader celebrates Bill 21 ruling but calls it 'huge loss' for separatists",
             "desc": "",
             "pubDate": "2026-11-27T05:48:20Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/st-pierre-plamondon-slams-manitoba-premier-bill-21-as-legislative-racism-9.7440421?cmp=rss"
+            "link": "https://www.cbc.ca/news/politics/bill-21-ruling-secularism-law-separatists-duhaime-st-pierre-plamondon-9.7441096?cmp=rss"
           },
           {
             "title": "Clean sweep for 'unity' candidates at UCP annual general meeting",
             "desc": "The so-called \"unity\" slate of candidates swept all eight open board seats for the United Conservative Party Saturday, delivering on Alberta Premier Danielle Smith's call for the party to put bygones aside earlier in the day.",
             "pubDate": "2026-11-28T13:24:34Z",
             "link": "https://www.cbc.ca/news/canada/calgary/alberta-premier-danielle-smith-ucp-separation-agm-9.7440390?cmp=rss"
-          },
-          {
-            "title": "Vancouver bar's booze licence suspended after fight during street festival — with owner arrested",
-            "desc": "The owner of Loula's Taverna, a Greek eatery on Commercial Drive in East Vancouver, was arrested after he took issue with the bar being shut down after a fight on June 14.",
-            "pubDate": "2026-11-29T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-bar-commercial-drive-loulas-suspended-9.7439999?cmp=rss"
-          },
-          {
-            "title": "Final card crowns $1.45M Chase The Ace winner in Fort McPherson, N.W.T.",
-            "desc": "After 52 weeks, Marilyn Chicksi was the final winner in the Peel River Music Festival's Chase the Ace fundraiser, one that became what organizers say may be the biggest pot ever seen in the N.W.T.",
-            "pubDate": "2026-11-28T17:02:27Z",
-            "link": "https://www.cbc.ca/news/canada/final-card-crowns-1-45m-chase-the-ace-winner-in-fort-mcpherson-n-w-t-9.7440595?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Pacific Blue Cross outage leaves patients, health-care providers without services",
+            "desc": "Days after B.C.'s largest health benefits provider went offline due to a cyber incident, patients and health-care providers remain without access to some of its services.",
+            "pubDate": "2026-11-29T18:47:53Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/pacific-blue-cross-outage-9.7441242?cmp=rss"
+          },
+          {
+            "title": "Coastal flooding possible in parts of B.C.'s South Coast, says Environment Canada",
+            "desc": "Environment Canada has issued a coastal flooding statement for parts of Metro Vancouver, the Southern Gulf Islands and parts of Vancouver Island.",
+            "pubDate": "2026-11-29T14:01:28Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-south-coast-coastal-flooding-statement-9.7441099?cmp=rss"
+          },
           {
             "title": "Vancouver bar's booze licence suspended after fight on Italian Day — with owner arrested",
             "desc": "The owner of Loula's Taverna, a Greek eatery on Commercial Drive in East Vancouver, was arrested after he took issue with the bar being shut down after a fight on June 14.",
@@ -446,68 +458,56 @@
             "desc": "Alberta, Manitoba and the Northwest Territories, as well as most of British Columbia and parts of Ontario, moved to permanent daylight saving time this month. While some residents say the change has made it harder to start their days and raised road safety concerns, others say they love having an extra hour of daylight in the evening.",
             "pubDate": "2026-11-29T04:00:00Z",
             "link": "https://www.cbc.ca/news/canada/daylight-saving-time-reactions-9.7435334?cmp=rss"
-          },
-          {
-            "title": "Downtown Vancouver shelter to close after 67 years",
-            "desc": "A current employee and former resident of the shelter says his time there changed his life.",
-            "pubDate": "2026-11-28T16:57:47Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/downtown-vancouver-mens-shelter-9.7440558?cmp=rss"
-          },
-          {
-            "title": "Driver killed after hitting hydro pole in East Vancouver, police watchdog investigating",
-            "desc": "It is the third incident within 24 hours that the IIO is investigating following a fatal pedestrian collision involving an off-duty officer in Vancouver and a police-involved shooting in Richmond on Friday afternoon.",
-            "pubDate": "2026-11-28T15:06:47Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/driver-killed-powell-street-iio-investigation-9.7440516?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Sarault leads six-medal haul at World Tour stop; Canada falls to U.S. at para worlds",
-            "desc": "Moncton's Courtney Sarault picked up a gold and silver medal as part of Canada's six-medal haul on Sunday in short track speedskating World Tour action in Shanghai, China.  The 26-year-old claimed silver in the women’s 500 metres in 42.",
-            "pubDate": "2026-11-29T17:07:14Z",
-            "link": "https://www.nsnews.com/national-sports/sarault-leads-six-medal-haul-at-world-tour-stop-canada-falls-to-us-at-para-worlds-13071985"
+            "title": "Canada, with spot secured, falls to Argentina at FIBA Americas World Cup qualifying",
+            "desc": "ZÁRATE — Kelly Olynyk had a team-high 14 points as Canada dropped its second straight game in FIBA Americas World Cup qualifying play, falling 85-68 to Argentina on Sunday.",
+            "pubDate": "2026-11-29T23:34:21Z",
+            "link": "https://www.nsnews.com/national-sports/canada-with-spot-secured-falls-to-argentina-at-fiba-americas-world-cup-qualifying-13072482"
           },
           {
-            "title": "N.S. says project to protect vital transport corridor will be completed by 2034",
-            "desc": "HALIFAX — Nova Scotia’s public works minister says a project to protect the crucial low-lying corridor connecting the province to the rest of the country is expected to be completed by 2034.",
-            "pubDate": "2026-11-29T16:53:36Z",
-            "link": "https://www.nsnews.com/the-mix/ns-says-project-to-protect-vital-transport-corridor-will-be-completed-by-2034-13071945"
+            "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+            "desc": "MADRID (AP) —  Conservative and far-right parties  defeated Spain’s long-standing Prime Minister Pedro Sánchez in Sunday's elections whose results reflect  a wider European demand  for tighter immigration restrictions.",
+            "pubDate": "2026-11-29T23:31:23Z",
+            "link": "https://www.nsnews.com/the-mix/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez-13072159"
           },
           {
-            "title": "N.S. says project to protect vital transport corridor will be completed by 2034",
-            "desc": "HALIFAX — Nova Scotia’s public works minister says a project to protect the crucial low-lying corridor connecting the province to the rest of the country is expected to be completed by 2034.",
-            "pubDate": "2026-11-29T16:53:36Z",
-            "link": "https://www.nsnews.com/national-business/ns-says-project-to-protect-vital-transport-corridor-will-be-completed-by-2034-13071946"
+            "title": "Conservative and far-right parties win Spain’s national election, defeating Sánchez",
+            "desc": "MADRID (AP) —  Conservative and far-right parties  defeated Spain’s long-standing Prime Minister Pedro Sánchez in Sunday's elections whose results reflect  a wider European demand  for tighter immigration restrictions.",
+            "pubDate": "2026-11-29T23:31:23Z",
+            "link": "https://www.nsnews.com/national-business/conservative-and-far-right-parties-win-spains-national-election-defeating-sanchez-13072160"
           },
           {
-            "title": "Iran's currency hits another record low, and other Mideast news",
-            "desc": "Iran's currency has hit a new low as the country continues to feel the economic pain of war and related sanctions.",
-            "pubDate": "2026-11-29T15:47:52Z",
-            "link": "https://www.nsnews.com/the-mix/irans-currency-hits-another-record-low-and-other-mideast-news-13071857"
+            "title": "Police disrupt, make arrests at Toronto event allegedly organized by terrorist entity",
+            "desc": "TORONTO — Toronto police said they shut down an event and made arrests after investigators alleged a group recently listed as a terrorist entity in Canada organized the gathering.",
+            "pubDate": "2026-11-29T23:10:23Z",
+            "link": "https://www.nsnews.com/national-news/police-disrupt-make-arrests-at-toronto-event-allegedly-organized-by-terrorist-entity-13072372"
           },
           {
-            "title": "Iran's currency hits another record low, and other Mideast news",
-            "desc": "Iran's currency has hit a new low as the country continues to feel the economic pain of war and related sanctions.",
-            "pubDate": "2026-11-29T15:47:52Z",
-            "link": "https://www.nsnews.com/national-business/irans-currency-hits-another-record-low-and-other-mideast-news-13071858"
+            "title": "Alcaraz remains without a Davis Cup title after Italy beats Spain for 4th straight trophy",
+            "desc": "BOLOGNA, Italy (AP) —  Carlos Alcaraz  played both singles and doubles. It still wasn't enough to win the  Davis Cup  for Spain.",
+            "pubDate": "2026-11-29T22:08:57Z",
+            "link": "https://www.nsnews.com/national-sports/alcaraz-remains-without-a-davis-cup-title-after-italy-beats-spain-for-4th-straight-trophy-13072363"
           },
           {
-            "title": "Five things to watch for in the Canadian business world in the coming week",
-            "desc": "TORONTO — Five things to watch for in the Canadian business world in the coming week:  Markets  Stock markets went on a wild ride last week.",
-            "pubDate": "2026-11-29T15:00:07Z",
-            "link": "https://www.nsnews.com/the-mix/five-things-to-watch-for-in-the-canadian-business-world-in-the-coming-week-13071774"
+            "title": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+            "desc": "World Aquatics has stripped Canada of two 2027 World Cup events over the federal government's refusal to allow Russian and Belarusian athletes to compete under their national flags.  The organization said the Feb.",
+            "pubDate": "2026-11-29T21:28:28Z",
+            "link": "https://www.nsnews.com/national-news/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions-13072174"
           },
           {
-            "title": "Five things to watch for in the Canadian business world in the coming week",
-            "desc": "TORONTO — Five things to watch for in the Canadian business world in the coming week:  Markets  Stock markets went on a wild ride last week.",
-            "pubDate": "2026-11-29T15:00:07Z",
-            "link": "https://www.nsnews.com/national-business/five-things-to-watch-for-in-the-canadian-business-world-in-the-coming-week-13071775"
+            "title": "World Aquatics pulls two events from Canada over Russia, Belarus restrictions",
+            "desc": "World Aquatics has stripped Canada of two 2027 World Cup events over the federal government's refusal to allow Russian and Belarusian athletes to compete under their national flags.  The organization said the Feb.",
+            "pubDate": "2026-11-29T21:28:28Z",
+            "link": "https://www.nsnews.com/national-sports/world-aquatics-pulls-two-events-from-canada-over-russia-belarus-restrictions-13072163"
           },
           {
-            "title": "Time Traveller: North Vancouver's go-to spot for ice cream and milkshakes, 1930s",
-            "desc": "This North Van milk delivery business was perfectly placed to catch kids coming out of the Odeon Cinema next door on Lonsdale Avenue",
-            "pubDate": "2026-11-29T14:30:00Z",
-            "link": "https://www.nsnews.com/in-the-community/time-traveller-north-vancouvers-go-to-spot-for-ice-cream-and-milkshakes-1930s-13058448"
+            "title": "Blue Jays finalize US$18.5-million deal with all-star infielder Jazz Chisholm Jr.",
+            "desc": "TORONTO — The Toronto Blue Jays made their signing of free-agent infielder Jazz Chisholm Jr. official Sunday.  The two-time all-star signed a one-year, US$18.5-million contract with a player option for 2028.",
+            "pubDate": "2026-11-29T21:04:13Z",
+            "link": "https://www.nsnews.com/national-sports/blue-jays-finalize-us185-million-deal-with-all-star-infielder-jazz-chisholm-jr-13072164"
           }
         ]
       },
