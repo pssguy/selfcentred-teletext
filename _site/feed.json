@@ -2,9 +2,21 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-05T11:52:06Z",
+      "fetchedAt": "2026-12-05T20:25:50Z",
       "sections": {
         "top": [
+          {
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "pubDate": "2026-12-05T20:08:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "desc": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "pubDate": "2026-12-05T12:57:42Z",
+            "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
             "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
@@ -12,59 +24,47 @@
             "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
-            "desc": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
-            "pubDate": "2026-12-05T08:53:14Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
+            "title": "After the Burnham bounce, is this week the government's first wobble?",
+            "desc": "After the delay to the decision on Rosebank oil field, some are wondering if Burnham has the appetite for the tough stuff, writes Laura Kuenssberg",
+            "pubDate": "2026-12-05T13:30:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-            "desc": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-            "pubDate": "2026-12-05T11:46:11Z",
+            "title": "Two men die in Channel crossing after girl's death",
+            "desc": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+            "pubDate": "2026-12-05T18:59:11Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+            "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+            "pubDate": "2026-12-05T18:08:07Z",
             "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-            "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-            "pubDate": "2026-12-05T11:20:56Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-            "desc": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-            "pubDate": "2026-12-05T10:04:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-            "desc": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-            "pubDate": "2026-12-05T08:54:40Z",
-            "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Meet the face behind a viral AI chatbot",
-            "desc": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
-            "pubDate": "2026-12-05T06:56:25Z",
-            "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
             "desc": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
             "pubDate": "2026-12-05T01:00:02Z",
             "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+            "desc": "Greta Otteson’s father is still looking for answers two years after a drink containing methanol poisoned his daughter and her fiance.",
+            "pubDate": "2026-12-05T06:02:51Z",
+            "link": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-            "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-            "pubDate": "2026-12-05T11:20:56Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+            "title": "US military executes Fort Hood attacker by firing squad",
+            "desc": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+            "pubDate": "2026-12-05T20:08:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-            "desc": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-            "pubDate": "2026-12-05T11:46:11Z",
+            "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+            "desc": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+            "pubDate": "2026-12-05T18:08:07Z",
             "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -74,48 +74,54 @@
             "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+            "desc": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+            "pubDate": "2026-12-05T19:04:15Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Trump renames California forest after film star John Wayne",
+            "desc": "Trump's renaming of the San Bernardino National Forest comes after the actor's name was stripped from a nearby airport.",
+            "pubDate": "2026-12-05T16:59:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/c67423j09vwzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Hezbollah says it is launching political movement to defend its existence",
+            "desc": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+            "pubDate": "2026-12-05T18:55:01Z",
+            "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Greece tax site temporarily taken offline over cyber-attack",
+            "desc": "Greek authorities are investigating the extent and the origins of the hack, which targeted government systems.",
+            "pubDate": "2026-12-05T20:16:36Z",
+            "link": "https://www.bbc.co.uk/news/articles/c615ex72kw9ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Highway tunnel fire in China kills 26, state media reports",
             "desc": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
             "pubDate": "2026-12-05T06:05:38Z",
             "link": "https://www.bbc.co.uk/news/articles/cmg46g5657e6o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-            "desc": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
-            "pubDate": "2026-12-05T03:44:06Z",
-            "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-            "desc": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-            "pubDate": "2026-12-05T03:48:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-            "desc": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-            "pubDate": "2026-12-05T08:54:40Z",
-            "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-            "desc": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-            "pubDate": "2026-12-05T10:59:40Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
+            "desc": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
+            "pubDate": "2026-12-05T12:57:42Z",
+            "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Two men die in Channel crossing after girl's death",
+            "desc": "Kent Police said it was made aware of concerns for two men during a crossing attempt on Saturday.",
+            "pubDate": "2026-12-05T18:59:11Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6x2eg3k37dvo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
             "desc": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
             "pubDate": "2026-12-05T08:53:14Z",
             "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Mayor Luke Campbell quits Reform UK",
-            "desc": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
-            "pubDate": "2026-12-05T05:10:55Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Woman claims £12m lottery prize six months after ticket thrown in bin",
@@ -130,22 +136,16 @@
             "link": "https://www.bbc.co.uk/news/articles/c6j9mrgx1m72o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-            "desc": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
-            "pubDate": "2026-12-04T15:32:43Z",
-            "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Girl dies after Channel small boat crossing attempt",
-            "desc": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-            "pubDate": "2026-12-04T17:49:21Z",
-            "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "How The Greatest Showman fell in love with Norwich City",
-            "desc": "Hollwood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
+            "desc": "Hollywood actor Hugh Jackman is expected to take a stake in Championship club Norwich City.",
             "pubDate": "2026-12-05T06:02:09Z",
             "link": "https://www.bbc.co.uk/news/articles/c6wy48ww7g9eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Mayor Luke Campbell quits Reform UK",
+            "desc": "Luke Campbell claims national politics had created obstacles to doing the job he was elected to do.",
+            "pubDate": "2026-12-05T05:10:55Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck987q5vj585o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Wife 'can't grieve' husband as she fights battle for his pension ",
@@ -206,134 +206,140 @@
         ],
         "sport": [
           {
-            "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
-            "desc": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
-            "pubDate": "2026-12-05T06:47:58Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss"
+            "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+            "desc": "Lewis Hamilton says he is \"ecstatic\" to see Isack Hadjar take his first pole position in F1 at the season-closing Abu Dhabi Grand Prix.",
+            "pubDate": "2026-12-05T18:09:12Z",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Bancroft in Test contention despite Cummins issues",
-            "desc": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
-            "pubDate": "2026-12-05T08:29:27Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss"
+            "title": "Trump beats Chang to reach third UK final in a row",
+            "desc": "Former world number one Judd Trump beats China's Chang Bingyu to move into the UK Championship final for a third successive year.",
+            "pubDate": "2026-12-05T17:58:03Z",
+            "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Rees-Zammit adds to Wales' Six Nations injury worry",
-            "desc": "Wales have early Six Nations injury concerns after Bristol wing Louis Rees-Zammit and Ospreys scrum-half Reuben Morgan-Williams limp off.",
-            "pubDate": "2026-12-05T10:27:55Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cw053v7j072zo?at_medium=RSS&at_campaign=rss"
+            "title": "Lethargic Liverpool struggle to maintain Iraola intensity",
+            "desc": "After Liverpool deliver their worst half of the season in the 3-0 defeat at Chelsea, this week has been a reality check for Andoni Iraola's \"leggy\" side.",
+            "pubDate": "2026-12-05T16:39:43Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqx2w4jwkvv1o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "McIlroy nine shots off lead at Australian Open",
-            "desc": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
-            "pubDate": "2026-12-05T08:56:19Z",
-            "link": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss"
+            "title": "Leicester put five past non-league Dover to reach third round",
+            "desc": "Emil Riis and Caleb Okoli both score twice as Leicester beat non-league Dover Athletic 5-0 to reach the third round of the FA Cup.",
+            "pubDate": "2026-12-05T20:10:12Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cqd01y9j92xno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Toone's England comeback a show of character",
-            "desc": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-            "pubDate": "2026-12-05T08:00:37Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss"
+            "title": "York put six past Carlisle to reach third round",
+            "desc": "York thrash Carlisle 6-2 in the second round of the FA Cup with the goals coming from six different goalscorers.",
+            "pubDate": "2026-12-05T18:31:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cq3dgmj5gdxyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Trump overcomes O'Sullivan to reach UK semi-finals",
-            "desc": "Judd Trump holds off Ronnie O'Sullivan to win 6-4 and move into the semi-finals of the UK Championship at York Barbican.",
-            "pubDate": "2026-12-05T00:05:29Z",
-            "link": "https://www.bbc.co.uk/sport/snooker/articles/cwm2mymnzn7no?at_medium=RSS&at_campaign=rss"
+            "title": "Former Stockport County player Stokes  hits double to send Reading through",
+            "desc": "Josh Stokes scores twice against his former club, as Reading beat Stockport City 2-1 to progress to the third round of the FA Cup.",
+            "pubDate": "2026-12-05T17:30:38Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c84gn017x573o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man-management is harder without full control of your club - Pulis",
-            "desc": "BBC Sport columnist Tony Pulis explains why psychology and man-management is still a big part of being a manager, but is more difficult in the modern game.",
-            "pubDate": "2026-12-05T07:12:34Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cqly4m78er66o?at_medium=RSS&at_campaign=rss"
+            "title": "Pochettino credits players after 'tough' day",
+            "desc": "Manchester United head coach Mauricio Pochettino is full of praise for his players following their 3-1 win over Coventry at Old Trafford, his first win since taking the job.",
+            "pubDate": "2026-12-05T19:40:41Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/crd61wdp85njo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Wales eyeing history again in World Cup bid",
-            "desc": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
-            "pubDate": "2026-12-05T10:06:03Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss"
+            "title": "Exeter upset League One Stevenage to reach FA Cup third round",
+            "desc": "League Two Exeter reach the FA Cup third round with a 3-1 victory over League One Stevenage .",
+            "pubDate": "2026-12-05T17:21:00Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cwdd1g8639n1o?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-05T11:52:07Z",
+      "fetchedAt": "2026-12-05T20:25:51Z",
       "sections": {
         "top": [
           {
-            "title": "Canada woos state politicians with Disneyland diplomacy",
-            "desc": "",
-            "pubDate": "2026-12-03T17:55:33Z",
-            "link": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss"
+            "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+            "desc": "Former U.S. army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.",
+            "pubDate": "2026-12-05T13:33:26Z",
+            "link": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
           },
           {
-            "title": "Canada's big banks say they're boosting cyber defences as AI hacking risk rises",
-            "desc": "Some of Canada's biggest banks are attempting to reassure clients amid a wave of hacking attacks on governments and companies by touting their strong cybersecurity defences.",
-            "pubDate": "2026-12-05T04:00:00Z",
-            "link": "https://www.cbc.ca/news/business/banks-ai-hacking-9.7448487?cmp=rss"
-          },
-          {
-            "title": "Can you find romance with a chatbot? Maybe, but you'll still feel lonely offline, study suggests",
-            "desc": "As turning to AI for companionship becomes more common, a recent study out of the University of Michigan suggests that people in relationships with chatbots can feel just as connected to their digital partners as those in human relationships, yet are more likely to feel lonely.",
-            "pubDate": "2026-12-05T04:00:00Z",
-            "link": "https://www.cbc.ca/news/health/ai-vs-human-relationships-study-9.7445004?cmp=rss"
-          },
-          {
-            "title": "How a former flight attendant posing as a pilot got free flights for years — and finally got caught",
-            "desc": "A former flight attendant from Toronto has pleaded guilty in U.S. federal court in connection with a fraud scheme reminiscent of the 2002 Steven Spielberg film, Catch Me If You Can. Dallas Pokornik used fake identification to pose as a pilot and get hundreds of free flights.",
-            "pubDate": "2026-08-10T12:11:30Z",
-            "link": "https://www.cbc.ca/news/world/dallas-pokornik-guilty-plea-9.7301711?cmp=rss"
+            "title": "Why more businesses are offering seniors' deals to people aged 50-plus",
+            "desc": "Seems like seniors' discounts and specials are everywhere these days. But you may have noticed a change in who exactly they are targeting. When did 50 become a senior?",
+            "pubDate": "2026-12-01T04:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/seniors-discounts-offers-marketing-9.7442190?cmp=rss"
           },
           {
             "title": "Is C-39 a test of the trust Canadians have placed in Mark Carney?",
-            "desc": "A prime minister in Mark Carney's position has a great amount of leeway to act. The angst that emerged as Bill C-39 approached passage in the House this week might be a sign that Carney is testing the limits of that leeway.",
-            "pubDate": "2026-12-05T04:00:00Z",
+            "desc": "",
+            "pubDate": "2026-12-03T17:55:33Z",
             "link": "https://www.cbc.ca/news/politics/c39-major-projects-carney-parliament-senate-analysis-9.7448906?cmp=rss"
           },
           {
-            "title": "Cough, aches, runny nose: What's likely behind the 'mystery illness' of 2026",
-            "desc": "",
-            "pubDate": "2026-12-05T01:02:12Z",
-            "link": "https://www.cbc.ca/news/health/mystery-illness-respiratory-flu-cold-covid-19-9.7448762?cmp=rss"
+            "title": "Canadians win 1st-ever world title in women's wheelchair rugby",
+            "desc": "Canada captured gold at the inaugural women’s wheelchair rugby world championships on Saturday in Paris. The team scored a thrilling 52-43 victory over Great Britain in the Newman Cup final to become the first-ever women's wheelchair rugby world champions.",
+            "pubDate": "2026-12-05T12:51:38Z",
+            "link": "https://www.cbc.ca/sports/paralympics/women-s-world-rugby-championship-gold-canada-9.7449588?cmp=rss"
           },
           {
-            "title": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
-            "desc": "A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole for 13 years for his role in the hit-and-run death of a cyclist on the side of a highway near the Vancouver Island village in February 2024.",
-            "pubDate": "2026-12-04T18:45:56Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673?cmp=rss"
+            "title": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
+            "desc": "Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from Pollara suggests.",
+            "pubDate": "2026-12-05T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss"
           },
           {
-            "title": "Eurovision Canada: Here's who voters chose to represent the country",
-            "desc": "In an online vote, Canadians from coast-to-coast have chosen Talk as the country's first-ever representative at the Eurovision Song Contest.",
-            "pubDate": "2026-12-04T22:30:00Z",
-            "link": "https://www.cbc.ca/news/entertainment/eurovision-song-contest-canada-talk-9.7448488?cmp=rss"
+            "title": "Hallmark holiday movie report card: Rating 2026's festive rom-coms",
+            "desc": "Cheesy, predictable.... and seasonally satisfying? The CBC News entertainment unit dives into Hallmark's latest Countdown to Christmas lineup and bestows some not-so-scientific ratings and recommendations.",
+            "pubDate": "2026-12-05T04:00:00Z",
+            "link": "https://www.cbc.ca/news/entertainment/hallmark-holiday-romance-rom-com-roundup-9.7446305?cmp=rss"
+          },
+          {
+            "title": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges",
+            "desc": "Alberta’s new rules prohibit the participation of transgender women and girls older than 12 in women’s amateur sports divisions. To fans of the law, the absence of complaints means the rules are working. But to some athletes, the loss of community has been devastating.",
+            "pubDate": "2026-12-05T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128?cmp=rss"
+          },
+          {
+            "title": "Ex-Porter flight attendant ‘ashamed’ after posing as a pilot for 245 free flights",
+            "desc": "A former Porter Airlines flight attendant should be jailed after posing as a pilot to claim at least 245 free flights around the world, U.S. prosecutors have told a judge. Dallas Pokornik, from Toronto, is set to be sentenced in federal court in Honolulu after pleading guilty to wire fraud.",
+            "pubDate": "2026-12-05T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/pokornik-sentencing-documents-9.7448721?cmp=rss"
           }
         ],
         "world": [
           {
-            "title": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
-            "desc": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
-            "pubDate": "2026-12-04T14:14:23Z",
-            "link": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108?cmp=rss"
+            "title": "Militants kill 8 in attack at Canadian company Barrick's Pakistan gold mine: officials",
+            "desc": "Separatist militants in southwest Pakistan attacked Canadian company Barrick Mining's Reko Diq copper-gold mine project and took dozens of hostages, including foreign nationals, authorities said on Saturday. It's the latest setback to the South Asian nation's efforts to seek international investments in the volatile region.",
+            "pubDate": "2026-12-05T09:01:18Z",
+            "link": "https://www.cbc.ca/news/world/pakistan-balochistan-mine-attack-barrick-9.7449456?cmp=rss"
           },
           {
-            "title": "Trump adviser-turned-critic John Bolton gets 6 months in prison in classified documents case",
-            "desc": "John Bolton, a former national security adviser to Donald Trump who later became a persistent critic of the U.S. president, was sentenced to six months in federal prison on Friday for illegally retaining classified information to prepare a memoir.",
-            "pubDate": "2026-12-04T13:45:10Z",
-            "link": "https://www.cbc.ca/news/world/us-bolton-sentencing-9.7447727?cmp=rss"
+            "title": "U.S. army executes Fort Hood shooter by firing squad at same base where he killed 13",
+            "desc": "Former U.S. army major Nidal Malik Hasan was executed by firing squad on Saturday at Fort Hood in Texas, the same military base where he fatally shot 13 people in 2009 in retaliation for U.S.-led wars in Iraq and Afghanistan.",
+            "pubDate": "2026-12-05T13:33:26Z",
+            "link": "https://www.cbc.ca/news/world/fort-hood-shooter-execution-9.7449612?cmp=rss"
           },
           {
-            "title": "5 killed in nuclear research centre in Sarov, IAEA seeks further information from Russia",
-            "desc": "Five staff at a Russian nuclear weapons research centre were killed after a powder charge at a manufacturing facility for conventional ammunition spontaneously detonated and started a fire, Russian officials said on Friday. International organizations said there were no signs of a radiation leak from the facility.",
-            "pubDate": "2026-12-04T05:10:00Z",
-            "link": "https://www.cbc.ca/news/world/russia-nuclear-accident-workers-killed-9.7447695?cmp=rss"
+            "title": "Canada woos state politicians with Disneyland diplomacy",
+            "desc": "A brew pub at Disneyland might seem an unlikely location for Canada to try to persuade U.S. politicians that Donald Trump’s tariffs are a bad idea, but on Friday evening, that became the latest front in Ottawa’s charm offensive south of the border.",
+            "pubDate": "2026-12-05T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/canada-us-relations-trade-tariffs-trump-state-governments-9.7449371?cmp=rss"
           },
           {
-            "title": "Fort Hood shooter makes last-ditch attempt to block execution after Supreme Court denial",
-            "desc": "Fort Hood shooter Nidal Hasan made a last-ditch legal attempt to block his execution following a U.S. Supreme Court denial. The execution by firing squad, scheduled for Dec. 5, would be the military's first since 1961.",
-            "pubDate": "2026-12-04T15:00:52Z",
-            "link": "https://www.cbc.ca/news/world/supreme-court-fort-hood-shooter-execution-9.7448663?cmp=rss"
+            "title": "Carney to be awarded prestigious European prize for advancing continental unity",
+            "desc": "Prime Minister Mark Carney has been announced as the 2027 Charlemagne Prize winner — a prestigious award meant to honour people who have made significant contributions to European unity — as he pushes for deeper Canada-EU ties.",
+            "pubDate": "2026-12-05T10:30:43Z",
+            "link": "https://www.cbc.ca/news/politics/carney-charlemagne-prize-europe-eu-canada-unity-9.7449508?cmp=rss"
+          },
+          {
+            "title": "U.S. fighter pilot rescued after F-16 goes down over Strait of Hormuz",
+            "desc": "A U.S. fighter pilot is in good condition after an F-16 jet went down over the Iran-controlled Strait. The pilot was rescued by a U.S. drone boat shortly after. Iran's military command said on Saturday the jet was downed by friendly fire from another F-16, citing data received from the country's air defence systems.",
+            "pubDate": "2026-12-05T09:34:52Z",
+            "link": "https://www.cbc.ca/player/play/9.7449498?cmp=rss"
           },
           {
             "title": "Canadian streamer Jacob Hillhouse detained by ICE after 'idiotic' L.A. floodwater stunt",
@@ -342,25 +348,55 @@
             "link": "https://www.cbc.ca/news/canada/jacob-hillhouse-influencer-raft-arrested-ice-9.7447912?cmp=rss"
           },
           {
-            "title": "Death of 6-year-old boy highlights dangers of mines in southern Lebanon",
-            "desc": "The death of a six-year-old boy underscores the danger posed by unexploded ordnance scattered across southern Lebanon after decades of conflict between Israel and Hezbollah, threatening civilians returning home after months of displacement.",
-            "pubDate": "2026-12-04T11:05:26Z",
-            "link": "https://www.cbc.ca/news/world/unexploded-ordnance-south-lebanon-9.7448119?cmp=rss"
+            "title": "Why Russia is treating a crude, fake Burnham-Macron 'wiretap' as the real thing",
+            "desc": "Even though Russia's own pro-war bloggers admit a leaked call between U.K. and French leaders looks like a crude fake, the Kremlin is pushing it anyway to rattle NATO and keep Europe away from the negotiating table, experts say.",
+            "pubDate": "2026-12-04T14:14:23Z",
+            "link": "https://www.cbc.ca/news/world/fake-conversation-burnham-macron-russia-9.7448108?cmp=rss"
           },
           {
-            "title": "Norway invests more in mental health than Canada. Here's what that looks like",
-            "desc": "Norway is often considered one of the top countries in the world when it comes to its investment in mental health services. Some Canadians say Canada can learn from Norway's approach to mental health and invest more money and in training mental health workers.",
-            "pubDate": "2026-12-04T04:00:00Z",
-            "link": "https://www.cbc.ca/radio/whitecoat/norway-mental-health-care-9.7442365?cmp=rss"
-          },
-          {
-            "title": "'We've been destroyed': Family in Gaza mourns boy's drowning after heavy rains and flooding",
-            "desc": "A six-year-old boy who was playing near an agricultural pond in the southern Gaza Strip drowned after heavy rains and flooding hit the enclave.",
-            "pubDate": "2026-12-03T17:24:47Z",
-            "link": "https://www.cbc.ca/news/world/winter-gaza-boy-dies-drowning-9.7446901?cmp=rss"
+            "title": "Canadian at helm of small plane that flew over Havana, then to Florida",
+            "desc": "A Canadian pilot made an emergency landing in the Florida Keys on Friday — with his dog in tow — after he had already flown over Havana, reportedly dropping leaflets over the Cuban capital.",
+            "pubDate": "2026-12-04T12:00:54Z",
+            "link": "https://www.cbc.ca/news/world/cuba-us-relations-flyovers-9.7448240?cmp=rss"
           }
         ],
         "canada": [
+          {
+            "title": "'History was made because of my son,' says father of Innu boy whose death prompted inquiry",
+            "desc": "Thunderheart Tshakapesh's death prompted a promise for a public inquiry in 2017. Nearly a decade later, his family hopes the release of the inquiry report will lead to life-saving changes for other families involved in the child protection system.",
+            "pubDate": "2026-12-05T04:30:00Z",
+            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/thunderheart-tshakapesh-simeon-ruby-inquiry-report-released-9.7449323?cmp=rss"
+          },
+          {
+            "title": "Manitoba premier polls as most popular in Canada; Alberta’s leader is least loved",
+            "desc": "Manitoba’s Wab Kinew is the most popular premier in Canada — even among Albertans. And Danielle Smith is at the bottom of the list, a new poll from Pollara suggests.",
+            "pubDate": "2026-12-05T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/premier-popularity-poll-wab-kinew-danielle-smith-9.7448873?cmp=rss"
+          },
+          {
+            "title": "A year into Alberta limiting transgender athletes, there have been no eligibility challenges",
+            "desc": "Alberta’s new rules prohibit the participation of transgender women and girls older than 12 in women’s amateur sports divisions. To fans of the law, the absence of complaints means the rules are working. But to some athletes, the loss of community has been devastating.",
+            "pubDate": "2026-12-05T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/alberta-law-limiting-transgender-athletes-9.7445128?cmp=rss"
+          },
+          {
+            "title": "Youngest MLA in N.W.T. history sworn in",
+            "desc": "Mataya Gillis, 23, will represent Inuvik Twin Lakes until at least October 2027.",
+            "pubDate": "2026-12-04T17:54:24Z",
+            "link": "https://www.cbc.ca/news/canada/north/youngest-mla-in-n-w-t-history-sworn-in-9.7448954?cmp=rss"
+          },
+          {
+            "title": "He survived the Humboldt Broncos crash. Now, he's helping para athletes thrive",
+            "desc": "Kaleb Dahlgren remains in the hockey world in a different way. He works as a sports specialist chiropractor, and is part of the medical team at the 2026 Para Cup.",
+            "pubDate": "2026-12-05T04:30:00Z",
+            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/dahlgren-humboldt-broncos-para-cup-9.7447883?cmp=rss"
+          },
+          {
+            "title": "Maritime communities rallied to help after the Halifax Explosion, so why's that forgotten?",
+            "desc": "Within hours of the Halifax Explosion on Dec. 6, 1917, trains from several Maritime communities filled with doctors, nurses and medical supplies arrived to help the city recover from the tragedy. \"It's strange that Maritime rally of assistance is in many ways forgotten,\" says historian Dan Conlin.",
+            "pubDate": "2026-12-05T05:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-dec-6-1917-aid-relief-maritime-communities-boston-9.7439128?cmp=rss"
+          },
           {
             "title": "Vancouver Island man who killed cyclist in hit-and-run gets life sentence with no parole for 13 years",
             "desc": "A man from Cumberland, B.C., has been sentenced to life in prison with no chance of parole for 13 years for his role in the hit-and-run death of a cyclist on the side of a highway near the Vancouver Island village in February 2024.",
@@ -368,49 +404,37 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/steven-squires-sentencing-rod-kelly-9.7448673?cmp=rss"
           },
           {
-            "title": "P.E.I. veteran left with questions after Veterans Affairs U-turn",
-            "desc": "One Prince Edward Island veteran still has questions after Veterans Affairs Canada reversed changes to a health-related travel benefits program.",
-            "pubDate": "2026-12-04T21:21:19Z",
-            "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-travel-program-veterans-affairs-travel-reversal-9.7449086?cmp=rss"
-          },
-          {
-            "title": "B.C. premier’s pledge to extend autism funding leaves other families worried",
-            "desc": "The B.C. Conservative government says it’s reversing the NDP’s changes to autism funding. But parents of children with other disabilities are worried how it will affect their support.",
-            "pubDate": "2026-12-04T22:15:01Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/premiers-pledge-to-extend-autism-funding-leaves-other-families-worried-9.7449110?cmp=rss"
-          },
-          {
-            "title": "Innu child services report makes 56 recommendations — calls on N.L., Canadian governments to apologize",
-            "desc": "",
-            "pubDate": "2026-12-04T09:21:59Z",
-            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/innu-child-protection-inquiry-final-report-9.7447126?cmp=rss"
-          },
-          {
-            "title": "'Crypto King' kidnapping was an act of 'debt collection' and not a hoax, Crown says in closing statement",
-            "desc": "The Crown argued the \"simplest and the most logical explanation\" for what happened to so-called 'Crypto King' Aiden Pleterski over three days in December 2022 is that he was kidnapped, beaten and tortured as he described, in its closing statement on Friday in Toronto.",
-            "pubDate": "2026-12-04T18:09:49Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/crypto-king-kidnapping-trial-crown-closing-9.7448757?cmp=rss"
-          },
-          {
-            "title": "Porter pilots vote in favour of striking if contract talks fail, union says",
-            "desc": "The vote means the pilots would be in a legal strike position as of Dec. 14, potentially setting up a work stoppage ahead of the busy holiday travel season.",
-            "pubDate": "2026-12-04T14:07:10Z",
-            "link": "https://www.cbc.ca/news/business/porter-pilots-strike-vote-9.7448333?cmp=rss"
-          },
-          {
-            "title": "Alberta man sentenced after accidentally shooting 6-year-old son while hunting",
-            "desc": "Nearly three years after Brandon Darling accidentally shot his son in the head while hunting coyotes, a judge has granted him a conditional discharge and two years of probation. The boy is now in a wheelchair dealing with severe brain injuries.",
-            "pubDate": "2026-12-04T19:34:37Z",
-            "link": "https://www.cbc.ca/news/canada/calgary/alberta-man-accidentally-shoots-son-9.7449221?cmp=rss"
-          },
-          {
-            "title": "Ice castle in Montreal to use over 30 million litres of city drinking water",
-            "desc": "The ice structure is set to open in mid-January and will use up to 38 million litres of city drinking water for a clean and cristalline appearance. The amount of water used is equivalent to the daily consumption of about 124,000 Montrealers.",
-            "pubDate": "2026-12-04T11:09:39Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/ice-castle-parc-jean-drapeau-montreal-9.7447746?cmp=rss"
+            "title": "Trapped whales seem to be 'longing to connect with their family,' researcher says",
+            "desc": "Extensive rescue efforts for two northern resident killer whales trapped in shallow water near Prince Rupert, B.C., have proven unsuccessful, as officials once again pull back to re-evaluate next steps.",
+            "pubDate": "2026-12-04T19:32:59Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Tumbler Ridge shooter's ChatGPT logs to be made public with limited redactions",
+            "desc": "A U.S. federal judge in the Tumbler Ridge mass-shooting lawsuits has rejected OpenAI’s request to keep ChatGPT communications with the shooter, Jesse Van Rootselaar, confidential.",
+            "pubDate": "2026-12-05T15:01:09Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/openai-must-unseal-most-chatgpt-logs-with-tumbler-ridge-shooter-9.7449648?cmp=rss"
+          },
+          {
+            "title": "Vancouver youth choir prepares for holiday concert following award-winning year",
+            "desc": "The 720-member youth choir released its debut album and won an international singing competition in Ireland this year.",
+            "pubDate": "2026-12-05T09:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-youth-choir-9.7447427?cmp=rss"
+          },
+          {
+            "title": "Squamish First Nation member loses environmental appeal against Woodfibre LNG project",
+            "desc": "Charlene Williams has lost a bid to appeal an amendment to Woodfibre LNG's environmental permit, which allowed for more effluent discharge into water bodies. She argued it would harm herring and salmon populations and she would suffer irreparable harm.",
+            "pubDate": "2026-12-05T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/woodfibre-lng-rail-environment-appeal-squamish-9.7449231?cmp=rss"
+          },
+          {
+            "title": "New campfire group in Nelson aims to improve men’s mental health",
+            "desc": "A new men’s group based in Nelson aims to improve mental health by creating a safe space where men can open up and connect with one another.",
+            "pubDate": "2026-12-05T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/mens-mental-health-nelson-9.7448687?cmp=rss"
+          },
           {
             "title": "Dawson Creek, B.C., has ended animal control. Here's what you need to know",
             "desc": "The City of Dawson Creek is no longer providing animal control, with the service having ended on Dec. 1. This means no one in the city will be available for animal-at-large response, animal pickup, noise complaints, bite investigations or other animal control enforcement activities.",
@@ -434,80 +458,56 @@
             "desc": "RCMP said at the time that they were called to a home in Cranbrook just before 8 a.m. local time after a report that a male youth had allegedly \"threatened individuals at the residence with a knife before fleeing on foot.\"",
             "pubDate": "2026-12-04T22:56:58Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/watchdog-cranbrook-mount-baker-secondary-school-youth-9.7449361?cmp=rss"
-          },
-          {
-            "title": "CBC B.C.'s Make the Season Kind event has raised more than $1.2M for food banks",
-            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986. Here's how you can participate in Make the Season Kind events across the province on Friday.",
-            "pubDate": "2026-12-04T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
-          },
-          {
-            "title": "B.C. car insurance rates to be frozen until March 2028",
-            "desc": "The Finance Ministry says it's anticipated that a special committee will again be tasked with reviewing ICBC's so-called \"enhanced care\" model of no-fault insurance brought in under the previous NDP government.",
-            "pubDate": "2026-12-04T20:47:50Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-car-insurance-rates-icbc-9.7449280?cmp=rss"
-          },
-          {
-            "title": "Trapped whales seem to be 'longing to connect with their family,' researcher says",
-            "desc": "Extensive rescue efforts for two northern resident killer whales trapped in shallow water near Prince Rupert, B.C., have proven unsuccessful, as officials once again pull back to re-evaluate next steps.",
-            "pubDate": "2026-12-04T19:32:59Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/prince-rupert-orcas-trapped-northern-resident-killer-whales-9.7448474?cmp=rss"
-          },
-          {
-            "title": "Proposed Vancouver budget sees 10.5% property tax hike a year after freeze",
-            "desc": "Major capital project spending includes the renewal of the aquatic centre and upgrades to the Cambie, Granville, and Burrard bridges, and a new Firehall No. 2.",
-            "pubDate": "2026-12-04T19:14:31Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-proposed-2027-budget-9.7449082?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Pakistani official says 5 killed in Balochistan mine camp attack; about two dozen still hostage",
-            "desc": "ISLAMABAD (AP) — Four civilians and a member of Pakistan’s security forces were killed after gunmen attacked a camp at a copper and gold mining project in the southwestern Pakistani province of  Balochistan , a top Pakistani government official said",
-            "pubDate": "2026-12-05T11:12:49Z",
-            "link": "https://www.nsnews.com/world-news/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-about-two-dozen-still-hostage-13097321"
+            "title": "U.S. judge orders release of Tumbler Ridge shooter's ChatGPT conversations",
+            "desc": "A California judge has ordered communications between ChatGPT and the Tumbler Ridge shooter be made public in lawsuits filed against the creator of the artificial intelligence chatbot by victims, their families and the British Columbia government.",
+            "pubDate": "2026-12-05T20:17:39Z",
+            "link": "https://www.nsnews.com/national-news/us-judge-orders-release-of-tumbler-ridge-shooters-chatgpt-conversations-13098084"
           },
           {
-            "title": "Committee on Internal Trade making headway on movement of goods, services and workers",
-            "desc": "Canada's federal, provincial, and territorial trade leaders say they're making real headway on making it easier to move goods, services, and workers across the country.",
-            "pubDate": "2026-12-05T11:00:14Z",
-            "link": "https://www.nsnews.com/national-news/committee-on-internal-trade-making-headway-on-movement-of-goods-services-and-workers-13097445"
+            "title": "Manager says he hopes Canadian influencer detained in U.S will be home for Christmas",
+            "desc": "The manager of a Canadian social media influencer currently detained by U.S.   Immigration and Customs Enforcement says they're still searching for a lawyer and waiting for word on a court date.",
+            "pubDate": "2026-12-05T20:01:29Z",
+            "link": "https://www.nsnews.com/national-news/manager-says-he-hopes-canadian-influencer-detained-in-us-will-be-home-for-christmas-13098085"
           },
           {
-            "title": "Vancouver Canucks struggle to maintain leads as losing skid stretches on",
-            "desc": "VANCOUVER — The Vancouver Canucks haven't played with a lead often this season.   When they have, the advantage has proved hard to hold on to.",
-            "pubDate": "2026-12-05T11:00:13Z",
-            "link": "https://www.nsnews.com/national-sports/vancouver-canucks-struggle-to-maintain-leads-as-losing-skid-stretches-on-13097437"
+            "title": "Pakistan says all attackers are dead in mining camp attack in which 8 hostages died",
+            "desc": "ISLAMABAD (AP) — Pakistan’s government said Saturday that an Australian and two South Africans were among eight hostages killed in an attack on a copper and gold mining camp in the southwestern province of  Balochistan .",
+            "pubDate": "2026-12-05T19:56:26Z",
+            "link": "https://www.nsnews.com/world-news/pakistan-says-all-attackers-are-dead-in-mining-camp-attack-in-which-8-hostages-died-13097321"
           },
           {
-            "title": "Activists demand aid transparency as Israel restricts critical shipments to Gaza",
-            "desc": "OTTAWA — With the humanitarian crisis in Gaza growing worse — and as Israel continues to restrict a shipment of tents as winter closes in — activists are calling on Canada to publicly report how much Canadian aid money is actually reaching Palestinia",
-            "pubDate": "2026-12-05T11:00:09Z",
-            "link": "https://www.nsnews.com/national-business/activists-demand-aid-transparency-as-israel-restricts-critical-shipments-to-gaza-13097435"
+            "title": "Firing squad executes former Army Maj. Nidal Hasan at Fort Hood, where he killed 13 people",
+            "desc": "FORT HOOD, Texas (AP) — Former U.S. Army Maj. Nidal Malik Hasan was executed by firing squad Saturday at Fort Hood in Texas, the same military base where he  fatally shot 13 people  in 2009 in an attack on soldiers preparing for deployment.",
+            "pubDate": "2026-12-05T19:56:23Z",
+            "link": "https://www.nsnews.com/world-news/firing-squad-executes-former-army-maj-nidal-hasan-at-fort-hood-where-he-killed-13-people-13097970"
           },
           {
-            "title": "Activists demand aid transparency as Israel restricts critical shipments to Gaza",
-            "desc": "OTTAWA — With the humanitarian crisis in Gaza growing worse — and as Israel continues to restrict a shipment of tents as winter closes in — activists are calling on Canada to publicly report how much Canadian aid money is actually reaching Palestinia",
-            "pubDate": "2026-12-05T11:00:09Z",
-            "link": "https://www.nsnews.com/the-mix/activists-demand-aid-transparency-as-israel-restricts-critical-shipments-to-gaza-13097433"
+            "title": "Trapped then triumphant: Man United wins in the Premier League after fan protest delays kickoff",
+            "desc": "It was  three hours of chaos  for Manchester United’s players.   Then 30 minutes of bliss.",
+            "pubDate": "2026-12-05T19:43:08Z",
+            "link": "https://www.nsnews.com/national-sports/trapped-then-triumphant-man-united-wins-in-the-premier-league-after-fan-protest-delays-kickoff-13098028"
           },
           {
-            "title": "Activists demand aid transparency as Israel restricts critical shipments to Gaza",
-            "desc": "OTTAWA — With the humanitarian crisis in Gaza growing worse — and as Israel continues to restrict a shipment of tents as winter closes in — activists are calling on Canada to publicly report how much Canadian aid money is actually reaching Palestinia",
-            "pubDate": "2026-12-05T11:00:09Z",
-            "link": "https://www.nsnews.com/national-news/activists-demand-aid-transparency-as-israel-restricts-critical-shipments-to-gaza-13097446"
+            "title": "Protesting fans block Man United bus and force delayed kickoff in Premier League game",
+            "desc": "Manchester United was forced to delay the start of its Premier League match against Coventry by 95 minutes on Saturday after protesting fans blocked the team bus, escalating a crisis at the English soccer giant.",
+            "pubDate": "2026-12-05T19:42:52Z",
+            "link": "https://www.nsnews.com/national-sports/protesting-fans-block-man-united-bus-and-force-delayed-kickoff-in-premier-league-game-13097575"
           },
           {
-            "title": "Conservatives strategists see tough but winnable race for Poilievre in Ontario vote",
-            "desc": "OTTAWA — Conservative Leader Pierre Poilievre has been pounding the pavement in southwestern Ontario for weeks now, preparing for a Monday byelection that will test his party — and possibly his leadership.",
-            "pubDate": "2026-12-05T11:00:06Z",
-            "link": "https://www.nsnews.com/national-news/conservatives-strategists-see-tough-but-winnable-race-for-poilievre-in-ontario-vote-13097447"
+            "title": "Teen driving drunk without a licence in West Van crashes car on Upper Levels highway",
+            "desc": "Three teens escape without injury after off-duty police officer comes across early-morning crash",
+            "pubDate": "2026-12-05T19:23:00Z",
+            "link": "https://www.nsnews.com/local-news/teen-driving-drunk-without-a-licence-in-west-van-crashes-car-on-upper-levels-highway-13097988"
           },
           {
-            "title": "With injuries mounting, Babcock leans heavily on Oilers superstar McDavid",
-            "desc": "EDMONTON — Edmonton Oilers head coach Mike Babcock had a plan going into this NHL season that would see a few more breaks for captain Connor McDavid.  But as singer-songwriter Neil Young wrote: \"The devil fools with the best-laid plan.",
-            "pubDate": "2026-12-05T11:00:05Z",
-            "link": "https://www.nsnews.com/national-sports/with-injuries-mounting-babcock-leans-heavily-on-oilers-superstar-mcdavid-13097438"
+            "title": "Quebec governement launches emergency task force to prevent femicides",
+            "desc": "QUÉBEC — The Quebec government is creating an emergency task force to combat femicide as the province grapples with violence against women, with more than 20 suspected femicides recorded since the beginning of the year.",
+            "pubDate": "2026-12-05T17:29:03Z",
+            "link": "https://www.nsnews.com/national-news/quebec-governement-launches-emergency-task-force-to-prevent-femicides-13097886"
           }
         ]
       },
