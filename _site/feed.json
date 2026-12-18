@@ -2,38 +2,26 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-17T19:43:31Z",
+      "fetchedAt": "2026-12-18T00:30:59Z",
       "sections": {
         "top": [
           {
-            "title": "Watch: Will PM's 10-year plan build more council homes in England?",
-            "desc": "Prime Minister Andy Burnham has unveiled his 10-year plan, including a scheme to invest £60bn in social and affordable housing over the next decade.",
-            "pubDate": "2026-12-17T18:48:11Z",
-            "link": "https://www.bbc.co.uk/news/videos/c6z0kkn8e8kmo?at_medium=RSS&at_campaign=rss"
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "desc": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "pubDate": "2026-12-17T20:47:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "What's in the prime minister's 10-year plan?",
+            "title": "What's in the prime minister's plan?",
             "desc": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
             "pubDate": "2026-12-17T14:24:29Z",
             "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
-            "desc": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
-            "pubDate": "2026-12-17T17:26:57Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Does Andy Burnham's 10-year plan add up?",
-            "desc": "BBC Verify shows the government has laid out how will pay for parts of the plan - but major gaps remain.",
-            "pubDate": "2026-12-17T17:14:37Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwvg22nvemm7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "What is the House of Lords and how is Andy Burnham proposing to change it?",
-            "desc": "The unelected second chamber contains almost 800 members and would be reformed under the prime minister's 10-year plan.",
-            "pubDate": "2026-12-17T17:48:25Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw33gg677lxno?at_medium=RSS&at_campaign=rss"
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "pubDate": "2026-12-17T23:57:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Analysis: Trump faces fresh Republican fury as Epstein backlash erupts again",
@@ -52,9 +40,27 @@
             "desc": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
             "pubDate": "2026-12-17T15:52:53Z",
             "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Why some cyclists run red lights - and what could stop them",
+            "desc": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+            "pubDate": "2026-12-18T00:01:55Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Flu warning ahead of Christmas parties ",
+            "desc": "Flu is continuing to circulate at high levels in England ahead of the busy festive season which can often drive a second spike in infections, the NHS has warned.",
+            "pubDate": "2026-12-17T13:38:04Z",
+            "link": "https://www.bbc.co.uk/news/articles/cjn500kqv4l5o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
+          {
+            "title": "New Epstein files bill becomes law after US Congress overrides Trump veto",
+            "desc": "The rare rebuke of Trump came hours after he vetoed the bill, arguing it put victims' privacy at risk and opened officials to legal \"attack\".",
+            "pubDate": "2026-12-17T23:57:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqj9mmre7v1mo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Sara Duterte ousted as Philippines vice-president and banned from politics",
             "desc": "The Senate impeachment court convicts the 48-year-old of unexplained wealth.",
@@ -68,48 +74,42 @@
             "link": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-            "desc": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-            "pubDate": "2026-12-17T19:29:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says",
-            "desc": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-            "pubDate": "2026-12-17T14:55:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Sicily to offer €500 a month to stop young people leaving",
-            "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
-            "pubDate": "2026-12-17T15:54:00Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Five countries first to receive cash from UN loss and damage climate fund",
             "desc": "Armenia, Ivory Coast, Jamaica, Somalia and Vanuatu are selected from among 119 countries by a UN fund.",
             "pubDate": "2026-12-17T16:38:34Z",
             "link": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Teacher fined for taping children's mouths in Swedish preschool class",
-            "desc": "The teacher was also found to have placed sticky notes on two of the children’s foreheads.",
-            "pubDate": "2026-12-17T12:55:51Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6vg229zdqk1o?at_medium=RSS&at_campaign=rss"
+            "title": "US commerce secretary rejects blame for Nvidia chips going to China in fiery hearing",
+            "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+            "pubDate": "2026-12-17T23:22:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Pilots were warned of bad weather before fatal Florida jet crash",
-            "desc": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-            "pubDate": "2026-12-17T13:52:29Z",
-            "link": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss"
+            "title": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+            "desc": "It comes as Vox continues talks on forming a potential coalition government as a junior partner.",
+            "pubDate": "2026-12-17T22:13:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "At least 13 killed by mudslide in Peruvian Andes",
+            "desc": "Excessive rain exacerbated by El Niño caused the landslip that buried houses in a three-storey torrent of mud and rocks.",
+            "pubDate": "2026-12-17T20:51:07Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmz6qq8qlj59o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Sicily to offer €500 a month to stop young people leaving",
+            "desc": "The measure is the latest incentive aimed at stemming emigration from one of Italy's poorest regions.",
+            "pubDate": "2026-12-17T15:54:00Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmp3vvkwred1o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
           {
-            "title": "PM promises free bus fares for some teens as part of 10-year plan",
-            "desc": "Andy Burnham's 'Hope for Britain' blueprint also includes a 60p-a-mile price cap on log-distance train journeys.",
-            "pubDate": "2026-12-17T12:33:40Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6x2eemk330go?at_medium=RSS&at_campaign=rss"
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "desc": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "pubDate": "2026-12-17T20:47:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "How MI5 stopped an Iran 'assassination' plot in London",
@@ -118,110 +118,122 @@
             "link": "https://www.bbc.co.uk/news/articles/cqz0kvd457r4o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Medical experts submit new report to challenge Letby appeal evidence",
+            "desc": "The Criminal Cases Review Commission is examining Letby's application for an appeal against her convictions.",
+            "pubDate": "2026-12-17T15:52:53Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwkgrr3y0zreo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Mahmood says deportation plan 'totally different' to Rwanda scheme",
+            "desc": "The government is aiming to remove foreign national offenders who cannot be deported to their country of origin.",
+            "pubDate": "2026-12-17T18:43:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqx2ee7z7xmgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Medics viewed tiger attack victim's body without permission, inquest told",
+            "desc": "William Chapman, 24, was killed after climbing into a tiger enclosure at Yorkshire Wildlife Park.",
+            "pubDate": "2026-12-17T20:27:27Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3y0xxvdvnnzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Loan shark postmaster found with gun, knives, £37k cash and gold bars jailed",
+            "desc": "Jonathan Barry is jailed after threatening to ruin victims' careers and pass debts to their children.",
+            "pubDate": "2026-12-17T21:06:24Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr9300kjzlqvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
             "desc": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
             "pubDate": "2026-12-17T15:34:08Z",
             "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
-            "desc": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
-            "pubDate": "2026-12-17T14:04:59Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "BBC board discussing £150 licence fee plan as director general welcomes 'clarity'",
-            "desc": "The BBC's board meets amid a political row and some negative reaction to a plan for a new £150 fee.",
-            "pubDate": "2026-12-17T13:22:47Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqpv99ky8l7vo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Fiona Harvey denies antisemitic harassment of lawyer",
-            "desc": "Fiona Harvey has pleaded not guilty to racially and religiously motivated harrassment.",
-            "pubDate": "2026-12-17T17:21:41Z",
-            "link": "https://www.bbc.co.uk/news/articles/c38x00rw0qvxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'It's not what Banksy would want' - Shop owner 'not trying to make fast buck' from artwork",
-            "desc": "Masood Shafi's Power Up shop has had people visiting from all over to see Banksy's latest artwork.",
-            "pubDate": "2026-12-17T17:45:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqvg22nj7dd0o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Counter-terror police investigate email threats to mosques and Islamic schools",
-            "desc": "The Met said the messages were designed to cause alarm but there was nothing initially to suggest the threats were credible or real.",
-            "pubDate": "2026-12-17T17:31:04Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6gree49gg9ro?at_medium=RSS&at_campaign=rss"
+            "title": "Two men guilty of e-bike revenge murder",
+            "desc": "Miles Meyjes died two weeks after being attacked at his flat in Grove Park, south-east London.",
+            "pubDate": "2026-12-17T21:40:31Z",
+            "link": "https://www.bbc.co.uk/news/articles/c60mddkkrmz2o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
           {
+            "title": "Why some cyclists run red lights - and what could stop them",
+            "desc": "What the evidence tell us about how best to tackle it - including a potential role for behavioural science.",
+            "pubDate": "2026-12-18T00:01:55Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6kgrr3kxl47o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "House of Lords to be scrapped in Burnham's 10-year plan as Palace seeks assurances on details",
+            "desc": "The PM says he is confident he can address concerns raised by Buckingham Palace about plans to replace the Lords with an indirectly elected senate.",
+            "pubDate": "2026-12-17T20:47:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mddrpy3j4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Housing, health and welfare: BBC reporters on what PM's plan means for you",
+            "desc": "Our correspondents break down some of the key announcements made in Burnham’s wide-ranging plan for the UK.",
+            "pubDate": "2026-12-17T17:26:57Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmp866zy9ydjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
             "desc": "The decision to hold was a surprise, as many analysts had predicted a rate rise to try to curb rising prices.",
             "pubDate": "2026-12-17T15:34:08Z",
             "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
+            "desc": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
+            "pubDate": "2026-12-17T23:22:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Amazon versus Walmart – the race for faster delivery",
+            "desc": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+            "pubDate": "2026-12-18T00:02:50Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
             "desc": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
             "pubDate": "2026-12-17T14:04:59Z",
             "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-            "desc": "Lutnick often appeared agitated during the committee hearing, accusing senators of quoting \"fake news\".",
-            "pubDate": "2026-12-17T19:29:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-            "desc": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-            "pubDate": "2026-12-17T12:02:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "TikTok fined €1.9bn and told to stop 'addictive features'",
             "desc": "The social media platform said it strongly disagreed with the decision and would be appealing.",
             "pubDate": "2026-12-17T14:03:48Z",
             "link": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "What's happening to UK interest rates and what does it mean for mortgages?",
-            "desc": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-            "pubDate": "2026-12-17T13:43:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "US lawmakers vote to ban Chinese vehicle sales until 2042",
-            "desc": "The measure is mostly symbolic as Chinese cars are already effectively banned in the US due to high tariffs.",
-            "pubDate": "2026-12-17T16:30:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-            "desc": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-            "pubDate": "2026-12-17T00:18:13Z",
-            "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "sport": [
           {
-            "title": "How debutant Tribe seized the day in the Bullring ",
+            "title": "How debutant Tribe seized the day in the Bullring",
             "desc": "In little more than 24 hours, Asa Tribe went from being outside the England squad to scoring a half-century on his Test debut - this is how he seized the day in Johannesburg.",
             "pubDate": "2026-12-17T19:32:40Z",
             "link": "https://www.bbc.co.uk/sport/cricket/articles/cxlyll07zm1qo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Fan protests, relegation fears -  Lazio are Serie A's surprise leaders",
-            "desc": "With the fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
-            "pubDate": "2026-12-17T16:29:22Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
+            "title": "Man City to face Everton, Liverpool land Palace in EFL Cup semis",
+            "desc": "Holders Manchester City will face Everton in the semi-finals of the Carabao Cup, with Liverpool taking on Crystal Palace.",
+            "pubDate": "2026-12-17T22:30:26Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cklyeeld5eg3o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two men charged as Spurs' Udogie allegedly threatened with gun",
-            "desc": "A football agent is one of two men to be charged by police after Tottenham defender Destiny Udogie is allegedly threatened with an imitation gun.",
-            "pubDate": "2026-12-17T19:24:16Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cr894483je4eo?at_medium=RSS&at_campaign=rss"
+            "title": "Third seed Price knocked out of World Championship",
+            "desc": "Gerwyn Price suffers the biggest shock of the PDC World Championship so far - suffering an opening-round exit after an under-par performance against Australian Raymond Smith.",
+            "pubDate": "2026-12-17T23:16:12Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/ckpdwwj6jqy3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Vrancken's Hearts keep believing to secure landmark win",
+            "desc": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+            "pubDate": "2026-12-17T23:14:55Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Better than Sven's start but ultras unhappy - meet Serie A's shock leaders",
+            "desc": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000.",
+            "pubDate": "2026-12-17T16:29:22Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmn0d6wep3eko?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "British equestrian stars 'blindsided' by Brisbane 2032 decision",
@@ -230,37 +242,55 @@
             "link": "https://www.bbc.co.uk/sport/olympics/articles/cqpv99djj2rno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Smith joins Hearn's expanding rugby stable",
-            "desc": "Northampton and England fly-half Fin Smith confirmed as the latest addition to promoter Eddie Hearn's Matchroom talent agency.",
-            "pubDate": "2026-12-17T13:17:33Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c54gnnzkvpyxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Olympic gold medallist Dixon dies aged 91",
             "desc": "Winter Olympic gold medallist Robin Dixon, known as Lord Glentoran, dies aged 91.",
             "pubDate": "2026-12-17T18:56:31Z",
             "link": "https://www.bbc.co.uk/sport/articles/c84gnnv3925lo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Ex-England star Ince charged with assaulting police officer",
-            "desc": "The ex-Manchester United and Liverpool star was allegedly seen driving above the speed limit.",
-            "pubDate": "2026-12-17T15:31:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm78224qvzq5o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "McIlroy goes close to hole-in-one with putter",
-            "desc": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
-            "pubDate": "2026-12-17T10:44:15Z",
-            "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss"
+            "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+            "desc": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+            "pubDate": "2026-12-17T23:09:32Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-17T19:43:32Z",
+      "fetchedAt": "2026-12-18T00:31:00Z",
       "sections": {
         "top": [
+          {
+            "title": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
+            "desc": "",
+            "pubDate": "2026-12-15T15:03:46Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321?cmp=rss"
+          },
+          {
+            "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+            "desc": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government.",
+            "pubDate": "2026-12-17T17:38:04Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss"
+          },
+          {
+            "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
+            "desc": "",
+            "pubDate": "2026-12-17T15:21:01Z",
+            "link": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652?cmp=rss"
+          },
+          {
+            "title": "Inside the numbers: What we learned from the PWHLPA's salary disclosure",
+            "desc": "Players voted to make their salaries public last season, opening the door for the public to better understand how PWHL teams are built.",
+            "pubDate": "2026-12-17T17:33:37Z",
+            "link": "https://www.cbc.ca/sports/hockey/pwhl/pwhlpa-salary-disclosure-public-2026-9.7466256?cmp=rss"
+          },
+          {
+            "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+            "desc": "The federal Fisheries Department says populations of two aquatic species that haven’t been seen off Canada’s eastern coastline in more than a century are now extinct: the North Atlantic grey whale and the Atlantic walrus.",
+            "pubDate": "2026-12-17T17:41:48Z",
+            "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413?cmp=rss"
+          },
           {
             "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
             "desc": "U.S. Ambassador Pete Hoekstra warned Canada on Thursday that the threat from the White House to hit Canadian auto parts, cars, trucks and steel with 50 per cent tariffs on Jan. 1 should be taken \"very, very seriously.\"",
@@ -268,46 +298,16 @@
             "link": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697?cmp=rss"
           },
           {
-            "title": "Imperial takes Esso, Mobil gift card services offline following cybersecurity incident",
-            "desc": "Imperial says a cybersecurity incident with its third-party gift card provider compromised some activated gift cards. Redemptions, new card activations and online balance inquiries are all unavailable right now as a precaution.",
-            "pubDate": "2026-12-17T14:26:22Z",
-            "link": "https://www.cbc.ca/news/business/imperial-esso-mobil-giftcards-cybersecurity-incident-9.7465996?cmp=rss"
+            "title": "N.W.T. community declares state of emergency over ongoing power outage",
+            "desc": "Power has been out in parts of Aklavik, Tuktoyaktuk and Colville Lake in the last 24 hours as temperatures in the three Northwest Territories communities hovered around –15 C.",
+            "pubDate": "2026-12-17T12:14:19Z",
+            "link": "https://www.cbc.ca/news/canada/north/aklavik-declares-state-of-emergency-over-ongoing-power-outage-9.7465687?cmp=rss"
           },
           {
-            "title": "Transat casts doubt on its survival after posting $358M annual loss",
-            "desc": "Soaring jet fuel prices have cast the future of Transat A.T. Inc. into doubt, the four-decade old travel company said Thursday, as it sent out a dire warning about its survival prospects.",
-            "pubDate": "2026-12-17T13:04:20Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/transat-fuel-costs-9.7465717?cmp=rss"
-          },
-          {
-            "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds",
-            "desc": "A Toronto hospital turns the sac surrounding donated placentas into skin-like bandages that can speed up healing for hard-to-treat wounds. It might sound unusual, but the team says other facilities can learn from their approach.",
-            "pubDate": "2026-12-17T04:00:00Z",
-            "link": "https://www.cbc.ca/news/health/placenta-donation-program-9.7464683?cmp=rss"
-          },
-          {
-            "title": "Justin Trudeau gushes over 'fabulous' relationship with Katy Perry",
-            "desc": "Former prime minister Justin Trudeau has made the news for a lot of reasons over the years, but these days his name most frequently graces the headlines alongside partner Katy Perry — and while paps over press corps has been an adjustment, he says, dating the popstar is \"fabulous.\"",
-            "pubDate": "2026-12-17T13:38:57Z",
-            "link": "https://www.cbc.ca/news/entertainment/justin-trudeau-katy-perry-9.7465874?cmp=rss"
-          },
-          {
-            "title": "Republican Congress quickly overrides Trump veto on new Epstein bill",
-            "desc": "The Republican-controlled Congress voted overwhelmingly on Thursday to override President Donald Trump's veto of legislation that would force his administration to release more files related to the late sex offender Jeffrey Epstein, in a dramatic sign of his waning influence in Washington.",
-            "pubDate": "2026-12-17T11:42:54Z",
-            "link": "https://www.cbc.ca/news/world/us-congress-veto-override-votes-epstein-9.7465463?cmp=rss"
-          },
-          {
-            "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
-            "desc": "Prime Minister Mark Carney poked fun on Thursday at U.S. President Donald Trump's penchant for putting his name on the properties he owns, including at the summit site where leaders met this week for the G20 meeting.",
-            "pubDate": "2026-12-17T12:32:30Z",
-            "link": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652?cmp=rss"
-          },
-          {
-            "title": "Michael Jackson's estate claims Paris Jackson's legal challenge filled with 'factual errors' and 'vitriol'",
-            "desc": "Michael Jackson's estate is firing back after the King of Pop's daughter Paris Jackson filed a request to have a judge force the estate to give Jackson and her siblings $600 million US. In a response to Jackson's request, an attorney for longtime estate executor John Brancan pushed back on some of her claims.",
-            "pubDate": "2026-12-17T13:19:22Z",
-            "link": "https://www.cbc.ca/news/entertainment/michael-jackson-family-trust-9.7465782?cmp=rss"
+            "title": "Medicine Hat-based drone company doubling in size with new defence partnership",
+            "desc": "A drone maker in Medicine Hat, Alta., is expanding thanks to a new agreement with a major defence company. Landing Zones Canada will double its workforce as it upgrades its high-altitude unmanned aircraft through a partnership with Lockheed Martin Canada.",
+            "pubDate": "2026-12-17T18:33:58Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208?cmp=rss"
           }
         ],
         "world": [
@@ -362,55 +362,67 @@
         ],
         "canada": [
           {
-            "title": "Why experts recommend password managers to shield against cyberattacks",
-            "desc": "The federal government is urging Canadians to use password managers as fears of AI-assisted cyberattacks escalate. CBC News spoke with experts on Wednesday who explained why it's definitely a good idea, even if it's not a perfect cybersecurity solution.",
-            "pubDate": "2026-12-17T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/why-should-you-use-a-password-manager-9.7464753?cmp=rss"
+            "title": "N.W.T. community declares state of emergency over ongoing power outage",
+            "desc": "Power has been out in parts of Aklavik, Tuktoyaktuk and Colville Lake in the last 24 hours as temperatures in the three Northwest Territories communities hovered around –15 C.",
+            "pubDate": "2026-12-17T12:14:19Z",
+            "link": "https://www.cbc.ca/news/canada/north/aklavik-declares-state-of-emergency-over-ongoing-power-outage-9.7465687?cmp=rss"
           },
           {
-            "title": "Computer repair man under investigation in intimate images case involving more than 100 alleged victims",
-            "desc": "The RCMP in Nova Scotia say they are investigating a computer repair man they believe was in possession of intimate images of at least 125 people whose devices he was fixing. No one has been charged, but the RCMP say they have seized 2,500 hard drives.",
-            "pubDate": "2026-12-17T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/computer-repair-man-intimate-images-investigation-women-speaking-out-9.7464680?cmp=rss"
+            "title": "Medicine Hat-based drone company doubling in size with new defence partnership",
+            "desc": "A drone maker in Medicine Hat, Alta., is expanding thanks to a new agreement with a major defence company. Landing Zones Canada will double its workforce as it upgrades its high-altitude unmanned aircraft through a partnership with Lockheed Martin Canada.",
+            "pubDate": "2026-12-17T18:33:58Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/landing-zones-lockheed-martin-medicine-hat-9.7466208?cmp=rss"
           },
           {
-            "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador",
-            "desc": "U.S. Ambassador Pete Hoekstra warned Canada on Thursday that the threat from the White House to hit Canadian auto parts, cars, trucks and steel with 50 per cent tariffs on Jan. 1 should be taken \"very, very seriously.\"",
-            "pubDate": "2026-12-17T12:50:17Z",
-            "link": "https://www.cbc.ca/news/politics/hoekstra-carney-trump-tariffs-january-threat-9.7465697?cmp=rss"
+            "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+            "desc": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government.",
+            "pubDate": "2026-12-17T17:38:04Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss"
           },
           {
-            "title": "How a Canadian hospital turns discarded placentas into innovative way to heal wounds",
-            "desc": "A Toronto hospital turns the sac surrounding donated placentas into skin-like bandages that can speed up healing for hard-to-treat wounds. It might sound unusual, but the team says other facilities can learn from their approach.",
-            "pubDate": "2026-12-17T04:00:00Z",
-            "link": "https://www.cbc.ca/news/health/placenta-donation-program-9.7464683?cmp=rss"
+            "title": "North Atlantic grey whale officially extinct in Canada after a century of no sightings",
+            "desc": "The federal Fisheries Department says populations of two aquatic species that haven’t been seen off Canada’s eastern coastline in more than a century are now extinct: the North Atlantic grey whale and the Atlantic walrus.",
+            "pubDate": "2026-12-17T17:41:48Z",
+            "link": "https://www.cbc.ca/news/science/atlantic-grey-whale-walrus-extinct-9.7466413?cmp=rss"
           },
           {
-            "title": "New Churchill Falls deal is the best one, insists lead negotiator — refuting committee's criticisms",
-            "desc": "\"We have long-term value for the province of Newfoundland and Labrador and we have protected ourselves against construction risk, cost overrun for construction projects, including Gull island,\" lead negotiator Gary Smith told reporters on Friday.",
-            "pubDate": "2026-12-17T07:48:03Z",
-            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/negotiating-team-irc-9.7465106?cmp=rss"
+            "title": "Health-care numbers, addresses, SINs: here’s what hackers got in Alberta’s cyberattack",
+            "desc": "",
+            "pubDate": "2026-12-15T15:03:46Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-health-care-numbers-sins-9.7466321?cmp=rss"
           },
           {
-            "title": "This site says it sells handmade crafts, but the details don’t add up",
-            "desc": "There’s something a little off with a site selling goods it describes as crafted by hand in a quaint workshop near the waterfront in Lunenburg, N.S.",
-            "pubDate": "2026-12-17T05:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/craft-folk-site-verifying-images-stories-canadian-crafters-9.7463692?cmp=rss"
+            "title": "Liberals' lawful access bill receives royal assent, but its troubles aren't over",
+            "desc": "After a year-and-a-half of heated debate and rewrites, the Liberal government's bill giving police and spies easier access to Canadians' information during investigations is now law.",
+            "pubDate": "2026-12-17T16:20:55Z",
+            "link": "https://www.cbc.ca/news/politics/bill-c-22-lawful-access-privacy-surveillance-court-9.7466004?cmp=rss"
           },
           {
-            "title": "Back from G20, Carney jokes about how Trump's name was everywhere",
-            "desc": "Prime Minister Mark Carney poked fun on Thursday at U.S. President Donald Trump's penchant for putting his name on the properties he owns, including at the summit site where leaders met this week for the G20 meeting.",
-            "pubDate": "2026-12-17T12:32:30Z",
-            "link": "https://www.cbc.ca/news/politics/g20-trump-miami-resort-carney-9.7465652?cmp=rss"
+            "title": "Challenge of Sask.'s pronoun legislation no longer headed to Supreme Court",
+            "desc": "UR Pride and the Government of Saskatchewan have withdrawn their separate appeals to the Supreme Court. They will now head back to the Court of King's Bench for arguments.",
+            "pubDate": "2026-12-17T16:27:42Z",
+            "link": "https://www.cbc.ca/news/canada/saskatchewan/sask-bill-137-challenge-9.7466239?cmp=rss"
           },
           {
-            "title": "Blood Tribe accepts $842M settlement in land claim suit after nearly 50-year fight",
-            "desc": "A long-running dispute reached a milestone after the Blood Tribe chief and council accepted Ottawa’s take-it-or-leave-it offer. The $842-million settlement covers two claims related to land rights.",
-            "pubDate": "2026-12-17T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/calgary/blood-tribe-settlement-9.7464744?cmp=rss"
+            "title": "Alberta government extending fuel tax relief through March 2027",
+            "desc": "The Alberta government will extend the full 13-cent-per-litre fuel tax relief until March 31, 2027. In early November, the province projected an $8.5 billion surplus. Minister of Finance Jason Nixon said on Thursday that surplus is a big reason why the province is extending relief.",
+            "pubDate": "2026-12-17T16:26:02Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-extending-fuel-tax-relief-through-march-2027-9.7466269?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Former B.C. premier David Eby stepping down as MLA after disastrous snap election",
+            "desc": "Former B.C. NDP premier David Eby is stepping down as MLA months after he called a snap election that led to the party being ousted from government.",
+            "pubDate": "2026-12-17T17:38:04Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/david-eby-stepping-down-mla-9.7466485?cmp=rss"
+          },
+          {
+            "title": "Up to 30 cm of snow expected on Coquihalla Highway between Hope and Merritt",
+            "desc": "A system moving in from the Pacific is expected to bring cold, wet snow starting Thursday evening.",
+            "pubDate": "2026-12-17T18:03:12Z",
+            "link": "https://www.cbc.ca/news/coquihalla-winter-driving-snow-weather-9.7466505?cmp=rss"
+          },
           {
             "title": "B.C. cancels Massey Tunnel replacement project in favour of bridge crossing",
             "desc": "The B.C. government is cancelling a project currently underway to replace the George Massey Tunnel, saying it will build a new bridge over the Fraser River instead.",
@@ -424,16 +436,16 @@
             "link": "https://www.cbc.ca/sports/mls-cup-final-thomas-muller-vancouver-whitecaps-vow-9.7465660?cmp=rss"
           },
           {
+            "title": "CBC B.C.'s Make the Season Kind event has raised more than $1.9M for food banks",
+            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986. Here's how you can participate in Make the Season Kind events across the province on Friday.",
+            "pubDate": "2026-12-04T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
+          },
+          {
             "title": "How Katy Cheung's B.C. and Hong Kong roots helped her win this year’s Top Chef Canada",
             "desc": "Vancouver-born chef Katy Cheung draws on her Hong Kong roots and Pacific Northwest ingredients to win Top Chef Canada — after finishing third in last year's competition.",
             "pubDate": "2026-12-17T09:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/katy-cheung-top-chef-winner-vancouver-hong-kong-cooking-9.7464114?cmp=rss"
-          },
-          {
-            "title": "CBC B.C.'s Make the Season Kind event has raised more than $1.8M for food banks",
-            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986. Here's how you can participate in Make the Season Kind events across the province on Friday.",
-            "pubDate": "2026-12-04T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
           },
           {
             "title": "B.C. premier doesn't rule out book bans as government reviews learning material in schools",
@@ -446,68 +458,56 @@
             "desc": "City staff say  the Vancouver Charter  — which sets out much of the city's unique municipal powers — restricts how much the city can regulate cats.",
             "pubDate": "2026-12-17T07:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-cat-funding-boost-9.7464857?cmp=rss"
-          },
-          {
-            "title": "'Namgis Nation plans community consultations on how to use $51M settlement",
-            "desc": "The influx of funds for the nation has generated a lot of discussion in the community about how the money should be spent, says nation member Colleen Smith.",
-            "pubDate": "2026-12-17T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/namgis-specific-claim-51-million-settlement-9.7464636?cmp=rss"
-          },
-          {
-            "title": "Nanaimo approves $85K of social development grants, but questions on process remain",
-            "desc": "Tense debate last week almost delayed grant funding for seven community development programs in the City of Nanaimo. In the end, funding was approved, but questions remain about the role council plays in deciding what programs get funded.",
-            "pubDate": "2026-12-17T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/nanaimo-approves-85-000-social-development-grants-questions-remain-process-9.7464878?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Canadian linebacker Jaylen Smith re-signs with Winnipeg Blue Bombers",
-            "desc": "WINNIPEG — The Winnipeg Blue Bombers have signed Canadian linebacker Jaylen Smith to a two-year contract extension through the 2028 CFL season, the team announced Thursday.",
-            "pubDate": "2026-12-17T19:34:26Z",
-            "link": "https://www.nsnews.com/national-sports/canadian-linebacker-jaylen-smith-re-signs-with-winnipeg-blue-bombers-13144516"
+            "title": "Could WestJet flight attendants go on strike? Here's what you need to know",
+            "desc": "It could impact numerous Vancouver flights.",
+            "pubDate": "2026-12-18T00:15:03Z",
+            "link": "https://www.nsnews.com/highlights/westjet-strike-vancouver-flights-dec-2026-13145856"
           },
           {
-            "title": "House ethics panel refers Rep. Andy Ogles for possible prosecution after finding evidence of crimes",
-            "desc": "WASHINGTON (AP) — The House Ethics Committee referred GOP Rep. Andy Ogles of Tennessee to the Justice Department on Thursday after finding substantial evidence of potential violations of federal criminal law.",
-            "pubDate": "2026-12-17T19:33:56Z",
-            "link": "https://www.nsnews.com/world-news/house-ethics-panel-refers-rep-andy-ogles-for-possible-prosecution-after-finding-evidence-of-crimes-13144512"
+            "title": "Former B.C. premier David Eby to leave elected office after NDP leadership race",
+            "desc": "VANCOUVER — David Eby, who rose from rights activist to B.C. premier before calling a snap election that ejected his NDP government in October, has announced he will leave elected office after the party holds a leadership contest.",
+            "pubDate": "2026-12-17T23:59:42Z",
+            "link": "https://www.nsnews.com/national-news/former-bc-premier-david-eby-to-leave-elected-office-after-ndp-leadership-race-13145993"
           },
           {
-            "title": "N.L. negotiators push back at criticism of energy deal with Hydro-Québec",
-            "desc": "ST. JOHN'S — Negotiators for Newfoundland and Labrador are pushing back against a critique of the province’s tentative Churchill River energy agreement with Hydro-Québec.",
-            "pubDate": "2026-12-17T19:30:51Z",
-            "link": "https://www.nsnews.com/national-business/nl-negotiators-push-back-at-criticism-of-energy-deal-with-hydro-quebec-13144514"
+            "title": "Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting",
+            "desc": "CANBERRA, Australia (AP) — A major independent inquiry into antisemitism in Australia has said in its final report that there was no intelligence failure among the country’s security and law enforcement agencies that could have prevented the deadly 2",
+            "pubDate": "2026-12-17T23:57:59Z",
+            "link": "https://www.nsnews.com/world-news/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-shooting-13146255"
           },
           {
-            "title": "N.L. negotiators push back at criticism of energy deal with Hydro-Québec",
-            "desc": "ST. JOHN'S — Negotiators for Newfoundland and Labrador are pushing back against a critique of the province’s tentative Churchill River energy agreement with Hydro-Québec.",
-            "pubDate": "2026-12-17T19:30:51Z",
-            "link": "https://www.nsnews.com/the-mix/nl-negotiators-push-back-at-criticism-of-energy-deal-with-hydro-quebec-13144509"
+            "title": "B.C. man sentenced to 8 1/2 years for a dozen massage therapy sexual assaults",
+            "desc": "SURREY — Police say a former massage therapist has been sentenced to 8 1/2 years in custody for a dozen sexual assaults spanning more than a decade in Surrey, B.C.  RCMP say Leonard Krekic received his sentence on Dec.",
+            "pubDate": "2026-12-17T23:55:59Z",
+            "link": "https://www.nsnews.com/bc-news/bc-man-sentenced-to-8-12-years-for-a-dozen-massage-therapy-sexual-assaults-13146252"
           },
           {
-            "title": "Raptors star Leonard to miss at least two months after arthroscopic knee surgery",
-            "desc": "TORONTO — Toronto Raptors forward Kawhi Leonard will miss at least two more months following arthroscopic surgery on his left knee.  The Raptors announced on Thursday that Leonard had the operation.",
-            "pubDate": "2026-12-17T19:28:24Z",
-            "link": "https://www.nsnews.com/national-sports/raptors-star-leonard-to-miss-at-least-two-months-after-arthroscopic-knee-surgery-13144517"
+            "title": "Activist to premier: Some facts on B.C.'s David Eby, who is leaving elected politics",
+            "desc": "David Eby says he will step down from elected politics after a career that saw him become premier of British Columbia before a crushing defeat for the NDP in October's snap election.",
+            "pubDate": "2026-12-17T23:55:25Z",
+            "link": "https://www.nsnews.com/national-news/activist-to-premier-some-facts-on-bcs-david-eby-who-is-leaving-elected-politics-13146124"
           },
           {
-            "title": "Banking regulator OSFI maintains domestic stability buffer at three per cent",
-            "desc": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
-            "pubDate": "2026-12-17T19:17:11Z",
-            "link": "https://www.nsnews.com/national-business/banking-regulator-osfi-maintains-domestic-stability-buffer-at-three-per-cent-13143743"
+            "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
+            "desc": "Chorus Aviation Inc. says it has entered into an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife from private equity firm Clairvest Group Inc.",
+            "pubDate": "2026-12-17T23:55:08Z",
+            "link": "https://www.nsnews.com/the-mix/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group-13146254"
           },
           {
-            "title": "Banking regulator OSFI maintains domestic stability buffer at three per cent",
-            "desc": "The federal banking regulator says it is maintaining its domestic stability buffer at three per cent.",
-            "pubDate": "2026-12-17T19:17:11Z",
-            "link": "https://www.nsnews.com/the-mix/banking-regulator-osfi-maintains-domestic-stability-buffer-at-three-per-cent-13143742"
+            "title": "Chorus Aviation agrees to acquire Air Tindi and other assets from Clairvest Group",
+            "desc": "Chorus Aviation Inc. says it has entered into an agreement to acquire Air Tindi, Discovery Mining Services and a portfolio of aviation-related real estate in Yellowknife from private equity firm Clairvest Group Inc.",
+            "pubDate": "2026-12-17T23:55:08Z",
+            "link": "https://www.nsnews.com/national-business/chorus-aviation-agrees-to-acquire-air-tindi-and-other-assets-from-clairvest-group-13146257"
           },
           {
-            "title": "The Whitecaps fight for MLS immortality on Friday. Here's everything you need to know",
-            "desc": "Only re-sale tickets are available as of Thursday morning, with prices topping out at close to $3,000.",
-            "pubDate": "2026-12-17T19:15:00Z",
-            "link": "https://www.nsnews.com/highlights/whitecaps-mls-final-everything-you-need-to-know-13143590"
+            "title": "B.C. First Nations leaders call AG Elliott’s new litigation path ‘political theatre’",
+            "desc": "Attorney General Caroline Elliott seeks more flexibility in Indigenous litigation, prompting B.C. First Nations leaders to warn of a return to a more adversarial approach.",
+            "pubDate": "2026-12-17T23:45:00Z",
+            "link": "https://www.nsnews.com/economy-law-politics/bc-first-nations-leaders-call-ag-elliotts-new-litigation-path-political-theatre-13145397"
           }
         ]
       },
