@@ -2,14 +2,38 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-18T21:56:03Z",
+      "fetchedAt": "2026-12-19T05:04:14Z",
       "sections": {
         "top": [
           {
-            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-            "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-            "pubDate": "2026-12-18T16:03:19Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "pubDate": "2026-12-19T03:02:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "pubDate": "2026-12-18T23:54:54Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Emotional testimony and an apology: Inside Luigi Mangione’s sentencing",
+            "desc": "Luigi Mangione was sentenced to more than 35 years in prison after admitting to killing healthcare boss Brian Thompson in New York in 2024.",
+            "pubDate": "2026-12-19T00:16:22Z",
+            "link": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+            "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+            "pubDate": "2026-12-19T04:28:08Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
+            "desc": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
+            "pubDate": "2026-12-19T00:27:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Chris Mason: Burnham seems determined to scrap the Lords - but can he deliver?",
@@ -18,16 +42,92 @@
             "link": "https://www.bbc.co.uk/news/articles/cqn0d03ywprro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-            "desc": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-            "pubDate": "2026-12-18T20:19:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Woman suffers life-threatening injuries as three hurt on Glasgow Carnival ride",
             "desc": "Police Scotland say a 21-year-old woman and and a nine-year-old girl were also taken to hospital by ambulance.",
             "pubDate": "2026-12-18T21:12:38Z",
             "link": "https://www.bbc.co.uk/news/articles/cw3dgde9kxrxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+            "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+            "pubDate": "2026-12-18T22:46:45Z",
+            "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "world": [
+          {
+            "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+            "desc": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+            "pubDate": "2026-12-18T23:54:54Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
+            "desc": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
+            "pubDate": "2026-12-19T00:12:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
+            "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
+            "pubDate": "2026-12-18T21:45:15Z",
+            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Release of new Epstein files face uncertain path even with new law, legal experts say",
+            "desc": "The Trump administration has threatened a legal fight over the new Epstein law - and legal experts say it could delay any new revelations in the case.",
+            "pubDate": "2026-12-19T03:33:24Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
+            "desc": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
+            "pubDate": "2026-12-18T19:55:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony ",
+            "desc": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
+            "pubDate": "2026-12-19T00:33:50Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
+            "desc": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
+            "pubDate": "2026-12-18T21:18:24Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Japan approves major defence spending boost in response to 'strong sense of crisis'",
+            "desc": "The plan said China was Japan's \"greatest strategic challenge\", prompting Beijing to accuse Tokyo of threatening regional peace.",
+            "pubDate": "2026-12-19T03:10:23Z",
+            "link": "https://www.bbc.co.uk/news/articles/c804w4evprzko?at_medium=RSS&at_campaign=rss"
+          }
+        ],
+        "uk": [
+          {
+            "title": "Cambridge chancellor denies misconduct towards students after university investigation",
+            "desc": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
+            "pubDate": "2026-12-19T03:02:12Z",
+            "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
+            "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
+            "pubDate": "2026-12-18T16:03:19Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Grooming gangs made victims 'dig their own graves', inquiry told",
+            "desc": "Jayne Senior, who helped expose child sexual exploitation in Rotherham, gives evidence to a national inquiry.",
+            "pubDate": "2026-12-18T22:46:45Z",
+            "link": "https://www.bbc.co.uk/news/articles/crgj3j26q4x4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Sir Ranulph Fiennes' sister-in-law says power of attorney ruling a 'massive relief'",
+            "desc": "The explorer's relative tells BBC Newsnight a court ruling raises hopes his family will be able to visit him.",
+            "pubDate": "2026-12-19T04:28:08Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Government publishes data on foreign national convictions after legal challenge",
@@ -42,116 +142,16 @@
             "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-            "desc": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-            "pubDate": "2026-12-18T19:55:02Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Analysis: Republican loyalty to Trump in Congress comes crashing down after Epstein veto",
-            "desc": "Between a fierce rebuke on a Epstein bill and his commerce secretary being grilled for hours, Trump got a preview of what an adversarial Congress will look like next month, writes the BBC's Anthony Zurcher.",
-            "pubDate": "2026-12-18T02:38:57Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "world": [
-          {
-            "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-            "desc": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-            "pubDate": "2026-12-18T21:45:15Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial",
-            "desc": "\"We are standing here, not because of hatred but because of love,\" his cousin told the crowd, which included immigrants and people who'd never met \"Jacky\".",
-            "pubDate": "2026-12-18T19:55:02Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Rihanna says her 'spirit just fell out of my body' during shooting at her house",
-            "desc": "In newly unsealed court testimony, the singer recounts dropping to the ground and crawling as bullets flew through her Beverly Hills property.",
-            "pubDate": "2026-12-18T20:23:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Chile firefighters and forestry workers get long jail terms for starting deadly blazes",
-            "desc": "Seven defendants are each jailed to between 20 and 38 years for starting fires that killed 138 people in 2024.",
-            "pubDate": "2026-12-18T21:18:24Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Justin Timberlake tells documentary he was abused as a toddler",
-            "desc": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-            "pubDate": "2026-12-18T12:49:23Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "UN peacekeepers to phase out Lebanon withdrawal over next year",
-            "desc": "The United Nations Security Council has voted to adopt a resolution that allows the peacekeeping mission in Lebanon to continue to carry out some activities after the end of the force's mandate.",
-            "pubDate": "2026-12-18T19:57:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "German states back commission to assess possible ban on far-right AfD",
-            "desc": "Twelve of Germany's 16 states have backed the move to examine whether a ban on the AfD would be possible under the constitution.",
-            "pubDate": "2026-12-18T15:51:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Black man stopped by police nearly a dozen times wins landmark Canada court case",
-            "desc": "Canada's Supreme Court threw out part of Quebec's highway safety law that allowed random traffic stops, saying it had opened the door to racial profiling.",
-            "pubDate": "2026-12-18T19:09:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/c64gnge034p7o?at_medium=RSS&at_campaign=rss"
-          }
-        ],
-        "uk": [
-          {
-            "title": "Britain can't be a 'museum state', says Burnham on Lords plans",
-            "desc": "The PM tells the BBC his proposals would better represent the whole country - but the Tories say they are a \"distraction\".",
-            "pubDate": "2026-12-18T16:03:19Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9rkggkp74lpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Sir Ranulph Fiennes' wife has power of  attorney suspended over 'welfare concerns'",
-            "desc": "Concerns had been raised by relatives about the welfare of the 82-year-old British explorer.",
-            "pubDate": "2026-12-18T20:19:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/cr4gngq496nyo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Schoolgirl from viral BBC clip now senior lawyer with an OBE",
-            "desc": "Polly Weitzman featured in a 1971 clip that has gone viral after the answers she and Vivienne Cole gave on gender equality.",
-            "pubDate": "2026-12-18T12:28:24Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck4gnn13rr6mo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Huge demand for Grand Theft Auto VI drives up shop sales",
-            "desc": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
-            "pubDate": "2026-12-18T10:28:56Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Boy detained for 15 years for school murder attempt",
             "desc": "The boy, who is 16, had a hatred of women and was obsessed with killers, his trial hears.",
             "pubDate": "2026-12-18T16:09:11Z",
             "link": "https://www.bbc.co.uk/news/articles/c6e9kklepmvgo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "UK's first plastic wet wipes ban begins in Wales but enforcement is limited",
-            "desc": "Welsh ministers say enforcement will be limited until the rest of the UK introduces bans in 2027.",
-            "pubDate": "2026-12-18T06:03:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Girlfriend will help choose my new eyes, says blind BBC journalist after surgery",
             "desc": "The BBC News correspondent underwent a rare bilateral eye evisceration surgery earlier this month due to extreme pain.",
             "pubDate": "2026-12-18T10:22:03Z",
             "link": "https://www.bbc.co.uk/news/articles/cwdr117m45pvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Strictly's first deaf contestant rarely goes to theatre because shows are not captioned",
-            "desc": "Rose Ayling-Ellis said productions that offer captions often do so for a few performances each year.",
-            "pubDate": "2026-12-18T13:59:57Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwnv444rl810o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -212,6 +212,12 @@
             "link": "https://www.bbc.co.uk/sport/cricket/articles/c6r7g7nrxj5vo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Russell leads Bath to record away win at Newcastle",
+            "desc": "Finn Russell scores two tries and enjoys a 100% success rate with the boot as Bath overwhelm Newcastle Red Bulls.",
+            "pubDate": "2026-12-18T23:07:20Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cv36gly600e8o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Nyoni - the teenage midfielder who saved Liverpool a fortune",
             "desc": "Liverpool's teenage midfielder Trey Nyoni discusses how he has exceeded his own expectations this season, scoring the \"perfect goal\" and working under Andoni Iraola.",
             "pubDate": "2026-12-18T17:19:03Z",
@@ -224,10 +230,10 @@
             "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Diaz and Upamecano earn Bayern win over Werder Bremen",
-            "desc": "Watch highlights as Bayern Munich end 2026 with a comfortable home win over Werder Bremen in the Bundesliga.",
-            "pubDate": "2026-12-18T21:46:09Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cr4gngwy0l24o?at_medium=RSS&at_campaign=rss"
+            "title": "Van Gerwen through and Coates beats Wright",
+            "desc": "Three-time winner Michael van Gerwen progresses at the PDC World Championship after 20-year-old Henry Coates knocks out two-time champion Peter Wright.",
+            "pubDate": "2026-12-18T21:14:45Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Why Arsenal spent £850k to make Cushing head coach",
@@ -236,36 +242,48 @@
             "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Debutant Coates, 20, beats two-time winner Wright",
-            "desc": "Debutant Henry Coates produces a scintillating display to beat two-time winner Peter Wright at the PDC World Championship.",
-            "pubDate": "2026-12-18T21:14:45Z",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/crz6q6xyge6yo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Chiesa seeking Liverpool exit - Saturday's gossip",
             "desc": "Federico Chiesa wants Serie A return, Real Madrid hope to complete JJ Gabriel signing, and Bruno Fernandes is wanted by European trio.",
             "pubDate": "2026-12-18T20:53:24Z",
             "link": "https://www.bbc.co.uk/sport/football/articles/ck3wgwpjpypjo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Football regulator opens investigation into Hull City ",
-            "desc": "The independent football regulator begins an investigation into a potential breach of the Football Governance Act at Hull City.",
-            "pubDate": "2026-12-18T16:40:25Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cj3vgvk9g54zo?at_medium=RSS&at_campaign=rss"
+            "title": "Dujardin secures double triumph in London",
+            "desc": "Three-time Olympic champion Charlotte Dujardin makes it two wins in two days as she rides Brave Heart to victory in the dressage World Cup freestyle event at the London International Horse Show.",
+            "pubDate": "2026-12-18T18:45:50Z",
+            "link": "https://www.bbc.co.uk/sport/equestrian/articles/cr78289l533go?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-18T21:56:05Z",
+      "fetchedAt": "2026-12-19T05:04:15Z",
       "sections": {
         "top": [
           {
-            "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
-            "desc": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said ​he hoped his plea and sentence would give Thompson's family \"some measure of peace and healing.\"",
-            "pubDate": "2026-12-18T16:25:34Z",
-            "link": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss"
+            "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
+            "desc": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex offender Jeffrey Epstein.",
+            "pubDate": "2026-12-18T16:40:10Z",
+            "link": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725?cmp=rss"
+          },
+          {
+            "title": "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
+            "desc": "",
+            "pubDate": "2026-12-18T19:30:14Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss"
+          },
+          {
+            "title": "Tim Hortons removes seating, washroom access over safety at Kamloops, B.C., location",
+            "desc": "A Tim Hortons restaurant in downtown Kamloops, B.C., has removed all of its dining room seating and blocked off bathroom access due to concerns over safety.",
+            "pubDate": "2026-12-18T17:18:53Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/tim-hortons-removes-seats-kamloops-b-c-9.7468074?cmp=rss"
+          },
+          {
+            "title": "Major League Baseball to bar ballclubs from wearing Pride Night hats, uniforms",
+            "desc": "Major League Baseball will no longer allow clubs to wear special uniforms or hats for Pride Night celebrations as the Los Angeles Dodgers and San Francisco Giants had been able to do since 2023.",
+            "pubDate": "2026-12-18T22:35:00Z",
+            "link": "https://www.cbc.ca/sports/baseball/mlb/mlb-pride-night-uniforms-manfred-9.7468597?cmp=rss"
           },
           {
             "title": "New U.S. beef label rule would make stores sell Canadian beef for less, packers warn",
@@ -274,40 +292,22 @@
             "link": "https://www.cbc.ca/news/world/us-beef-label-canadian-impact-9.7467853?cmp=rss"
           },
           {
-            "title": "'Very bad and getting worse': Why the legal saga keeps swirling around Andrew Mountbatten-Windsor",
-            "desc": "If the former prince now known as Andrew Mountbatten-Windsor was expecting to keep a lower profile this year, a new documentary is only drawing him closer to the ongoing legal saga surrounding his friendship with the late convicted sex offender Jeffrey Epstein.",
-            "pubDate": "2026-12-18T16:40:10Z",
-            "link": "https://www.cbc.ca/news/world/andrew-mountbatten-windsor-channel-four-documentary-legal-issues-9.7466725?cmp=rss"
+            "title": "The National |  Firefighters traumatized by CFB Wainwright rescue: Union ",
+            "desc": "Dec. 18, 2026 | Firefighters traumatized by rescue efforts during the CFB Wainwright disaster say Ottawa abandoned them. The Supreme Court rules that random Quebec police stops violate Black drivers' rights. And, Dunesday takes aim at Barbenheimer.",
+            "pubDate": "2026-12-18T21:00:00Z",
+            "link": "https://www.cbc.ca/player/play/9.4236164?cmp=rss"
           },
           {
-            "title": "Acclaimed Montreal-born actress Geneviève Bujold dies at 84",
-            "desc": "Montreal-born actress Geneviève Bujold died early Friday morning in Los Angeles. She was 84 years old.",
-            "pubDate": "2026-12-18T13:45:59Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/montreal-actor-genevieve-bujold-dies-9.7467580?cmp=rss"
+            "title": "Luigi Mangione sentenced to more than 35 years in prison in killing of UnitedHealthcare CEO",
+            "desc": "Luigi Mangione was sentenced to more than 35 years in U.S. federal prison for stalking and fatally shooting health insurance executive Brian Thompson on a Manhattan sidewalk in 2024. Mangione had apologized in court and said ​he hoped his plea and sentence would give Thompson's family \"some measure of peace and healing.\"",
+            "pubDate": "2026-12-18T16:25:34Z",
+            "link": "https://www.cbc.ca/news/world/luigi-mangione-sentencing-9.7466993?cmp=rss"
           },
           {
-            "title": "Random police stops in Quebec unjustifiably violate Black drivers’ rights, Supreme Court rules",
-            "desc": "",
-            "pubDate": "2026-12-18T08:55:23Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss"
-          },
-          {
-            "title": "No sign of American fugitive in Canada after plane found abandoned in Quebec",
-            "desc": "Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
-            "pubDate": "2026-12-18T15:56:27Z",
-            "link": "https://www.cbc.ca/news/world/new-hampshire-manhunt-plane-quebec-9.7467774?cmp=rss"
-          },
-          {
-            "title": "At least 3 infants in Gaza have died from extreme cold since winter began, officials say",
-            "desc": "A one-month-old baby, Raja Abu Hatab, has died in the Gaza Strip from extreme cold after spending six days in intensive care at the Nasser Medical Complex. Raja is one of at least three children who have died from the cold since the beginning of winter, according to the Palestinian Ministry of Health.",
-            "pubDate": "2026-12-18T15:36:16Z",
-            "link": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss"
-          },
-          {
-            "title": "Arizona State ignored safety rules before and after workout that led to hockey player's collapse, report says",
-            "desc": "After submitting an approval request for a locker-room talk – not a boot-camp – Arizona State University hockey staff watched from a distance as a military special forces veteran put players through an intense workout during an extreme heat warning, according to an independent report. The report, commissioned by the university, found numerous failures to follow school policy.",
-            "pubDate": "2026-12-18T11:46:26Z",
-            "link": "https://www.cbc.ca/news/canada/hamilton/matthew-mayich-collapse-arizona-state-hockey-9.7467213?cmp=rss"
+            "title": "Federal government launches first national strategy for the elimination of tuberculosis",
+            "desc": "The federal government has released its first national strategy on the elimination of tuberculosis in Canada, an initiative that advocates have spent years calling for.",
+            "pubDate": "2026-12-18T18:48:44Z",
+            "link": "https://www.cbc.ca/news/health/tuberculosis-national-strategy-9.7468248?cmp=rss"
           }
         ],
         "world": [
@@ -328,6 +328,12 @@
             "desc": "A one-month-old baby, Raja Abu Hatab, has died in the Gaza Strip from extreme cold after spending six days in intensive care at the Nasser Medical Complex. Raja is one of at least three children who have died from the cold since the beginning of winter, according to the Palestinian Ministry of Health.",
             "pubDate": "2026-12-18T15:36:16Z",
             "link": "https://www.cbc.ca/news/world/children-die-cold-gaza-strip-9.7467761?cmp=rss"
+          },
+          {
+            "title": "U.S. soldier convicted of wire fraud in case involving Polymarket bets and Nicolás Maduro raid",
+            "desc": "A U.S. army soldier on the team that captured ex-Venezuelan president Nicolás Maduro has been convicted of wire fraud in a case involving accusations that he used inside knowledge to win $400,000 US in Polymarket bets involving Maduro's downfall.",
+            "pubDate": "2026-12-18T18:48:26Z",
+            "link": "https://www.cbc.ca/news/world/soldier-convicted-polymarket-maduro-betting-9.7468301?cmp=rss"
           },
           {
             "title": "Mourners chant 'We are Jacky' at funeral of Chinese man beaten in NYC subway station",
@@ -352,15 +358,39 @@
             "desc": "Elizabeth Holmes, the disgraced founder of Theranos, has launched another effort to get out of prison after accessing what her lawyers describe as \"critical data\" for her defence, according to court documents filed on Thursday.",
             "pubDate": "2026-12-18T08:11:51Z",
             "link": "https://www.cbc.ca/news/world/elizabeth-holmes-seeks-overturn-conviction-9.7466987?cmp=rss"
-          },
-          {
-            "title": "How a Nigerian student used AI to scam a Canadian man out of thousands of dollars",
-            "desc": "A crypto investment operation and associated accounts were shut down after CBC's visual investigations team discovered the code behind it, and found a Nigerian student's chats with AI as he scammed his victims.",
-            "pubDate": "2026-12-18T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/cbc-investigates-global-crypto-scam-powered-by-ai-code-9.7466002?cmp=rss"
           }
         ],
         "canada": [
+          {
+            "title": "Son accused of killing father finishes testifying at own murder trial",
+            "desc": "Jackson Doyle, who has pleaded not guilty to first-degree murder, faced cross-examination for a fourth straight day.",
+            "pubDate": "2026-12-18T17:41:23Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/accused-father-son-murder-jackson-doyle-9.7468114?cmp=rss"
+          },
+          {
+            "title": "At least 800 Parks Canada jobs safe from cuts, union says",
+            "desc": "Parks Canada is expected to tell about 800 employees their jobs are no longer at risk on Friday, according to their union. The news follows Ottawa's announcement of $40 million in additional funding and a reversal of planned cuts to park warden positions.",
+            "pubDate": "2026-12-18T16:23:47Z",
+            "link": "https://www.cbc.ca/news/canada/north/parks-canada-job-cuts-800-employees-union-9.7467914?cmp=rss"
+          },
+          {
+            "title": "B.C. vacancy tax brings in $77M in 2025, as provincial review underway",
+            "desc": "The province says Metro Vancouver accounted for about 59 per cent of total vacancy tax revenue in 2025.",
+            "pubDate": "2026-12-18T17:55:09Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-vacancy-tax-2025-revenues-9.7468250?cmp=rss"
+          },
+          {
+            "title": "B.C. granted delay in top court mineral claims case ahead of planned DRIPA repeal",
+            "desc": "The high court agreed to pause next month's hearing after B.C. said its plan to repeal the Declaration on the Rights of Indigenous Peoples Act would make the case \"moot\" — a move opposed by the Gitxaała and Ehattesaht First Nations.",
+            "pubDate": "2026-12-18T17:17:38Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/dripa-undrip-bc-mining-gitxaala-9.7468111?cmp=rss"
+          },
+          {
+            "title": "'I just wanted to make a change,' says Montrealer after Supreme Court win on random police stops",
+            "desc": "",
+            "pubDate": "2026-12-18T08:55:23Z",
+            "link": "https://www.cbc.ca/news/canada/montreal/montreal-man-luamba-reaction-9.7468064?cmp=rss"
+          },
           {
             "title": "No sign of American fugitive in Canada after plane found abandoned in Quebec",
             "desc": "Quebec provincial police say a manhunt is ongoing after an American fugitive landed a small plane at an airport near Montreal.",
@@ -378,136 +408,106 @@
             "desc": "The Supreme Court of Canada has struck down a Quebec law allowing police officers to conduct random traffic stops without reasonable grounds, ruling 7-1 in the landmark case of Montrealer Joseph-Christopher Luamba.",
             "pubDate": "2026-12-18T04:00:00Z",
             "link": "https://www.cbc.ca/news/canada/montreal/luamba-random-police-stops-supreme-court-canada-ruling-9.7463805?cmp=rss"
-          },
-          {
-            "title": "CBC/Radio-Canada to drop online gambling ads, citing 'public trust'",
-            "desc": "Effective April 2027, CBC/Radio-Canada will not air ads for private online gambling operators on any of its platforms, the first major North American network to do so.",
-            "pubDate": "2026-12-18T12:52:16Z",
-            "link": "https://www.cbc.ca/news/investigates/networks-sports-leagues-cbc-gambling-ad-ban-9.7467473?cmp=rss"
-          },
-          {
-            "title": "Quebec premier suspends Anne Nguyen from ministerial duties after résumé controversy",
-            "desc": "In a written statement on social media, Premier Paul St-Pierre Plamondon said that he has decided to suspend Nguyen from her duties until he is able to receive further clarification about her résumé. Quebec Conservative Leader Éric Duhaime and leader of Québec Solidaire Ruba Ghazal wrote on X that they agreed with the decision.",
-            "pubDate": "2026-12-18T06:56:57Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/quebec-ai-minister-anne-nguyen-suspended-9.7466933?cmp=rss"
-          },
-          {
-            "title": "TTC CEO Mandeep Lali fired: board chair",
-            "desc": "Embattled TTC CEO Mandeep Lali has been fired from his role,  TTC board chair and deputy mayor Paul Ainslie announced Friday.",
-            "pubDate": "2026-12-18T12:13:10Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/ttc-mandeep-lali-out-board-chair-9.7467514?cmp=rss"
-          },
-          {
-            "title": "Rising deportations in Montreal's Park Ex leave asylum seekers in fear",
-            "desc": "Several Parc-Extension residents with precarious immigration status say they're uneasy and living in fear, watching the number of deportations from Montreal's multicultural neighbourhood grow.",
-            "pubDate": "2026-12-18T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/cbsa-food-bank-visit-deportations-park-ex-asylum-seekers-9.7463956?cmp=rss"
-          },
-          {
-            "title": "Many Montreal-area hospitals still without bedside TVs after supplier’s bankruptcy",
-            "desc": "Natalina Melillo's 89-year-old mother spent more than two weeks at Montreal's Royal Victoria Hospital recently. She couldn't believe her mom didn't have access to a bedside TV. Since August 2025, private television rentals have been suspended at hospitals overseen by the McGill University Health Centre after the supplier went bankrupt. So far, no alternative has been found.",
-            "pubDate": "2026-12-18T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/many-montreal-area-hospitals-still-without-bedside-tvs-9.7464444?cmp=rss"
           }
         ],
         "bc": [
           {
-            "title": "Whitecaps, City of Vancouver extending search for new stadium",
-            "desc": "The City of Vancouver and Vancouver Whitecaps FC have signed an amended memorandum of understanding, giving both parties another year to consider sites for a new stadium.",
-            "pubDate": "2026-12-18T13:15:13Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-city-of-vancouver-will-continue-search-for-new-stadium-9.7467521?cmp=rss"
+            "title": "Vancouver Whitecaps win MLS Cup final",
+            "desc": "",
+            "pubDate": "2026-12-18T20:39:17Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss"
           },
           {
-            "title": "Condition of trapped orcas near Prince Rupert, B.C., declining: researchers",
-            "desc": "Two northern resident killer whales trapped in shallow water near Prince Rupert, B.C., are not finding enough food to sustain them, causing their body condition to decline, researchers involved in rescue efforts say.",
-            "pubDate": "2026-12-17T20:55:31Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/trapped-orcas-prince-rupert-9.7466808?cmp=rss"
+            "title": "Coquihalla Highway closed between Hope and Merritt, B.C., amid heavy snowfall",
+            "desc": "The Coquihalla Highway (Highway 5) is closed in both directions between Hope and Merritt amid a snowfall warning for the stretch.",
+            "pubDate": "2026-12-18T22:29:28Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss"
           },
           {
-            "title": "From light displays to public markets, Christmas spaces have surged across Metro Vancouver",
-            "desc": "Dasher and Dancer and Prancer and Vixen travel east of Boundary, and increasingly, so do Metro Vancouver’s holiday events.",
-            "pubDate": "2026-12-18T09:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/christmas-public-spaces-vancouver-9.7466833?cmp=rss"
+            "title": "B.C. to loosen renewable electricity generation requirements",
+            "desc": "The B.C. government is proposing amendments, one of which is an item that removes the requirement that the province produces 100 per cent of its electricity from renewable sources, bringing the required percentage down to 93 per cent.",
+            "pubDate": "2026-12-18T20:31:03Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/renewable-electricity-generation-loosening-9.7468286?cmp=rss"
           },
           {
-            "title": "Son searched for places to buy deadly gas in weeks before father's murder, trial hears",
-            "desc": "Jackson Doyle, accused of killing his father on B.C.'s Sunshine Coast, told the court he needed the hydrogen cyanide gas for a metal electroplating project.",
-            "pubDate": "2026-12-17T20:04:29Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/son-searched-for-places-to-buy-deadly-gas-in-weeks-before-father-s-murder-trial-hears-9.7466743?cmp=rss"
+            "title": "Lack of funds puts Salmon Arm Arts Centre at risk of closing by end of December",
+            "desc": "The Shuswap District Arts Council says it is at risk of dissolving and needs $15,000 by the end of the month to keep the Arts Centre and gallery open, and lights on.",
+            "pubDate": "2026-12-18T20:59:50Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/salmon-arm-arts-centre-closing-9.7468345?cmp=rss"
           },
           {
-            "title": "CBC B.C.'s Make the Season Kind event has raised more than $1.9M for food banks",
-            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986. Here's how you can participate in Make the Season Kind events across the province on Friday.",
-            "pubDate": "2026-12-04T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
+            "title": "After resident pushback, B.C. allows wildlife charity to rescue orphaned bear cubs",
+            "desc": "The move comes after multiple residents in B.C.'s Sea-to-Sky region shared concerns over orphaned bear cubs, particularly in the Britannia Beach and Pemberton areas.",
+            "pubDate": "2026-12-18T20:14:56Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/southwest-bc-orphaned-bear-rescue-9.7468488?cmp=rss"
           },
           {
-            "title": "The Vancouver Whitecaps are a win away from becoming MLS champions. But their future is still in doubt",
-            "desc": "Following a season of sparkling soccer, the Vancouver Whitecaps have the chance to claim their first MLS title in front of a home crowd on Friday. Yet there's also been a persistent cloud hanging over the franchise, whose future in Vancouver has been in doubt ever since its owners put the club up for sale two years ago.",
-            "pubDate": "2026-12-18T04:00:00Z",
-            "link": "https://www.cbc.ca/sports/soccer/mls/vancouver-whitecaps-mls-cup-sale-stadium-9.7466261?cmp=rss"
+            "title": "B.C. forecasters warn of elevated avalanche hazard ahead of holiday storm",
+            "desc": "An Environment and Canada meteorologist says a weekend system will bring snow to higher elevations, followed by cooler temperatures and more widespread snow for B.C.'s South Coast just before Christmas.",
+            "pubDate": "2026-12-18T20:09:21Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-forecasters-warn-of-elevated-avalanche-hazard-ahead-of-holiday-storm-9.7467990?cmp=rss"
           },
           {
-            "title": "Dawson Creek withdraws water pipeline proposal from environmental assessment",
-            "desc": "The City of Dawson Creek has withdrawn a proposed Peace River water pipeline from B.C.’s environmental assessment process, a year after drawing criticism from First Nations and the province over the size and scope of the project.",
-            "pubDate": "2026-12-18T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/dawson-creek-peace-river-water-pipeline-withdrawn-9.7465867?cmp=rss"
+            "title": "Kamloops, B.C., man charged with murder in death that rocked local 2SLGBTQ+ community",
+            "desc": "Muhammad (Ash) Zafar was found dead by police who were conducting a wellness check at a residence on Dalgleish Drive in Kamloops's West End on Jan. 6. Kai Fletcher, 19, has been charged in the death.",
+            "pubDate": "2026-12-18T19:23:14Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-murder-muhammad-zafar-kai-fletcher-9.7468357?cmp=rss"
           },
           {
-            "title": "OpenAI says evidence in B.C. will show a 'cascade of failures' involving Tumbler Ridge shooter",
-            "desc": "OpenAI says witnesses, court records and evidence located in British Columbia will show that there was a \"cascade of failures\" involving the Tumbler Ridge shooter before she ever logged on to ChatGPT.",
-            "pubDate": "2026-12-17T21:12:44Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/openai-lawyers-tumbler-ridge-evidence-cascade-of-failures-9.7466782?cmp=rss"
+            "title": "B.C. elementary test scores on the decline since COVID-19 pandemic: study",
+            "desc": "A study that analyzed more than one million test scores from British Columbia elementary school students found their math and reading skills have declined significantly since the COVID-19 pandemic.",
+            "pubDate": "2026-12-18T17:54:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/journal-facets-b-c-elementary-test-score-decline-covid-9.7468171?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-            "desc": "NEW YORK (AP) — Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn’t  a symbol of corporate greed  and didn’t deserve to be gu",
-            "pubDate": "2026-12-18T21:29:07Z",
-            "link": "https://www.nsnews.com/national-business/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcares-brian-thompson-13148548"
+            "title": "Sold-out stadium, fan march, ticket woes: World Cup déjà vu for Vancouver's MLS final",
+            "desc": "VANCOUVER — With a sellout crowd of 50,000-plus soccer fans at BC Place, and a scheduled march of enthusiastic supporters to the stadium, you could be forgiven for thinking World Cup fever was back in Vancouver.",
+            "pubDate": "2026-12-19T04:40:07Z",
+            "link": "https://www.nsnews.com/national-news/sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu-for-vancouvers-mls-final-13146797"
           },
           {
-            "title": "Luigi Mangione gets more than 35 years in prison in the killing of UnitedHealthcare's Brian Thompson",
-            "desc": "NEW YORK (AP) — Luigi Mangione was sentenced to more than 35 years in prison on Friday for fatally stalking UnitedHealthcare CEO Brian Thompson, whose family tearfully told the court he wasn’t  a symbol of corporate greed  and didn’t deserve to be gu",
-            "pubDate": "2026-12-18T21:29:07Z",
-            "link": "https://www.nsnews.com/the-mix/luigi-mangione-gets-more-than-35-years-in-prison-in-the-killing-of-unitedhealthcares-brian-thompson-13148546"
+            "title": "Laborda scores winner as Whitecaps top Revolution to win franchise's first MLS Cup",
+            "desc": "VANCOUVER — The Vancouver Whitecaps have won their first Major League Soccer title.   Mathias Laborda came off the bench to score in the 63rd minute and the ‘Caps beat the Revolution 1-0 in the MLS Cup final on Friday.",
+            "pubDate": "2026-12-19T04:29:46Z",
+            "link": "https://www.nsnews.com/national-sports/laborda-scores-winner-as-whitecaps-top-revolution-to-win-franchises-first-mls-cup-13151637"
           },
           {
-            "title": "What to know about Elizabeth Holmes and her fight to get her fraud conviction thrown out",
-            "desc": "SAN FRANCISCO (AP) — Elizabeth Holmes is reigniting her battle to get her fraud conviction tossed out.",
-            "pubDate": "2026-12-18T21:27:37Z",
-            "link": "https://www.nsnews.com/the-mix/what-to-know-about-elizabeth-holmes-and-her-fight-to-get-her-fraud-conviction-thrown-out-13150527"
+            "title": "Laborda scores and the Whitecaps defeat the Revolution 1-0 for the MLS Cup",
+            "desc": "VANCOUVER, British Columbia (AP) — Mathías Laborda broke through in the 62nd minute and the Vancouver Whitecaps won their first MLS Cup with a 1-0 victory over the New England Revolution on Friday night.",
+            "pubDate": "2026-12-19T04:26:06Z",
+            "link": "https://www.nsnews.com/national-sports/laborda-scores-and-the-whitecaps-defeat-the-revolution-1-0-for-the-mls-cup-13151638"
           },
           {
-            "title": "Indiana appeals court overturns convictions and 130-year sentence in Delphi teen murders",
-            "desc": "An appeals court has overturned the murder convictions and ordered a new trial for a man who was sentenced to  130 years in prison  for killing two teenage girls in the small Indiana community of Delphi.",
-            "pubDate": "2026-12-18T21:24:40Z",
-            "link": "https://www.nsnews.com/world-news/indiana-appeals-court-overturns-convictions-and-130-year-sentence-in-delphi-teen-murders-13147545"
+            "title": "Vancouver Whitecaps make history, winning MLS Cup",
+            "desc": "The 'Caps triumphed with a victory over the New England Revolution at BC Place.",
+            "pubDate": "2026-12-19T04:19:00Z",
+            "link": "https://www.nsnews.com/highlights/vancouver-whitecaps-make-history-winning-mls-cup-13151591"
           },
           {
-            "title": "France says Canada declined extradition request for Hassan Diab over 1980 bombing",
-            "desc": "OTTAWA — Canada has refused France's extradition request for Hassan Diab three years after the Ottawa man was found guilty of a 1980 bombing in Paris, France's national counterterrorism prosecutor's office says.",
-            "pubDate": "2026-12-18T21:23:33Z",
-            "link": "https://www.nsnews.com/national-news/france-says-canada-declined-extradition-request-for-hassan-diab-over-1980-bombing-13149416"
+            "title": "Sold-out stadium, fan march, ticket woes: World Cup déjà vu for Vancouver's MLS final",
+            "desc": "VANCOUVER — With a sellout crowd of 50,000-plus soccer fans at BC Place, and a scheduled march of enthusiastic supporters to the stadium, you could be forgiven for thinking World Cup fever was back in Vancouver.",
+            "pubDate": "2026-12-19T04:01:07Z",
+            "link": "https://www.nsnews.com/national-sports/sold-out-stadium-fan-march-ticket-woes-world-cup-deja-vu-for-vancouvers-mls-final-13146791"
           },
           {
-            "title": "Sex education is a must, despite removal of SOGI material, says B.C. rights chief",
-            "desc": "VANCOUVER — British Columbia's human rights commissioner says the removal from schools of the province's sexual orientation and gender identity resources, known as SOGI 123, should not be interpreted as removing responsibility to provide inclusive se",
-            "pubDate": "2026-12-18T21:23:31Z",
-            "link": "https://www.nsnews.com/bc-news/sex-education-is-a-must-despite-removal-of-sogi-material-says-bc-rights-chief-13138229"
+            "title": "Benson scores in OT, Sabres beat Canadiens 4-3 for 4th straight win",
+            "desc": "BUFFALO, N.Y. (AP) — Zach Benson scored 13 seconds into overtime to give the Buffalo Sabres a 4-3 victory over the Montreal Canadiens on Friday night.",
+            "pubDate": "2026-12-19T03:56:41Z",
+            "link": "https://www.nsnews.com/national-sports/benson-scores-in-ot-sabres-beat-canadiens-4-3-for-4th-straight-win-13151598"
           },
           {
-            "title": "S&P/TSX composite rises nearly 250 points as U.S. stock markets rally",
-            "desc": "TORONTO — Canada’s main stock index rose nearly 250 points Friday, marking the third consecutive day of gains to end the week.   The S&amp;P/TSX composite index was up 249.22 points at 34,779.31.",
-            "pubDate": "2026-12-18T21:18:59Z",
-            "link": "https://www.nsnews.com/national-business/sptsx-composite-rises-nearly-250-points-as-us-stock-markets-rally-13148050"
+            "title": "Canada's Einarson, Homan each earn byes to semifinals at GSOC's KIOTI Players' Cup",
+            "desc": "KINGSTON — Canada's Kerri Einarson is off to the semifinals after a 7-6 win over Switzerland's Alina Paetz at the KIOTI Players' Cup on Friday in Grand Slam of Curling action.",
+            "pubDate": "2026-12-19T03:55:56Z",
+            "link": "https://www.nsnews.com/national-sports/canadas-einarson-homan-each-earn-byes-to-semifinals-at-gsocs-kioti-players-cup-13151599"
           },
           {
-            "title": "S&P/TSX composite rises nearly 250 points as U.S. stock markets rally",
-            "desc": "TORONTO — Canada’s main stock index rose nearly 250 points Friday, marking the third consecutive day of gains to end the week.   The S&amp;P/TSX composite index was up 249.22 points at 34,779.31.",
-            "pubDate": "2026-12-18T21:18:59Z",
-            "link": "https://www.nsnews.com/the-mix/sptsx-composite-rises-nearly-250-points-as-us-stock-markets-rally-13148045"
+            "title": "Quickley's season-high 30 points leads depleted Raptors past Warriors 115-112",
+            "desc": "TORONTO — Immanuel Quickley scored a season-high 30 points to lead the depleted Toronto Raptors past the Golden State Warriors 115-112 on Friday.  RJ Barrett of Mississauga, Ont.",
+            "pubDate": "2026-12-19T03:02:00Z",
+            "link": "https://www.nsnews.com/national-sports/quickleys-season-high-30-points-leads-depleted-raptors-past-warriors-115-112-13151542"
           }
         ]
       },
