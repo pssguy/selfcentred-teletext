@@ -2,7 +2,7 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-19T23:52:12Z",
+      "fetchedAt": "2026-12-20T04:54:47Z",
       "sections": {
         "top": [
           {
@@ -12,16 +12,22 @@
             "link": "https://www.bbc.co.uk/news/articles/cwdr1rvyz3n7o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Police officers injured as Israel anti-government protests turn violent",
+            "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "pubDate": "2026-12-20T00:05:23Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Vance calls out hecklers as he's booed at conservative conference",
+            "desc": "The vice-president was speaking at AmericaFest, put on by Turning Point USA, the organisation previously run by his close friend Charlie Kirk, who was shot and killed in 2025.",
+            "pubDate": "2026-12-20T04:15:07Z",
+            "link": "https://www.bbc.co.uk/news/articles/c933g3k08dd7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
             "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
             "pubDate": "2026-12-19T17:22:40Z",
             "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "First Lady Melania Trump calls Republican's Epstein allegations 'lies'",
-            "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-            "pubDate": "2026-12-19T20:38:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Strictly Come Dancing crowns its latest winner ",
@@ -42,30 +48,36 @@
             "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Watch: Naga Munchetty's emotional farewell to BBC Breakfast after 17 years",
-            "desc": "The presenter held back tears while paying tribute to her co-presenter Charlie Stayt in her final broadcast for the programme.",
-            "pubDate": "2026-12-19T13:17:05Z",
-            "link": "https://www.bbc.co.uk/news/videos/cm0rkr4zz71ko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
-            "desc": "Study coach Lee Jin-woo's death casts a spotlight on the huge role exams play in determining young Koreans' futures.",
-            "pubDate": "2026-12-19T23:05:29Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss"
+            "title": "Discovering birdsong's secret language during my painful year",
+            "desc": "BBC's Victoria Gill reflects on the science behind how birdsong can provide human comfort.",
+            "pubDate": "2026-12-20T00:17:49Z",
+            "link": "https://www.bbc.co.uk/news/articles/c933gxxexlkpo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
-            "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
-            "pubDate": "2026-12-19T17:22:40Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
+            "title": "Police officers injured as Israel anti-government protests turn violent",
+            "desc": "Thousands took to the streets in Tel Aviv following calls from the former prime minister Benjamin Netanyahu.",
+            "pubDate": "2026-12-20T00:05:23Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Serbia seeks international help to investigate factory explosion ",
+            "desc": "Serbia says it is not ruling out any cause for the explosion that killed 16 people, while it is alleged that US officials blame Russian spies.",
+            "pubDate": "2026-12-20T02:00:53Z",
+            "link": "https://www.bbc.co.uk/news/articles/c8r4g4v691xgo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
             "desc": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
             "pubDate": "2026-12-19T19:12:38Z",
             "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+            "desc": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+            "pubDate": "2026-12-19T17:22:40Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
@@ -90,18 +102,6 @@
             "desc": "Water supplies are also under threat, with more than 65% of the country's monitored sources at critical levels.",
             "pubDate": "2026-12-19T04:47:47Z",
             "link": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-            "desc": "Cinemas in several Chinese cities have also pulled advance screenings.",
-            "pubDate": "2026-12-19T12:37:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
-            "desc": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
-            "pubDate": "2026-12-19T20:38:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
@@ -258,26 +258,20 @@
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-19T23:52:13Z",
+      "fetchedAt": "2026-12-20T04:54:48Z",
       "sections": {
         "top": [
           {
             "title": "About 350,000 Albertans may be affected by cyberattack, province says",
-            "desc": "The Alberta government estimates about 350,000 people may be affected by the recent cyberattack, but says that number could change as officials sift through the stolen data.",
-            "pubDate": "2026-12-19T14:37:02Z",
+            "desc": "",
+            "pubDate": "2026-12-15T15:03:46Z",
             "link": "https://www.cbc.ca/news/canada/calgary/alberta-cyberattack-credit-monitoring-data-9.7468879?cmp=rss"
           },
           {
-            "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
-            "desc": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like Mazatlán.",
-            "pubDate": "2026-12-19T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss"
-          },
-          {
-            "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
-            "desc": "",
-            "pubDate": "2026-12-11T12:16:07Z",
-            "link": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826?cmp=rss"
+            "title": "COVID-19 virus spreading quickly through Alberta, health data shows",
+            "desc": "The virus that causes COVID-19 has been spreading quickly throughout Alberta since the start of November, provincial public health data shows.",
+            "pubDate": "2026-12-19T17:17:08Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alberta-covid-19-sars-cov-2-tests-9.7469009?cmp=rss"
           },
           {
             "title": "Melania Trump accuses Republican of 'baseless lies' over comments about her, Epstein files",
@@ -286,28 +280,34 @@
             "link": "https://www.cbc.ca/news/world/melania-trump-epstein-files-9.7468957?cmp=rss"
           },
           {
+            "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
+            "desc": "Thousands of Vancouver Whitecaps supporters gathered in the city’s downtown to celebrate the club's historic Major League Soccer championship.",
+            "pubDate": "2026-12-19T19:55:37Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss"
+          },
+          {
+            "title": "'No innocents': Women, children legitimate targets in Mexican cartel civil war, says assassin",
+            "desc": "CBC News travelled to Mexico in October to track the deadly civil war within the Sinaloa cartel — one of the world's most powerful criminal organizations — as it spilled into the world of everyday Mexicans and tourist destinations like Mazatlán.",
+            "pubDate": "2026-12-19T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/sinaloa-cartel-civil-war-9.7464333?cmp=rss"
+          },
+          {
             "title": "Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.",
             "desc": "Boxes and bags of french fries were scattered in the snow around a railway track just east of Portage la Prairie on Saturday morning after a semi trailer carrying the processed potatoes was hit by a train at a crossing near an overpass overnight.",
             "pubDate": "2026-12-19T10:28:14Z",
             "link": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss"
           },
           {
+            "title": "Defence minister says Ottawa will now pay for CFB Wainwright firefighters' trauma care",
+            "desc": "",
+            "pubDate": "2026-12-11T12:16:07Z",
+            "link": "https://www.cbc.ca/news/politics/defence-minister-pay-costs-cfb-wainwright-firefighters-care-9.7468826?cmp=rss"
+          },
+          {
             "title": "For the sickest influenza patients, new research raises a grim question: Does Tamiflu do more harm than good?",
             "desc": "A new international study has thrown a curveball into influenza treatment, showing the common antiviral Tamiflu didn’t boost survival for critically ill patients — and may even cause harm.",
             "pubDate": "2026-12-19T04:00:00Z",
             "link": "https://www.cbc.ca/news/health/tamiflu-international-study-9.7468076?cmp=rss"
-          },
-          {
-            "title": "A CBC News team visited southern Lebanon. We saw where Israel’s military erased entire villages",
-            "desc": "A team from CBC News was taken on a rare escorted visit to Israeli-occupied southern Lebanon just weeks before a decades-long UN mission in the country is set to wind down. UN investigators have accused both Hezbollah and Israel Defence Forces of committing war crimes. Our team witnessed entire villages erased from the map.",
-            "pubDate": "2026-12-19T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/southern-lebanon-israeli-military-presence-9.7467064?cmp=rss"
-          },
-          {
-            "title": "Another leading Google engineer resigns, warning AI is 'going too fast'",
-            "desc": "A second Google engineer has resigned because of concerns about artificial intelligence safety.",
-            "pubDate": "2026-12-19T12:04:40Z",
-            "link": "https://www.cbc.ca/news/world/google-engineers-resign-over-ai-concerns-9.7468800?cmp=rss"
           }
         ],
         "world": [
@@ -362,10 +362,22 @@
         ],
         "canada": [
           {
+            "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
+            "desc": "Thousands of Vancouver Whitecaps supporters gathered in the city’s downtown to celebrate the club's historic Major League Soccer championship.",
+            "pubDate": "2026-12-19T19:55:37Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss"
+          },
+          {
             "title": "Video shows moments before train crashes into semi trailer near Portage la Prairie, Man.",
             "desc": "Boxes and bags of french fries were scattered in the snow around a railway track just east of Portage la Prairie on Saturday morning after a semi trailer carrying the processed potatoes was hit by a train at a crossing near an overpass overnight.",
             "pubDate": "2026-12-19T10:28:14Z",
             "link": "https://www.cbc.ca/news/canada/manitoba/semi-train-crash-portage-la-prairie-9.7468767?cmp=rss"
+          },
+          {
+            "title": "P.E.I.'s annual Christmas Bird Count takes flight starting this weekend",
+            "desc": "Prince Edward Island birders will have a chance to spread their wings as the annual Christmas Bird Count kicks off this weekend.",
+            "pubDate": "2026-12-19T05:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/prince-edward-island/pei-christmas-bird-count-2026-9.7468211?cmp=rss"
           },
           {
             "title": "About 350,000 Albertans may be affected by cyberattack, province says",
@@ -396,21 +408,21 @@
             "desc": "The Coquihalla Highway (Highway 5) was closed in both directions between Hope and Merritt for more than 12 hours amid a snowfall warning for the stretch.",
             "pubDate": "2026-12-18T22:29:28Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss"
-          },
-          {
-            "title": "Rat bite lands inmate of rodent-infested N.L. prison in hospital",
-            "desc": "An infected rat bite has landed an inmate of a rodent-infested St. John's prison in the hospital, his mother says. His Majesty's Penitentiary, the oldest prison still operating in Canada, is scheduled to close when its replacement opens in 2029.",
-            "pubDate": "2026-12-18T22:02:16Z",
-            "link": "https://www.cbc.ca/player/play/9.7468589?cmp=rss"
-          },
-          {
-            "title": "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
-            "desc": "",
-            "pubDate": "2026-12-18T19:30:14Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Whitecaps celebrate historic MLS Cup win with fans in downtown Vancouver",
+            "desc": "Thousands of Vancouver Whitecaps supporters gathered in the city’s downtown to celebrate the club's historic Major League Soccer championship.",
+            "pubDate": "2026-12-19T19:55:37Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-held-parade-in-downtown-vancouver-to-celebrate-historic-mls-cup-win-9.7469344?cmp=rss"
+          },
+          {
+            "title": "Abbotsford, B.C. teen arrested after driving dangerously, fleeing traffic stop in BMW: police",
+            "desc": "An 18-year-old Abbotsford man has been arrested after allegedly driving more than twice the speed limit and fleeing a traffic stop in a BMW, police say.",
+            "pubDate": "2026-12-19T22:07:19Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/abbotsford-teen-arrested-after-allegedly-speeding-away-from-police-in-bmw-9.7469360?cmp=rss"
+          },
           {
             "title": "Father charged with murder in death of 19-year-old Surrey, B.C., man: IHIT",
             "desc": "A 41-year-old Surrey man has been charged with second-degree murder in the death of his 19-year-old son, whose body was found in Surrey in October, investigators say.",
@@ -446,68 +458,56 @@
             "desc": "The Coquihalla Highway (Highway 5) was closed in both directions between Hope and Merritt for more than 12 hours amid a snowfall warning for the stretch.",
             "pubDate": "2026-12-18T22:29:28Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/coquihalla-highway-closure-9.7468610?cmp=rss"
-          },
-          {
-            "title": "B.C. South Coast drivers warned to prepare for winter conditions",
-            "desc": "The province is advising drivers to prepare for winter conditions across B.C.'s South Coast. The Ministry of Transportation and Infrastructure expects a cold front to bring potential for snow throughout Metro Vancouver late Saturday and into next week.",
-            "pubDate": "2026-12-19T12:58:21Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-south-coast-winter-conditions-road-safety-9.7468842?cmp=rss"
-          },
-          {
-            "title": "MLS Cup final: Vancouver Whitecaps are MLS champions after beating New England Revolution 1-0",
-            "desc": "",
-            "pubDate": "2026-12-18T19:30:14Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/livestory/mls-cup-final-vancouver-whitecaps-new-england-revolution-bc-place-live-updates-9.7464674?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Ottawa to cover care for Wainwright civilian firefighters",
-            "desc": "EDMONTON — The federal government will fully cover the costs of trauma-related therapy for civilian firefighters who responded to the deadly blaze at the Wainwright military training base last October, Canada's minister of national defence said.",
-            "pubDate": "2026-12-19T23:32:29Z",
-            "link": "https://www.nsnews.com/the-mix/ottawa-to-cover-care-for-wainwright-civilian-firefighters-13152429"
+            "title": "Scores hurt and 7 killed as Bangladesh security forces clash with supporters of ex-leader Hasina",
+            "desc": "DHAKA, Bangladesh (AP) — Security forces clashed with supporters of ousted  Bangladeshi  leader  Sheikh Hasina  on Saturday, leaving at least seven people dead and 61 injured, many reportedly with gunshot wounds, ahead of Hasina's  possible return  f",
+            "pubDate": "2026-12-20T04:14:36Z",
+            "link": "https://www.nsnews.com/world-news/scores-hurt-and-7-killed-as-bangladesh-security-forces-clash-with-supporters-of-ex-leader-hasina-13152764"
           },
           {
-            "title": "McDavid scores overtime winner to give Oilers a 3-2 win over Mammoth",
-            "desc": "EDMONTON — Connor McDavid scored the overtime winner and added an assist as the Edmonton Oilers defeated the Utah Mammoth 3-2 on Saturday.",
-            "pubDate": "2026-12-19T23:27:57Z",
-            "link": "https://www.nsnews.com/national-sports/mcdavid-scores-overtime-winner-to-give-oilers-a-3-2-win-over-mammoth-13152574"
+            "title": "Denisa Krizová and Sarah Fillier score, Sirens beat Charge 2-0",
+            "desc": "NEWARK, N.J. (AP) — Denisa Krizová and Sarah Fillier each scored a goal Saturday night and the New York Sirens beat the Ottawa Charge 2-0 at the Prudential Center.",
+            "pubDate": "2026-12-20T03:29:52Z",
+            "link": "https://www.nsnews.com/national-sports/denisa-krizova-and-sarah-fillier-score-sirens-beat-charge-2-0-13152728"
           },
           {
-            "title": "Canadian snowboarder Gaudet wins World Cup gold in men's parallel slalom",
-            "desc": "DAVOS — Canada's Arnaud Gaudet won his first career World Cup on Saturday by taking top spot in the men's parallel slalom competition in Davos, Switzerland.  Gaudet, from Montcalm, Que., beat Russia's Ilia Khurtin in the final.",
-            "pubDate": "2026-12-19T22:22:16Z",
-            "link": "https://www.nsnews.com/national-sports/canadian-snowboarder-gaudet-wins-world-cup-gold-in-mens-parallel-slalom-13152312"
+            "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
+            "desc": "PRINCE RUPERT, B.C. — A nearly 12-week labour dispute at a major export terminal in northern British Columbia has come to an end.",
+            "pubDate": "2026-12-20T03:24:30Z",
+            "link": "https://www.nsnews.com/national-business/trigon-reaches-deal-with-striking-workers-at-prince-rupert-bc-export-terminal-13152727"
           },
           {
-            "title": "Kira Juodikis's first career goal gives Detroit Clutch 2-1 win over Vancouver Goldeneyes",
-            "desc": "DETROIT (AP) — Kira Juodikis scored her first career goal with 2:38 remaining in regulation to lift the Detroit Clutch over the Vancouver Goldeneyes 2-1 on Saturday.",
-            "pubDate": "2026-12-19T22:06:57Z",
-            "link": "https://www.nsnews.com/national-sports/kira-juodikiss-first-career-goal-gives-detroit-clutch-2-1-win-over-vancouver-goldeneyes-13152545"
+            "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
+            "desc": "PRINCE RUPERT, B.C. — A nearly 12-week labour dispute at a major export terminal in northern British Columbia has come to an end.",
+            "pubDate": "2026-12-20T03:24:30Z",
+            "link": "https://www.nsnews.com/the-mix/trigon-reaches-deal-with-striking-workers-at-prince-rupert-bc-export-terminal-13152726"
           },
           {
-            "title": "Drivers in Metro Vancouver region of British Columbia are asked to prepare for snow",
-            "desc": "VICTORIA — The provincial government is asking drivers in Metro Vancouver to prepare for winter conditions as a cold front is expected to bring temperatures cold enough for snow throughout the region.",
-            "pubDate": "2026-12-19T21:20:36Z",
-            "link": "https://www.nsnews.com/national-business/drivers-in-metro-vancouver-region-of-british-columbia-are-asked-to-prepare-for-snow-13152168"
+            "title": "Trigon reaches deal with striking workers at Prince Rupert, B.C., export terminal",
+            "desc": "PRINCE RUPERT, B.C. — A nearly 12-week labour dispute at a major export terminal in northern British Columbia has come to an end.",
+            "pubDate": "2026-12-20T03:24:30Z",
+            "link": "https://www.nsnews.com/national-news/trigon-reaches-deal-with-striking-workers-at-prince-rupert-bc-export-terminal-13152739"
           },
           {
-            "title": "Drivers in Metro Vancouver region of British Columbia are asked to prepare for snow",
-            "desc": "VICTORIA — The provincial government is asking drivers in Metro Vancouver to prepare for winter conditions as a cold front is expected to bring temperatures cold enough for snow throughout the region.",
-            "pubDate": "2026-12-19T21:20:36Z",
-            "link": "https://www.nsnews.com/the-mix/drivers-in-metro-vancouver-region-of-british-columbia-are-asked-to-prepare-for-snow-13152166"
+            "title": "Canadiens win in Minnesota for first time in 15 years, beating Wild 4-3 in OT",
+            "desc": "ST. PAUL, Minn. (AP) — Dylan Larkin scored 36 seconds into overtime, Jacob Fowler made 42 saves, and the Montreal Canadiens won in Minnesota for the first time in 15 years, beating the Wild 4-3 on Saturday night.",
+            "pubDate": "2026-12-20T03:21:38Z",
+            "link": "https://www.nsnews.com/national-sports/canadiens-win-in-minnesota-for-first-time-in-15-years-beating-wild-4-3-in-ot-13152729"
           },
           {
-            "title": "Jacob Markström stays red-hot, Matthew Tkachuk scores against former club, Panthers beat Flames 4-1",
-            "desc": "SUNRISE, Fla. (AP) — Matthew Tkachuk had a goal and an assist against his former team, Jacob Markström remained red-hot while making 30 saves, and the Florida Panthers beat the Calgary Flames 4-1 on Saturday.",
-            "pubDate": "2026-12-19T20:57:29Z",
-            "link": "https://www.nsnews.com/national-sports/jacob-markstrom-stays-red-hot-matthew-tkachuk-scores-against-former-club-panthers-beat-flames-4-1-13152430"
+            "title": "Iafallo helps lift Jets to 4-2 win over stumbling Stars",
+            "desc": "WINNIPEG — Alex Iafallo scored a goal and added an assist to lead the Winnipeg Jets to a 4-2 victory over the Dallas Stars at Canada Life Centre Saturday night.",
+            "pubDate": "2026-12-20T03:17:17Z",
+            "link": "https://www.nsnews.com/national-sports/iafallo-helps-lift-jets-to-4-2-win-over-stumbling-stars-13152730"
           },
           {
-            "title": "Federal funding for Montreal's Irish monument 'overdue' but celebrated: groups",
-            "desc": "The Government of Canada is investing $15 million toward developing a permanent memorial at The Black Rock site in Montreal, a move celebrated by Irish groups who say it’s been long overdue.",
-            "pubDate": "2026-12-19T20:33:07Z",
-            "link": "https://www.nsnews.com/national-news/federal-funding-for-montreals-irish-monument-overdue-but-celebrated-groups-13152416"
+            "title": "Kucherov, Hedman lead Lightning to 5-1 win, hand Maple Leafs fourth straight loss",
+            "desc": "TORONTO — Nikita Kucherov had two goals and an assist as the Tampa Bay Lightning handed the Toronto Maple Leafs their fourth straight loss with a 5-1 decision on Saturday.",
+            "pubDate": "2026-12-20T02:56:38Z",
+            "link": "https://www.nsnews.com/national-sports/kucherov-hedman-lead-lightning-to-5-1-win-hand-maple-leafs-fourth-straight-loss-13152710"
           }
         ]
       },
