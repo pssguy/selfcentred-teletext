@@ -2,76 +2,88 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-22T16:43:01Z",
+      "fetchedAt": "2026-12-22T23:00:36Z",
       "sections": {
         "top": [
           {
-            "title": "Sixth man jailed for sexual abuse of Joanne Young",
-            "desc": "Mohammed Hassan was one of the men who attacked Joanne Young after she was drugged and advertised to strangers online by her husband.",
-            "pubDate": "2026-12-22T14:15:43Z",
-            "link": "https://www.bbc.co.uk/news/articles/cjqllvyeql4yo?at_medium=RSS&at_campaign=rss"
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "desc": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "pubDate": "2026-12-22T19:01:53Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-            "desc": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-            "pubDate": "2026-12-22T15:40:31Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss"
+            "title": "What we know about Ukraine's new ballistic missile",
+            "desc": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "pubDate": "2026-12-22T20:04:03Z",
+            "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
-            "desc": "Alex Jenkinson, 39, sprinted after the former prince's car wearing a balaclava near the Sandringham Estate in May.",
-            "pubDate": "2026-12-22T16:02:27Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw200mzxd5y2o?at_medium=RSS&at_campaign=rss"
+            "title": "Man's trial gives rare glimpse into Andrew Mountbatten-Windsor's world",
+            "desc": "Andrew Mountbatten-Windsor spoke at a trial where a 39-year-old man was convicted for threatening him.",
+            "pubDate": "2026-12-22T21:55:49Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqrkkd74gl1yo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
-            "desc": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
-            "pubDate": "2026-12-22T06:15:16Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss"
+            "title": "SpaceX makes historic double catch of Starship rocket",
+            "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+            "pubDate": "2026-12-22T20:13:34Z",
+            "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Six members of Maradona's medical team guilty of contributing to his death",
-            "desc": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-            "pubDate": "2026-12-22T16:22:21Z",
-            "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
-            "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-            "pubDate": "2026-12-22T15:18:27Z",
-            "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-            "desc": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-            "pubDate": "2026-12-22T12:51:13Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss"
+            "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+            "desc": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
+            "pubDate": "2026-12-22T17:41:51Z",
+            "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Festive 1p supermarket veg sale causes farmer fury",
             "desc": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
             "pubDate": "2026-12-22T15:02:11Z",
             "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Six members of Maradona's medical team guilty of contributing to his death",
+            "desc": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+            "pubDate": "2026-12-22T17:58:06Z",
+            "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Severe weather threatens busy US holiday travel",
+            "desc": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
+            "pubDate": "2026-12-22T21:24:46Z",
+            "link": "https://www.bbc.co.uk/news/articles/crn88j3z3w00o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
+            "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+            "desc": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+            "pubDate": "2026-12-22T21:08:21Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "SpaceX makes historic double catch of Starship rocket",
+            "desc": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+            "pubDate": "2026-12-22T20:13:34Z",
+            "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "What we know about Ukraine's new ballistic missile",
+            "desc": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
+            "pubDate": "2026-12-22T20:04:03Z",
+            "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Russia and Ukraine step up attacks on bridges ahead of first Christmas ceasefire",
             "desc": "The strikes on bridges come as Ukraine says it has successfully launched a new domestically produced ballistic missile.",
-            "pubDate": "2026-12-22T15:18:27Z",
+            "pubDate": "2026-12-22T21:32:03Z",
             "link": "https://www.bbc.co.uk/news/articles/cre33wvjq8qno?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Six members of Maradona's medical team guilty of contributing to his death",
-            "desc": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-            "pubDate": "2026-12-22T16:22:21Z",
+            "desc": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+            "pubDate": "2026-12-22T17:58:06Z",
             "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
-            "desc": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
-            "pubDate": "2026-12-22T12:57:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "China and EU criticise US move to restrict AI chip exports",
@@ -80,36 +92,36 @@
             "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "New Israeli PM Eisenkot to meet Trump for first time, with Iran high on agenda",
+            "title": "Serbia blast death toll rises to 20 as Russia continues to deny involvement",
+            "desc": "Serbian authorities have not ruled out sabotage, and the Kremlin says accusations of Russian involvement are \"baseless\".",
+            "pubDate": "2026-12-22T12:57:35Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm5yy961lk41o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
             "desc": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
-            "pubDate": "2026-12-22T14:07:48Z",
+            "pubDate": "2026-12-22T22:17:03Z",
             "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Iran blames US for deadly drone strike in Iraq",
-            "desc": "The US has not yet commented on the accusation that it struck a car in southern Iraq on Monday, killing three Iranians and an Iraqi.",
-            "pubDate": "2026-12-22T12:47:13Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm0rr81n0pn4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "US Federal Trade Commission sues Roblox and its CEO for 'empty promises' over child safety claims",
-            "desc": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-            "pubDate": "2026-12-22T11:56:42Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "India bans foreigners from joining anti-government protests",
-            "desc": "The order comes weeks after a Bollywood actor Imran Khan was ordered to leave India after he participated in a protest.",
-            "pubDate": "2026-12-22T07:46:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm9ddyl099qpo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
           {
-            "title": "Burnham says men and boys need to call out abuse after Joanne Young case",
-            "desc": "Rape Crisis warns that cases where women are drugged and abused are \"significantly more common than we previously thought\".",
-            "pubDate": "2026-12-22T15:40:31Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqpvv2mp9evvo?at_medium=RSS&at_campaign=rss"
+            "title": "Police hunt seventh suspect in Joanne Young case",
+            "desc": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+            "pubDate": "2026-12-22T19:01:53Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Pair jailed for stealing cars worth £2.6m to ship to UAE",
+            "desc": "Youcef Zourdani and Bilal Owaid cherry-picked cars - mostly new Land Rovers, Toyotas and Lexus - in supermarket car parks and on London roads.",
+            "pubDate": "2026-12-22T17:41:51Z",
+            "link": "https://www.bbc.co.uk/news/articles/c61wr0jjdzp7o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "PM 'wrong' to focus on Lords but not set out defence funding, says Badenoch",
+            "desc": "She says the PM's plan proposes abolishing the Lords but does not explain how defence spending would increase.",
+            "pubDate": "2026-12-22T20:27:10Z",
+            "link": "https://www.bbc.co.uk/news/articles/cjr44xq451gwo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Man convicted of threatening Andrew Mountbatten-Windsor",
@@ -130,28 +142,16 @@
             "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Bodycam shows parents pleading with boy, 14, to talk about murdering teenager",
+            "desc": "The boy will be sentenced next year after being found guilty of Lilly Jones' murder.",
+            "pubDate": "2026-12-22T06:15:16Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmeqq5wqy1jxo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "PM says smartphones for young children like giving them cigarettes",
             "desc": "Andy Burnham says new guidance will help parents who are facing pressure to buy their young children phones.",
             "pubDate": "2026-12-22T11:33:04Z",
             "link": "https://www.bbc.co.uk/news/articles/crkgg98k2j7eo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Key baby checks carried out by less qualified staff in parts of England, analysis finds",
-            "desc": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
-            "pubDate": "2026-12-22T00:08:36Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "UK government borrows less than expected in November",
-            "desc": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-            "pubDate": "2026-12-22T10:32:49Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Swinney condemns abuse of staff amid NHS Grampian crisis",
-            "desc": "NHS Grampian has dominated headlines since a scathing report was released last month.",
-            "pubDate": "2026-12-22T15:31:51Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9p881pyzmdgo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -212,40 +212,40 @@
             "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Kerr to rejoin Chelsea - just six months after leaving",
-            "desc": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
-            "pubDate": "2026-12-22T16:30:02Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
+            "title": "Anderson celebrates birthday with win over Smith",
+            "desc": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+            "pubDate": "2026-12-22T22:59:36Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Japan 2035 Rugby World Cup 'would spark Top League boom'",
+            "desc": "The Rugby World Cup's return to Japan, 16 years after the 2019 edition, would super-charge growth in the country's domestic game say bid officials",
+            "pubDate": "2026-12-22T17:44:23Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cje33z5642pno?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Brook to come out of retirement to face Eubank in Manchester",
             "desc": "Former world champion Kell Brook comes out of retirement to face fellow Briton Chris Eubank Jr at Manchester's AO Arena on 6 March.",
-            "pubDate": "2026-12-22T16:37:29Z",
+            "pubDate": "2026-12-22T18:46:10Z",
             "link": "https://www.bbc.co.uk/sport/boxing/articles/cmpdwdlyjxgno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Catchin' Sachin - predicting when Root might break run-scoring record",
-            "desc": "With Joe Root taking another step closer to reaching Sachin Tendulkar's tally, BBC Sport looks into when the England captain could break the Test run-scoring record.",
-            "pubDate": "2026-12-22T07:53:04Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/ckg55843j572o?at_medium=RSS&at_campaign=rss"
+            "title": "Man Utd consider move for England striker Toney",
+            "desc": "England striker Ivan Toney is one of the forwards Manchester United are looking at as they decide how to strengthen their squad in the January transfer window.",
+            "pubDate": "2026-12-22T19:46:42Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmx2240r5p43o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Newcastle centre Hutchison retires aged 28",
-            "desc": "Newcastle Red Bulls centre Cameron Hutchison retires at the age of 28 because of a serious shoulder injury.",
-            "pubDate": "2026-12-22T12:38:44Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cmvgglp261x9o?at_medium=RSS&at_campaign=rss"
+            "title": "Ipswich close to appointing England assistant Barry",
+            "desc": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+            "pubDate": "2026-12-22T20:19:51Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Six members of Maradona's medical team guilty of contributing to his death",
-            "desc": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-            "pubDate": "2026-12-22T16:22:21Z",
-            "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "The UFC fighter who also works as a paramedic",
-            "desc": "UFC fighter Melissa Croden balances life in the Octagon with saving lives as a paramedic.",
-            "pubDate": "2026-12-22T08:13:35Z",
-            "link": "https://www.bbc.co.uk/sport/mixed-martial-arts/articles/c6zxv1z9zekno?at_medium=RSS&at_campaign=rss"
+            "title": "Kerr to rejoin Chelsea - just six months after leaving",
+            "desc": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+            "pubDate": "2026-12-22T19:28:20Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Test your knowledge on men's World Cup nations",
@@ -258,64 +258,76 @@
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-22T16:43:02Z",
+      "fetchedAt": "2026-12-22T23:00:38Z",
       "sections": {
         "top": [
           {
-            "title": "Who is Azur, the hacking group claiming responsibility for Alberta's cyberattack?",
+            "title": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
             "desc": "",
             "pubDate": "2026-12-15T15:03:46Z",
-            "link": "https://www.cbc.ca/news/canada/azur-group-behind-alberta-cyberattack-9.7471219?cmp=rss"
+            "link": "https://www.cbc.ca/news/world/yotpo-data-breach-9.7470044?cmp=rss"
           },
           {
-            "title": "A teen was serving a murder sentence. Then he killed a stranger in a liquor store",
-            "desc": "A teen who was serving a sentence for a murder he committed in 2022, when he was 13 years old, is now serving another sentence for killing a second man in Saskatoon in March.",
-            "pubDate": "2026-12-22T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/saskatoon/youth-manslaughter-unlawfully-at-large-court-9.7470640?cmp=rss"
+            "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
+            "desc": "Edmonton police have charged a 13-year-old boy with second-degree murder in the shooting death of a woman in west Edmonton Sunday.",
+            "pubDate": "2026-12-22T14:07:10Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022?cmp=rss"
           },
           {
-            "title": "Ottawa's AI course for average Canadians is the length of The Great Gatsby",
-            "desc": "In the age of short attention spans and endless online videos, the federal government's new AI literacy course for average Canadians is virtually all text.",
-            "pubDate": "2026-12-22T08:16:26Z",
-            "link": "https://www.cbc.ca/news/business/government-ai-course-9.7470896?cmp=rss"
+            "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+            "desc": "While the maker of Prometrium says it has found no issues with the pill, women whose disruptive menopausal symptoms have suddenly returned while taking the medication are demanding answers from health authorities.",
+            "pubDate": "2026-12-22T15:40:53Z",
+            "link": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171?cmp=rss"
           },
           {
-            "title": "Work with at-risk species in limbo as federal funding stream quietly winds down",
-            "desc": "As the federal government quietly phases out the main funding stream for conservation work in Canada, some conservation organizations in the Maritimes are unsure whether they’ll be able to continue their work in 2027.",
-            "pubDate": "2026-12-22T05:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/conservation-funding-federal-government-9.7470198?cmp=rss"
+            "title": "Military abandoned fix for Snowbirds escape system years after deadly crash",
+            "desc": "The Royal Canadian Air Force tried and failed to fix longstanding safety issues with the Snowbirds' planes despite being given almost $3 million to address deficiencies after a high-profile death, CBC News has learned.",
+            "pubDate": "2026-12-22T14:16:25Z",
+            "link": "https://www.cbc.ca/news/politics/snowbird-tutor-fleet-escape-system-upgrade-safety-9.7471215?cmp=rss"
           },
           {
-            "title": "Activists in France sound alarm over country's far-right media machine",
-            "desc": "As travellers rushed to catch trains at Gare de Lyon in central Paris on Dec. 10, dozens of activists and musicians gathered outside the Relay book and magazine store, linking hands to block its entrances in protest against the chain’s sale of far-right publications.",
-            "pubDate": "2026-12-22T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/france-activists-far-right-media-machine-9.7470338?cmp=rss"
+            "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
+            "desc": "Standing outside of Her Majesty's Penitentiary, Dawson Slaney described being bit by a rat inside the facility.",
+            "pubDate": "2026-12-22T17:21:21Z",
+            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406?cmp=rss"
           },
           {
-            "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
-            "desc": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days after Eisenkot took over from Benjamin Netanyahu.",
-            "pubDate": "2026-12-22T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss"
+            "title": "Canadian hockey players to wear generic jerseys at men's, women's world juniors",
+            "desc": "Hockey Canada said it was informed by the IIHF on Monday that its teams would not be allowed to wear national team jerseys unless the organization permitted the \"IIHF to commercialize any jersey Canadian teams wear at IIHF events moving forward.\"",
+            "pubDate": "2026-12-22T13:08:51Z",
+            "link": "https://www.cbc.ca/sports/canadian-hockey-players-generic-jerseys-world-juniors-9.7471934?cmp=rss"
           },
           {
-            "title": "N.W.T. power company to turn lights off, on purpose, to replace transformers amid outage emergency in Aklavik",
-            "desc": "The Northwest Territories Power Corporation is warning of a Aklavik-wide power outage as crews install and test new transformers for the hamlet's power system. Aklavik declared a state of emergency Thursday after parts of the community went 12 hours without power.",
-            "pubDate": "2026-12-22T10:38:50Z",
-            "link": "https://www.cbc.ca/news/canada/north/ntpc-to-turn-the-lights-off-on-purpose-to-replace-transformers-in-aklavik-9.7471471?cmp=rss"
+            "title": "8-bit no more: The Legend of Zelda gets live-action look 40 years after first game",
+            "desc": "More than 40 years after Link and Zelda were just 8-bit figures on your Nintendo Entertainment System (NES), the legendary video game characters are coming to life in a live-action movie. Nintendo and Sony Pictures Entertainment released the first teaser trailer for The Legend of Zelda on Tuesday.",
+            "pubDate": "2026-12-22T16:39:36Z",
+            "link": "https://www.cbc.ca/news/entertainment/legend-of-zelda-trailer-9.7472289?cmp=rss"
           },
           {
-            "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
-            "desc": "An Argentine court on Tuesday handed down guilty verdicts to six members of Diego Maradona's medical team, who were charged with negligent homicide in the soccer legend's 2020 death. Leopoldo Luque, Maradona's neurosurgeon, received a sentence of 10 years in prison.",
-            "pubDate": "2026-12-22T10:57:41Z",
-            "link": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss"
+            "title": "Donut, the Instagram-famous deaf cat, has the world's loudest meow",
+            "desc": "At first, Liam Gannon thought all cats screamed and shrieked with a thunderous fury whenever they wanted something. But it turns out, Donut is particularly loud. As in, Guinness World Record loud.",
+            "pubDate": "2026-12-22T17:21:41Z",
+            "link": "https://www.cbc.ca/radio/asithappens/donut-loudest-meow-9.7472305?cmp=rss"
           }
         ],
         "world": [
           {
+            "title": "What's Yotpo, the company at the centre of a wide-reaching global data breach?",
+            "desc": "A cybersecurity incident hit a global e-commerce platform called Yotpo this month, affecting some of the world's largest retailers, including several operating in Canada. The case raises questions around how businesses share customer data with third parties — and what recourse affected shoppers have.",
+            "pubDate": "2026-12-22T15:35:00Z",
+            "link": "https://www.cbc.ca/news/world/yotpo-data-breach-9.7470044?cmp=rss"
+          },
+          {
             "title": "Activists in France sound alarm over country's far-right media machine",
             "desc": "As travellers rushed to catch trains at Gare de Lyon in central Paris on Dec. 10, dozens of activists and musicians gathered outside the Relay book and magazine store, linking hands to block its entrances in protest against the chain’s sale of far-right publications.",
             "pubDate": "2026-12-22T04:00:00Z",
             "link": "https://www.cbc.ca/news/world/france-activists-far-right-media-machine-9.7470338?cmp=rss"
+          },
+          {
+            "title": "U.S. military conducts exercises in Caribbean Sea amid worsening tensions with Cuba",
+            "desc": "The U.S. military is conducting maritime and amphibious training exercises in the Caribbean Sea near Cuba as questions mount over a potential U.S. intervention in the island nation.",
+            "pubDate": "2026-12-22T15:57:32Z",
+            "link": "https://www.cbc.ca/news/world/us-military-training-exercises-cuba-9.7472231?cmp=rss"
           },
           {
             "title": "Diego Maradona's neurosurgeon, medical staff sentenced to prison for negligent homicide",
@@ -324,40 +336,28 @@
             "link": "https://www.cbc.ca/news/world/argentina-maradona-doctors-sentencing-9.7471520?cmp=rss"
           },
           {
+            "title": "SpaceX achieves its first double catch of massive Starship",
+            "desc": "SpaceX's Starship returned from orbit into the embrace of its steel launch pad arms Tuesday, adding another first for Elon Musk's rocket repertoire: full reusability.",
+            "pubDate": "2026-12-22T15:18:18Z",
+            "link": "https://www.cbc.ca/news/science/starship-spacex-flight16-double-catch-9.7472157?cmp=rss"
+          },
+          {
+            "title": "Kevin Durant's attorney slams Nike decision to terminate deal",
+            "desc": "Kevin Durant's attorney said Tuesday that Nike \"will have to answer\" for its decision to sever ties for what the NBA star says was his decision to invest in a youth basketball league that is not affiliated with the sneaker giant.",
+            "pubDate": "2026-12-22T14:46:17Z",
+            "link": "https://www.cbc.ca/sports/basketball/nba/kevin-durant-attorney-nike-deal-9.7472136?cmp=rss"
+          },
+          {
             "title": "Trump meets new Israeli PM — and may find more agreement with him than Netanyahu",
             "desc": "On Iran, the West Bank and Gaza, the new Israeli Prime Minister Gadi Eisenkot's plans could closely align with the U.S. president's when they meet for the first time this week in Florida, just days after Eisenkot took over from Benjamin Netanyahu.",
             "pubDate": "2026-12-22T04:00:00Z",
             "link": "https://www.cbc.ca/news/world/trump-eisenkot-meeting-9.7471139?cmp=rss"
           },
           {
-            "title": "Democrats outraged by Trump plan to buy Red Cross building in D.C. for presidential library",
-            "desc": "Democratic lawmakers questioned on Monday the legal basis for the reported sale of the Red Cross headquarters by U.S. President Donald Trump's administration to the Republican leader's library foundation.",
-            "pubDate": "2026-12-22T07:37:29Z",
-            "link": "https://www.cbc.ca/news/world/white-house-red-cross-building-sale-9.7471311?cmp=rss"
-          },
-          {
-            "title": "UN Security Council appoints temporary caretaker after multiple failed votes for next secretary general",
-            "desc": "The UN Security Council on Monday recommended Catherine Pollard, a Guyanese UN veteran and budget specialist, to become caretaker leader of the New York-based organization once the term of outgoing chief Antonio Guterres ends on Dec. 31.",
-            "pubDate": "2026-12-22T09:43:46Z",
-            "link": "https://www.cbc.ca/news/world/un-security-general-guterres-successor-challenge-9.7471385?cmp=rss"
-          },
-          {
-            "title": "China warns of countermeasures if U.S. proceeds with AI export controls passed by Congress",
-            "desc": "The legislative package could require exported advanced U.S. chips to include geographic verification mechanisms and raise penalties for breaches of export controls, among other requirements.",
-            "pubDate": "2026-12-22T04:50:36Z",
-            "link": "https://www.cbc.ca/news/world/china-warns-us-ai-export-controls-9.7471307?cmp=rss"
-          },
-          {
-            "title": "Grieving families celebrate as senior Lebanese officials indicted in deadly Beirut port explosion",
-            "desc": "A Lebanese judge issued a wave of indictments and arrest warrants on Monday against former senior government officials over the 2020 port blast that killed more than 200 people and devastated the country's capital city.",
-            "pubDate": "2026-12-21T18:21:34Z",
-            "link": "https://www.cbc.ca/radio/asithappens/beirut-explosion-indictments-9.7470986?cmp=rss"
-          },
-          {
-            "title": "Man who killed 10 people in Buffalo supermarket because they were Black convicted of hate crimes",
-            "desc": "A man who killed 10 people at a Buffalo, N.Y., grocery store in 2022 because they were Black was convicted of racial hate crimes Monday, a verdict that could lead to the federal death penalty.",
-            "pubDate": "2026-12-21T15:41:31Z",
-            "link": "https://www.cbc.ca/news/world/buffalo-supermarket-shooting-conviction-9.7470720?cmp=rss"
+            "title": "Britney Spears defends Justin Timberlake amid doc backlash: 'Leave Justin alone'",
+            "desc": "Britney Spears took to social media on Monday night to defend her ex-boyfriend, Justin Timberlake, following a barrage of hate sparked by Timberlake's recently released docuseries on Apple TV.",
+            "pubDate": "2026-12-22T14:22:56Z",
+            "link": "https://www.cbc.ca/news/entertainment/britney-spears-justin-timberlake-9.7471942?cmp=rss"
           }
         ],
         "canada": [
@@ -368,49 +368,55 @@
             "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/st-johns-storm-damage-9.7471465?cmp=rss"
           },
           {
-            "title": "Ottawa's AI course for average Canadians is the length of The Great Gatsby",
-            "desc": "In the age of short attention spans and endless online videos, the federal government's new AI literacy course for average Canadians is virtually all text.",
-            "pubDate": "2026-12-22T08:16:26Z",
-            "link": "https://www.cbc.ca/news/business/government-ai-course-9.7470896?cmp=rss"
+            "title": "Man says he 'screamed like a newborn baby' when bitten by rat while incarcerated in St. John's",
+            "desc": "Standing outside of Her Majesty's Penitentiary, Dawson Slaney described being bit by a rat inside the facility.",
+            "pubDate": "2026-12-22T17:21:21Z",
+            "link": "https://www.cbc.ca/news/canada/newfoundland-labrador/dawson-slaney-rat-bite-9.7472406?cmp=rss"
           },
           {
-            "title": "Still not sure how to prepare for a cyberattack? Your questions, answered",
-            "desc": "How to be prepared in the event of a cyberattack has become a major topic of conversation in light of a recent string of artificial intelligence-driven attacks, and after the federal government advised Canadians to make a plan.",
-            "pubDate": "2026-12-22T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/emergency-preparedness-cyberattack-9.7471038?cmp=rss"
+            "title": "Alberta government system outages leave law firms, clients scrambling",
+            "desc": "The province says it is working to ensure government systems are safe, though it didn’t say which systems would be affected. Businesses and lawyers who use the province’s land titles and corporate registry services say those services have been disrupted.",
+            "pubDate": "2026-12-22T17:49:05Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alberta-government-system-outages-9.7472339?cmp=rss"
           },
           {
-            "title": "N.W.T. power company to turn lights off, on purpose, to replace transformers amid outage emergency in Aklavik",
-            "desc": "The Northwest Territories Power Corporation is warning of a Aklavik-wide power outage as crews install and test new transformers for the hamlet's power system. Aklavik declared a state of emergency Thursday after parts of the community went 12 hours without power.",
-            "pubDate": "2026-12-22T10:38:50Z",
-            "link": "https://www.cbc.ca/news/canada/north/ntpc-to-turn-the-lights-off-on-purpose-to-replace-transformers-in-aklavik-9.7471471?cmp=rss"
+            "title": "Health Canada investigates progesterone pill Prometrium after thousands of complaints",
+            "desc": "While the maker of Prometrium says it has found no issues with the pill, women whose disruptive menopausal symptoms have suddenly returned while taking the medication are demanding answers from health authorities.",
+            "pubDate": "2026-12-22T15:40:53Z",
+            "link": "https://www.cbc.ca/news/health/health-canada-investigates-prometrium-progesterone-pill-9.7472171?cmp=rss"
           },
           {
-            "title": "Justice minister orders new trial for Welland, Ont., man's 1988 'shaken baby' conviction",
-            "desc": "A man convicted of manslaughter almost 40 years ago in the death of his nine-week-old baby will get a new trial, afternew information came to light during a criminal conviction review, Justice Minister Sean Fraser said Monday.",
-            "pubDate": "2026-12-21T21:35:29Z",
-            "link": "https://www.cbc.ca/news/canada/hamilton/john-brady-dovak-welland-9.7471255?cmp=rss"
+            "title": "Driver serving time for deadly crash gets new prison sentence for collision involving Doug Ford",
+            "desc": "Jaiwin Kirubananthan, who is serving a prison sentence for a crash that killed a father of three, has been handed an additional six months in custody for hitting a vehicle carrying Premier Doug Ford nearly a year ago.",
+            "pubDate": "2026-12-22T16:26:44Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/driver-ontario-deadly-crash-doug-ford-collision-9.7472348?cmp=rss"
           },
           {
-            "title": "'Je me souviens' to 'Maîtres chez nous': Quebec premier wants licence plate change",
-            "desc": "Paul St-Pierre Plamondon expressed his wish in an interview with French-language broadcaster TV5 Monde last month, but Quebec's automobile insurance board, known as the SAAQ, says it has yet to receive a formal request from the government.",
-            "pubDate": "2026-12-22T07:15:27Z",
-            "link": "https://www.cbc.ca/news/canada/montreal/je-me-souviens-license-plate-change-9.7471327?cmp=rss"
+            "title": "What to know ahead of the 2027 world juniors",
+            "desc": "Here's a primer on the upcoming world junior hockey championship in Alberta, where Canada is looking for its first title in four years.",
+            "pubDate": "2026-12-22T16:34:39Z",
+            "link": "https://www.cbc.ca/sports/hockey/the-buzzer-newsletter-canada-world-junior-hockey-preview-9.7472356?cmp=rss"
           },
           {
-            "title": "A teen was serving a murder sentence. Then he killed a stranger in a liquor store",
-            "desc": "A teen who was serving a sentence for a murder he committed in 2022, when he was 13 years old, is now serving another sentence for killing a second man in Saskatoon in March.",
-            "pubDate": "2026-12-22T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/saskatoon/youth-manslaughter-unlawfully-at-large-court-9.7470640?cmp=rss"
+            "title": "13-year-old boy charged with second-degree murder in woman's shooting death in west Edmonton",
+            "desc": "Edmonton police have charged a 13-year-old boy with second-degree murder in the shooting death of a woman in west Edmonton Sunday.",
+            "pubDate": "2026-12-22T14:07:10Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alta-shooting-death-9.7472022?cmp=rss"
           },
           {
-            "title": "Nunavut almost became home of the reindeers. It didn't work out, but still could",
-            "desc": "About 100 years ago, Canada tried to introduce domesticated reindeers to the Eastern Arctic as a way to bring more food security to the region. And some say, with the right conditions, this could be an option today.",
-            "pubDate": "2026-12-22T10:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/north/nunavut-almost-became-home-of-the-reindeers-it-didn-t-work-out-but-still-could-9.7461069?cmp=rss"
+            "title": "Parole denied for man who killed 5-year-old girl in London, Ont., in 2001",
+            "desc": "The Parole Board of Canada has denied killer Thomas Hurst's application for day parole, saying he showed little insight into his horrific crimes in London, Ont., in 2001. At a hearing Tuesday, the family of Naiomi Almeida, who was five years old at the time she was murdered, expressed strong opposition to his release.",
+            "pubDate": "2026-12-22T15:16:26Z",
+            "link": "https://www.cbc.ca/news/canada/london/day-parole-denied-for-man-who-murdered-5-year-old-naiomi-almeida-in-london-ont-in-2001-9.7471926?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Atmospheric river causes 'significant' slope erosion in Whistler, B.C.",
+            "desc": "Staff will continue to monitor the slope over the holidays after tension cracks were discovered. Officials say there is no imminent threat to people, homes or infrastructure at this time.",
+            "pubDate": "2026-12-22T13:12:30Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/fitzsimmons-creek-slope-instability-whistler-storm-9.7471918?cmp=rss"
+          },
           {
             "title": "B.C. Ferries warns of potential sailing disruptions days ahead of Christmas",
             "desc": "B.C. Ferries is warning that weather could cause disruptions across 10 sailing routes just two days before Christmas Day. The company issued the advisory Monday, citing a strong weather system expected to reach parts of B.C.’s coast Wednesday.",
@@ -418,10 +424,16 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/bc-ferries-christmas-disruptions-9.7471303?cmp=rss"
           },
           {
-            "title": "B.C. criticized over pause of heat pump rebate program",
+            "title": "B.C. quietly pauses provincial heat pump rebate program",
             "desc": "The B.C. government has stopped accepting new applications for its heat pump rebate program. It happened earlier this month without a broad public announcement. Now, some B.C. contractors say the decision is already costing them business.",
             "pubDate": "2026-12-22T09:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-has-paused-heat-pump-rebates-9.7471290?cmp=rss"
+          },
+          {
+            "title": "B.C. brings back winter deer hunt near Cranbrook due to chronic wasting disease",
+            "desc": "B.C. is bringing back a winter deer hunt near Cranbrook to slow the spread of chronic wasting disease, with 10 cases now confirmed in the province.",
+            "pubDate": "2026-12-22T14:28:52Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/cranbrook-winter-deer-hunt-returns-9.7471989?cmp=rss"
           },
           {
             "title": "Okanagan farmers prepare to scale back next year's harvest as drought conditions persist",
@@ -430,84 +442,72 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/drought-okanagan-food-loss-fruit-vegetables-farmer-9.7471127?cmp=rss"
           },
           {
-            "title": "How a Christmas party led a B.C. community to help renovate a school bomb shelter in Ukraine",
-            "desc": "A once-unusable school bomb shelter in eastern Ukraine now has beanbag chairs, equipment for watching movies and space for counselling, thanks in part to a community in southeastern B.C.",
-            "pubDate": "2026-12-22T07:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/school-bomb-shelter-in-ukraine-9.7471220?cmp=rss"
-          },
-          {
             "title": "Beloved 24/7 Chinese restaurant in Richmond closing after almost 30 years",
             "desc": "Whether it was 12 p.m. or 12 a.m., No. 9 Restaurant was the place to go for 24/7 Chinese food in Richmond. But, after Christmas, a restaurant that has literally never stopped its service since it opened almost three decades ago is turning off its lights.",
             "pubDate": "2026-12-22T06:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/no-9-restaurant-richmond-closing-9.7471216?cmp=rss"
           },
           {
-            "title": "Cowichan chiefs say private property owners should only be able to sell to Crown pending appeal",
-            "desc": "In documents filed in B.C.'s Court of Appeal last week, the Cowichan say they took a vote to ameliorate the province's concern about \"the hypothetical risk\" of legal proceedings against third-party private property owners.",
-            "pubDate": "2026-12-21T16:44:56Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/cowichan-private-property-appeal-9.7470313?cmp=rss"
+            "title": "Vancouver Island groups call for new arenas as push for federal funding heats up",
+            "desc": "Two communities on Vancouver Island are pushing for new arenas, with minor hockey associations in Nanaimo and Victoria saying, they're turning kids away because of lack of ice time. It comes as the federal government has made $750 million available in dedicated arena infrastructure upgrades and construction.",
+            "pubDate": "2026-12-22T12:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-island-call-new-arenas-apush-federal-funding-heats-up-9.7471027?cmp=rss"
           },
           {
-            "title": "Still not sure how to prepare for a cyberattack? Your questions, answered",
-            "desc": "How to be prepared in the event of a cyberattack has become a major topic of conversation in light of a recent string of artificial intelligence-driven attacks, and after the federal government advised Canadians to make a plan.",
-            "pubDate": "2026-12-22T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/emergency-preparedness-cyberattack-9.7471038?cmp=rss"
-          },
-          {
-            "title": "Vancouver Whitecaps' championship goal scorer not returning",
-            "desc": "The Vancouver Whitecaps have parted ways with several players days after winning the club's first Major League Soccer championship, including Mathías Laborda who scored the winning goal.",
-            "pubDate": "2026-12-21T17:50:46Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/whitecaps-mathias-laborda-no-contract-other-players-the-whitecaps-aren-t-re-signing-9.7470922?cmp=rss"
+            "title": "How a Christmas party led a B.C. community to help renovate a school bomb shelter in Ukraine",
+            "desc": "A once-unusable school bomb shelter in eastern Ukraine now has beanbag chairs, equipment for watching movies and space for counselling, thanks in part to a community in southeastern B.C.",
+            "pubDate": "2026-12-22T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/school-bomb-shelter-in-ukraine-9.7471220?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-            "desc": "WASHINGTON (AP) — Americans' confidence in the economy retreated this month as concerns about  inflation  and the  job market  persist.   The Conference Board said Tuesday that its consumer confidence index fell 10.2 points to 92.",
-            "pubDate": "2026-12-22T16:34:45Z",
-            "link": "https://www.nsnews.com/the-mix/us-consumer-confidence-slumps-after-post-election-bump-with-anxiety-over-jobs-inflation-persistent-13159861"
+            "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+            "desc": "EDMONTON — Connor McDavid is going to be a father.  The captain and star of the NHL's Edmonton Oilers and his wife, Lauren Kyle McDavid, announced on social media Tuesday they are expecting their first child.",
+            "pubDate": "2026-12-22T22:36:58Z",
+            "link": "https://www.nsnews.com/national-news/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father-13163266"
           },
           {
-            "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-            "desc": "WASHINGTON (AP) — Americans' confidence in the economy retreated this month as concerns about  inflation  and the  job market  persist.   The Conference Board said Tuesday that its consumer confidence index fell 10.2 points to 92.",
-            "pubDate": "2026-12-22T16:34:45Z",
-            "link": "https://www.nsnews.com/national-business/us-consumer-confidence-slumps-after-post-election-bump-with-anxiety-over-jobs-inflation-persistent-13159867"
+            "title": "Coroner's inquest into police shooting death of Jared Lowndes calls for more training",
+            "desc": "BURNABY — A British Columbia coroner's inquest into the fatal police shooting of a Vancouver Island man in July 2021 has recommended that the RCMP make sure their officers are properly trained in using non-lethal weapons.",
+            "pubDate": "2026-12-22T22:29:30Z",
+            "link": "https://www.nsnews.com/bc-news/coroners-inquest-into-police-shooting-death-of-jared-lowndes-calls-for-more-training-13160329"
           },
           {
-            "title": "A simple game plan for cooking during in-between week, from Christmas to New Year's",
-            "desc": "By the time Dec. 26 rolls around, a specific kind of culinary exhaustion will have set in.",
-            "pubDate": "2026-12-22T16:34:44Z",
-            "link": "https://www.nsnews.com/the-mix/a-simple-game-plan-for-cooking-during-in-between-week-from-christmas-to-new-years-13160331"
+            "title": "Edmonton Oilers' star Connor McDavid to become a first-time father",
+            "desc": "EDMONTON — Connor McDavid is going to be a father.  The captain and star of the NHL's Edmonton Oilers and his wife, Lauren Kyle McDavid, announced on social media in a series of posed black-and-white photos that they are expecting their first child.",
+            "pubDate": "2026-12-22T22:26:11Z",
+            "link": "https://www.nsnews.com/national-sports/edmonton-oilers-star-connor-mcdavid-to-become-a-first-time-father-13163209"
           },
           {
-            "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
-            "desc": "BUENOS AIRES, Argentina (AP) — Six healthcare professionals were sentenced to prison terms ranging from three to 10 years by an Argentine court on Tuesday for their roles in the  2020 death  of soccer icon  Diego Maradona .",
-            "pubDate": "2026-12-22T16:30:37Z",
-            "link": "https://www.nsnews.com/national-sports/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death-13160094"
+            "title": "Defence agency's new powers are a 'massive deal,' says procurement chief Stephen Fuhr",
+            "desc": "OTTAWA — Prime Minister Mark Carney's point person for reforming military procurement says the Defence Investment Agency will enter the new year with broader authority to carry out its work, now that legislation has passed to make it a Crown corporat",
+            "pubDate": "2026-12-22T22:25:49Z",
+            "link": "https://www.nsnews.com/national-news/defence-agencys-new-powers-are-a-massive-deal-says-procurement-chief-stephen-fuhr-13163267"
           },
           {
-            "title": "Diego Maradona’s doctors and caregivers receive 3-10 years in prison for soccer icon's death",
-            "desc": "BUENOS AIRES, Argentina (AP) — Six healthcare professionals were sentenced to prison terms ranging from three to 10 years by an Argentine court on Tuesday for their roles in the  2020 death  of soccer icon  Diego Maradona .",
-            "pubDate": "2026-12-22T16:30:37Z",
-            "link": "https://www.nsnews.com/world-news/diego-maradonas-doctors-and-caregivers-receive-3-10-years-in-prison-for-soccer-icons-death-13160089"
+            "title": "'About friendship, not pasta!' Pair walks 51 km from Vancouver to Langley Olive Garden",
+            "desc": "A viral Instagram reel about the experience has been viewed more than four million times.",
+            "pubDate": "2026-12-22T22:15:00Z",
+            "link": "https://www.nsnews.com/highlights/women-walk-vancouver-langley-olive-garden-dec-2026-13161997"
           },
           {
-            "title": "Bombardier blames labour ‘disruptions’ for jet delivery shortfall",
-            "desc": "MONTREAL — Bombardier could be nearly a dozen planes short of its aircraft delivery target for the year, with the luxury plane maker citing \"operational disruptions\" during a showdown with its Montreal plant workers earlier this month for the delay.",
-            "pubDate": "2026-12-22T16:28:22Z",
-            "link": "https://www.nsnews.com/national-business/bombardier-blames-labour-disruptions-for-jet-delivery-shortfall-13159869"
+            "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+            "desc": "Las Vegas’ decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to",
+            "pubDate": "2026-12-22T22:09:17Z",
+            "link": "https://www.nsnews.com/national-sports/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season-13163210"
           },
           {
-            "title": "Bombardier blames labour ‘disruptions’ for jet delivery shortfall",
-            "desc": "MONTREAL — Bombardier could be nearly a dozen planes short of its aircraft delivery target for the year, with the luxury plane maker citing \"operational disruptions\" during a showdown with its Montreal plant workers earlier this month for the delay.",
-            "pubDate": "2026-12-22T16:28:22Z",
-            "link": "https://www.nsnews.com/the-mix/bombardier-blames-labour-disruptions-for-jet-delivery-shortfall-13159864"
+            "title": "NBA awards expansion franchise to Las Vegas, which will join for 2029-30 season",
+            "desc": "Las Vegas’ decades-long pursuit of an NBA franchise is finally over, after the league's board of governors unanimously voted Tuesday to accept a $13 billion bid from a group led by Walmart heiress Nancy Walton Laurie and her husband, Bill Laurie, to",
+            "pubDate": "2026-12-22T22:09:17Z",
+            "link": "https://www.nsnews.com/world-news/nba-awards-expansion-franchise-to-las-vegas-which-will-join-for-2029-30-season-13163207"
           },
           {
-            "title": "US government agrees to sell century-old DC headquarters of Red Cross",
-            "desc": "The federal government on Tuesday said it agreed to sell the century-old Washington headquarters of the American Red Cross, following reports that it would be sold to President Donald Trump’s library foundation.",
-            "pubDate": "2026-12-22T16:27:09Z",
-            "link": "https://www.nsnews.com/world-news/us-government-agrees-to-sell-century-old-dc-headquarters-of-red-cross-13160090"
+            "title": "Las Vegas is awarded an NBA franchise, new team will join the league in the 2029-30 season",
+            "desc": "NEW YORK (AP) — Las Vegas is awarded an NBA franchise, new team will join the league in the 2029-30 season.    The Associated Press",
+            "pubDate": "2026-12-22T22:06:52Z",
+            "link": "https://www.nsnews.com/national-sports/las-vegas-is-awarded-an-nba-franchise-new-team-will-join-the-league-in-the-2029-30-season-13163211"
           }
         ]
       },
