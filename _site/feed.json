@@ -2,17 +2,23 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-25T01:17:58Z",
+      "fetchedAt": "2026-12-25T10:24:27Z",
       "sections": {
         "top": [
           {
-            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-            "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-            "pubDate": "2026-12-24T17:14:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            "title": "Camilla to miss traditional service at Sandringham due to flu",
+            "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "pubDate": "2026-12-25T10:20:35Z",
+            "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "desc": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+            "pubDate": "2026-12-25T09:57:25Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'We're on constant combat alert': Unease near front line as ceasefire begins",
             "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
             "pubDate": "2026-12-24T20:56:02Z",
             "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
@@ -30,16 +36,10 @@
             "link": "https://www.bbc.co.uk/news/articles/c6rrg41ljqe8o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Spacewalk disrupted by 'finicky' connector on International Space Station",
-            "desc": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
-            "pubDate": "2026-12-24T20:54:43Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Storms bring flight chaos and flood warnings to US",
-            "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-            "pubDate": "2026-12-24T23:14:29Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
+            "title": "UK records its mildest Christmas Day morning on record",
+            "desc": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+            "pubDate": "2026-12-25T09:58:08Z",
+            "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "What it's like to work the Christmas shift - by those on the NHS front line ",
@@ -48,18 +48,18 @@
             "link": "https://www.bbc.co.uk/news/articles/c65y1n0vmzx3o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Warning for festive swims as large waves and high tides forecast",
-            "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
-            "pubDate": "2026-12-24T18:10:35Z",
-            "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+            "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
+            "desc": "How much attention did you pay to what happened in the world between January and March 2026?",
+            "pubDate": "2026-12-25T01:25:04Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
-            "desc": "The Ukrainian leader said the situation was \"calm in most sectors\" while his Russian counterpart said \"minor violations\" were of \"no significant consequence\".",
-            "pubDate": "2026-12-24T17:14:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss"
+            "title": "Pope prays for 'peace of Christmas' as Ukraine and Russia truce holds",
+            "desc": "The pontiff's comments come as a 48-hour Christmas ceasefire between Russia and Ukraine appears to be largely holding.",
+            "pubDate": "2026-12-25T09:57:25Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
@@ -68,9 +68,9 @@
             "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+            "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
             "desc": "Alongside travel disruption, flood warnings were in place for coastal areas of the US and Canada, including parts of Connecticut.",
-            "pubDate": "2026-12-24T23:14:29Z",
+            "pubDate": "2026-12-25T01:21:15Z",
             "link": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -98,13 +98,19 @@
             "link": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-            "pubDate": "2026-12-24T16:40:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+            "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+            "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
+            "pubDate": "2026-12-25T00:22:28Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "Camilla to miss traditional service at Sandringham due to flu",
+            "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "pubDate": "2026-12-25T10:20:35Z",
+            "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "'Best Christmas present': Stepson visits Sir Ranulph Fiennes for first time in two years after court ruling",
             "desc": "Alex Millington-Cotes describes the \"very emotional\" moment he sees the explorer during a visit on Wednesday.",
@@ -112,10 +118,10 @@
             "link": "https://www.bbc.co.uk/news/articles/cmkggzp653n9o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Warning for festive swims as large waves and high tides forecast",
-            "desc": "The RNLI has issued a warning to swimmers, with potentially difficult conditions expected for some of this year's organised festive swims. Many people take to the waters in mass organised swims.",
-            "pubDate": "2026-12-24T18:10:35Z",
-            "link": "https://www.bbc.co.uk/weather/articles/c6eqqngr533po?at_medium=RSS&at_campaign=rss"
+            "title": "UK records its mildest Christmas Day morning on record",
+            "desc": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
+            "pubDate": "2026-12-25T09:58:08Z",
+            "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Drone restrictions introduced at over 150 UK defence sites",
@@ -124,16 +130,16 @@
             "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Man, 18, dies after being hit by police car",
+            "desc": "The police watchdog is investigating after a Met Police vehicle hit and killed a man in Bromley.",
+            "pubDate": "2026-12-24T20:20:43Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9zrr70p0dxvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Man arrested after teenager found with fatal stab wounds after car accident",
             "desc": "Police and the London Ambulance Service were called to reports of a car accident in Greenwich on Tuesday.",
             "pubDate": "2026-12-24T16:28:41Z",
             "link": "https://www.bbc.co.uk/news/articles/cmd66vw04228o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "One in four Church of England senior bishop posts vacant at Christmas",
-            "desc": "The Church is facing accusations that the appointment system is gridlocked by political differences.",
-            "pubDate": "2026-12-24T06:00:04Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6200j57zdqxo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Medal thieves are scum of the earth, MP Carns says",
@@ -142,16 +148,10 @@
             "link": "https://www.bbc.co.uk/news/articles/c63rrxpgqpnro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Tube strike on New Year's Eve called off",
-            "desc": "The day of industrial action by the TSSA union would have affected services on the Piccadilly line.",
-            "pubDate": "2026-12-24T17:53:39Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmx22dwlgl5qo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Police shoot dog dead after man bitten on face",
-            "desc": "Hampshire officers used vehicles to hit the animal after a tranquiliser dart failed to stop it.",
-            "pubDate": "2026-12-24T14:40:55Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6n99x7922ppo?at_medium=RSS&at_campaign=rss"
+            "title": "Owner of 'best beach hut' explains Britain's obsession with them",
+            "desc": "Sebastian Blair, who waited nine years to get his beach hut, calls them a \"quirky, British thing\".",
+            "pubDate": "2026-12-25T05:38:55Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm62plg9j85jo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -206,16 +206,28 @@
         ],
         "sport": [
           {
+            "title": "The 26 best sports photos of 2026 - and the stories behind them",
+            "desc": "How exactly do you photograph cars racing at 200mph? Why is getting drenched sometimes part of the job? And which of these images needed five hours of editing?",
+            "pubDate": "2026-12-25T08:35:33Z",
+            "link": "https://www.bbc.co.uk/sport/articles/cq0k667pn4lmo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Tribe out of tour after Christmas Eve eye surgery",
+            "desc": "Asa Tribe is out of the Boxing Day Test and the rest of England’s tour of South Africa after having an eye operation on Christmas Eve.",
+            "pubDate": "2026-12-25T09:43:10Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/c6jrr4rx7nxgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
             "desc": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
             "pubDate": "2026-12-24T23:02:45Z",
             "link": "https://www.bbc.co.uk/sport/football/articles/c6pqr0xz1zzeo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Briton Cameron outpoints Mayer in enthralling title rematch",
-            "desc": "Britain's Chantelle Cameron outpoints American rival Mikaela Mayer for a second time in an enthralling contest in Dubai to retain her unified light-middleweight world titles.",
-            "pubDate": "2026-12-24T22:41:12Z",
-            "link": "https://www.bbc.co.uk/sport/boxing/articles/cmdxxvdy1l2vo?at_medium=RSS&at_campaign=rss"
+            "title": "BBC Sport's big cricket quiz of the year",
+            "desc": "Test your knowledge with BBC Sport's big cricket quiz of 2026.",
+            "pubDate": "2026-12-25T08:25:35Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cmx22k71ngggo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Paul knocked out before farcical KSI confrontation",
@@ -224,28 +236,16 @@
             "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Draper won't make injury comeback in Australia",
-            "desc": "Jack Draper decides against making a January comeback from injury at Australian Open.",
-            "pubDate": "2026-12-24T18:41:07Z",
-            "link": "https://www.bbc.co.uk/sport/tennis/articles/cqj66kwld70do?at_medium=RSS&at_campaign=rss"
+            "title": "What is it like to play sport on Christmas Day?",
+            "desc": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
+            "pubDate": "2026-12-25T08:13:50Z",
+            "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Take on BBC Sport's Christmas crossword",
-            "desc": "All I want for Christmas is... 29 across. Welcome to BBC Sport's Christmas crossword. There are 30 answers to get.",
-            "pubDate": "2026-12-24T06:27:38Z",
-            "link": "https://www.bbc.co.uk/sport/articles/c5y44l9vk09yo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Barry to remain with England as Ipswich move off",
-            "desc": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
-            "pubDate": "2026-12-24T12:59:24Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Arsenal back in for Vinicius Jr - Friday's gossip",
-            "desc": "Arsenal targeting January move for Vinicius Jr after failed summer deal, Roma interested in Chelsea's Jamie Gittens, Manchester United hoping to wrap up deal for Louis Page, plus more.",
-            "pubDate": "2026-12-24T18:59:18Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cr5yy34dxx78o?at_medium=RSS&at_campaign=rss"
+            "title": "Sutton's predictions v Everything Everything drummer Michael Spearman",
+            "desc": "BBC Sport football expert Chris Sutton takes on Everything Everything drummer Michael Spearman, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.",
+            "pubDate": "2026-12-24T13:56:24Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cme33101z2pzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Darts legend auctions toe 27 years after amputation",
@@ -258,20 +258,38 @@
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-25T01:17:58Z",
+      "fetchedAt": "2026-12-25T10:24:28Z",
       "sections": {
         "top": [
+          {
+            "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
+            "desc": "At this point, it would be easier to list the companies and institutions that weren't hacked in 2026. Month by month, breach by breach, here's a look at the cyberattacks that affected Canadians this year.",
+            "pubDate": "2026-12-25T04:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss"
+          },
+          {
+            "title": "Using drones to grab whale snot is a new frontier in animal ecology",
+            "desc": "A new study shows how flying drones through whale 'blow' can reveal genetic information without posing a risk to the animals.",
+            "pubDate": "2026-12-25T04:00:00Z",
+            "link": "https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838?cmp=rss"
+          },
+          {
+            "title": "Will driverless cars work in Toronto winters? Experts say it'll be a challenge",
+            "desc": "As Waymo begins its expansion into Toronto, the company is experimenting with its technology to be prepared for winter weather. Experts say snowy conditons will be a challenge for the automated vehicles.",
+            "pubDate": "2026-12-25T05:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/waymo-winter-driving-toronto-9.7463990?cmp=rss"
+          },
+          {
+            "title": "'Stronger together': Carney celebrates Canadian unity in Christmas message",
+            "desc": "",
+            "pubDate": "2026-12-24T20:49:49Z",
+            "link": "https://www.cbc.ca/news/canada/carney-christmas-message-9.7474801?cmp=rss"
+          },
           {
             "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
             "desc": "",
             "pubDate": "2026-12-24T15:22:54Z",
             "link": "https://www.cbc.ca/news/canada/christmas-weather-canada-us-9.7474197?cmp=rss"
-          },
-          {
-            "title": "Pope Leo's Christmas Eve address calls for unity in a 'complicated' world",
-            "desc": "Pope Leo lamented the \"tangled threads\" of world affairs as he compared current geopolitical tensions to those at the height of the Cold War in the 1960s, and urged ‌people in a Christmas Eve sermon Thursday to serve God by helping others.",
-            "pubDate": "2026-12-24T18:39:08Z",
-            "link": "https://www.cbc.ca/news/world/pope-leo-christmas-eve-address-9.7474719?cmp=rss"
           },
           {
             "title": "The federal government told Canadians to keep cash on hand. Now some are having trouble getting it",
@@ -290,24 +308,6 @@
             "desc": "When AI chatbots answer health queries, how good are they at sticking to safe medical advice if users don’t like what they hear? A new study found the leading models cave under pressure from patients who disagree with their medical advice, with some reversing their position after only one or two messages of pushback.",
             "pubDate": "2026-12-24T14:00:00Z",
             "link": "https://www.cbc.ca/news/health/study-ai-chatbots-medical-advice-failure-pushback-9.7474072?cmp=rss"
-          },
-          {
-            "title": "Rhinoclear nasal rinse product recalled for bacterial contamination",
-            "desc": "A nasal rinse solution produced by Rhinoclear is being recalled in Alberta, British Columbia, Manitoba, Ontario and Saskatchewan due to a bacterial contamination that’s affecting one lot of the product.",
-            "pubDate": "2026-12-24T13:25:35Z",
-            "link": "https://www.cbc.ca/news/health/rhinorinse-nasal-rinse-recall-bacteria-9.7474498?cmp=rss"
-          },
-          {
-            "title": "Federal labour board paves way for hearing on remote work for public servants",
-            "desc": "In a preliminary decision, the Federal Public Sector Labour Relations and Employment Board says it has jurisdiction to hear the union's allegations the government used its authority in an \"arbitrary and unreasonable manner\" when it changed the rules around remote work.",
-            "pubDate": "2026-12-24T13:46:32Z",
-            "link": "https://www.cbc.ca/news/politics/labour-board-prelim-hearing-9.7474519?cmp=rss"
-          },
-          {
-            "title": "Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader",
-            "desc": "There has rarely – if ever – been so much disagreement in an election for United Nations secretary general, say analysts and observers, who worry what the friction could mean for the future of the already faltering international organization.",
-            "pubDate": "2026-12-24T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/lana-nusseibeh-controversial-un-secretary-general-candidate-9.7472802?cmp=rss"
           }
         ],
         "world": [
@@ -464,50 +464,50 @@
           {
             "title": "The North Koreans risking all on the perilous journey to reach South Korea",
             "desc": "BUCHEON, South Korea (AP) — A North Korean soldier crawled under electric wire fences and dodged a  minefield  by following animal tracks to slip across the  heavily armed land border  into South Korea.",
-            "pubDate": "2026-12-25T01:00:50Z",
+            "pubDate": "2026-12-25T09:58:50Z",
             "link": "https://www.nsnews.com/the-mix/the-north-koreans-risking-all-on-the-perilous-journey-to-reach-south-korea-13171474"
           },
           {
-            "title": "Cedric Doumbe knocks out YouTuber-turned-boxer Jake Paul in 6th round",
-            "desc": "DUBAI, United Arab Emirates (AP) —  YouTuber-turned-boxer Jake Paul  was knocked out by Cedric Doumbe early Friday morning in another brutal defeat after returning to the ring following a one-year absence.",
-            "pubDate": "2026-12-25T00:49:13Z",
-            "link": "https://www.nsnews.com/national-sports/cedric-doumbe-knocks-out-youtuber-turned-boxer-jake-paul-in-6th-round-13171475"
+            "title": "Stormy Christmas morning for parts of Canada",
+            "desc": "For some Canadians, it is shaping up to be a stormy Christmas Morning.  Environment Canada has issued high wind and rainfall warnings for most of the Maritime provinces.",
+            "pubDate": "2026-12-25T09:42:09Z",
+            "link": "https://www.nsnews.com/national-news/stormy-christmas-morning-for-parts-of-canada-13171652"
           },
           {
-            "title": "Knicks and Karl-Anthony Towns agree to 4-year, $220 million extension, AP source says",
-            "desc": "NEW YORK (AP) — Karl-Anthony Towns has agreed to a four-year, $220 million contract with the New York Knicks, a person with knowledge of the details said Thursday.",
-            "pubDate": "2026-12-25T00:18:21Z",
-            "link": "https://www.nsnews.com/national-sports/knicks-and-karl-anthony-towns-agree-to-4-year-220-million-extension-ap-source-says-13171467"
+            "title": "With threats rising, crisis-response advocate touts German volunteer model for Canada",
+            "desc": "CANTLEY — At her sprawling property a short drive north of Ottawa, Eva Cohen explains how she uses a \"tornado forest\" of fallen trees to teach youth how to navigate a natural disaster.",
+            "pubDate": "2026-12-25T09:00:10Z",
+            "link": "https://www.nsnews.com/national-news/with-threats-rising-crisis-response-advocate-touts-german-volunteer-model-for-canada-13171648"
           },
           {
-            "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-            "desc": "VICTORIA — British Columbia's governing Conservatives say changes to provincial energy policy will make the system more reliable and protect taxpayers, but an energy policy expert has warned that changes should not be based on \"ideological objectives",
-            "pubDate": "2026-12-24T23:32:37Z",
-            "link": "https://www.nsnews.com/national-business/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171107"
+            "title": "Sasquatch meets Psycho Mike: Mystery Wrestling likes to keep the audience guessing",
+            "desc": "OTTAWA — When Ginger and Eric Wagner made the three-and-a-half hour drive from Syracuse, N.Y. to Gatineau, Que., on Dec. 12, it wasn't to visit the spa or take in any of the other sights.  They wanted to be surprised.",
+            "pubDate": "2026-12-25T09:00:07Z",
+            "link": "https://www.nsnews.com/national-business/sasquatch-meets-psycho-mike-mystery-wrestling-likes-to-keep-the-audience-guessing-13171635"
           },
           {
-            "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-            "desc": "VICTORIA — British Columbia's governing Conservatives say changes to provincial energy policy will make the system more reliable and protect taxpayers, but an energy policy expert has warned that changes should not be based on \"ideological objectives",
-            "pubDate": "2026-12-24T23:32:37Z",
-            "link": "https://www.nsnews.com/the-mix/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171106"
+            "title": "Sasquatch meets Psycho Mike: Mystery Wrestling likes to keep the audience guessing",
+            "desc": "OTTAWA — When Ginger and Eric Wagner made the three-and-a-half hour drive from Syracuse, N.Y. to Gatineau, Que., on Dec. 12, it wasn't to visit the spa or take in any of the other sights.  They wanted to be surprised.",
+            "pubDate": "2026-12-25T09:00:07Z",
+            "link": "https://www.nsnews.com/the-mix/sasquatch-meets-psycho-mike-mystery-wrestling-likes-to-keep-the-audience-guessing-13171634"
           },
           {
-            "title": "Energy expert cautions against ideological policy changes as B.C. revamps rules",
-            "desc": "VICTORIA — British Columbia's governing Conservatives say changes to provincial energy policy will make the system more reliable and protect taxpayers, but an energy policy expert has warned that changes should not be based on \"ideological objectives",
-            "pubDate": "2026-12-24T23:32:37Z",
-            "link": "https://www.nsnews.com/national-news/energy-expert-cautions-against-ideological-policy-changes-as-bc-revamps-rules-13171160"
+            "title": "Sasquatch meets Psycho Mike: Mystery Wrestling likes to keep the audience guessing",
+            "desc": "OTTAWA — When Ginger and Eric Wagner made the three-and-a-half hour drive from Syracuse, N.Y. to Gatineau, Que., on Dec. 12, it wasn't to visit the spa or take in any of the other sights.  They wanted to be surprised.",
+            "pubDate": "2026-12-25T09:00:07Z",
+            "link": "https://www.nsnews.com/national-sports/sasquatch-meets-psycho-mike-mystery-wrestling-likes-to-keep-the-audience-guessing-13171636"
           },
           {
-            "title": "Former Woodbine Entertainment CEO, top horse breeder David Willmot dies",
-            "desc": "TORONTO — Former Woodbine Entertainment president, CEO and chairman David Willmot has died.  Born in 1950 in St. Catharines, Ont., Willmot was president and CEO from 1995-2010 and chairman from 2001-2012.",
-            "pubDate": "2026-12-24T22:43:11Z",
-            "link": "https://www.nsnews.com/national-sports/former-woodbine-entertainment-ceo-top-horse-breeder-david-willmot-dies-13171380"
+            "title": "Sasquatch meets Psycho Mike: Mystery Wrestling likes to keep the audience guessing",
+            "desc": "OTTAWA — When Ginger and Eric Wagner made the three-and-a-half hour drive from Syracuse, N.Y. to Gatineau, Que., on Dec. 12, it wasn't to visit the spa or take in any of the other sights.  They wanted to be surprised.",
+            "pubDate": "2026-12-25T09:00:07Z",
+            "link": "https://www.nsnews.com/national-news/sasquatch-meets-psycho-mike-mystery-wrestling-likes-to-keep-the-audience-guessing-13171649"
           },
           {
-            "title": "You can buy this hobbit-like English estate for less than a benchmark home in Vancouver",
-            "desc": "Located in the village of Headbourne Worthy, this period home costs C$2.2 million.",
-            "pubDate": "2026-12-24T22:30:00Z",
-            "link": "https://www.nsnews.com/highlights/you-can-buy-this-hobbit-like-english-estate-for-less-than-a-benchmark-home-in-vancouver-13170906"
+            "title": "UK royal family expected to attend Christmas service before King Charles III's annual broadcast",
+            "desc": "LONDON (AP) —  King Charles III  and other members of the U.K. royal family are expected to attend a festive church service at his countryside estate on Friday, before the broadcast of his annual Christmas Day speech.",
+            "pubDate": "2026-12-25T05:00:43Z",
+            "link": "https://www.nsnews.com/the-mix/uk-royal-family-expected-to-attend-christmas-service-before-king-charles-iiis-annual-broadcast-13171592"
           }
         ]
       },
