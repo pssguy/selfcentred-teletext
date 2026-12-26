@@ -2,7 +2,7 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-25T18:42:12Z",
+      "fetchedAt": "2026-12-26T01:08:12Z",
       "sections": {
         "top": [
           {
@@ -18,28 +18,16 @@
             "link": "https://www.bbc.co.uk/news/videos/cmjrr240nz4wo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Camilla misses traditional service at Sandringham due to flu",
-            "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-            "pubDate": "2026-12-25T14:18:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+            "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+            "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+            "pubDate": "2026-12-25T23:21:36Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-            "desc": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-            "pubDate": "2026-12-25T13:03:48Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
-            "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
-            "pubDate": "2026-12-25T15:19:36Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "China warns of global economic chaos over US chip law",
-            "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-            "pubDate": "2026-12-25T14:01:20Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+            "title": "Strictly Come Dancing crowns its Christmas champions",
+            "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+            "pubDate": "2026-12-25T18:38:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Harry Potter fans and critics give their verdicts on new TV show",
@@ -48,24 +36,30 @@
             "link": "https://www.bbc.co.uk/news/articles/c6dj1vp210eeo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Quiz of the Year 2026, Part 1: Why did this boxer lose his hair mid-fight?",
-            "desc": "How much attention did you pay to what happened in the world between January and March 2026?",
-            "pubDate": "2026-12-25T01:25:04Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqr7gyk4y7r9o?at_medium=RSS&at_campaign=rss"
+            "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
+            "desc": "The festive classic tops the chart on the 10th anniversary of singer George Michael's death.",
+            "pubDate": "2026-12-25T15:19:36Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+            "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+            "pubDate": "2026-12-26T00:07:34Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
+            "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
+            "pubDate": "2026-12-26T00:00:29Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Russia and Ukraine Christmas truce holds but Kremlin resists calls to extend it",
-            "desc": "Both sides accused each other of violations but neither reported major strikes on the second of three short ceasefires.",
-            "pubDate": "2026-12-25T13:03:48Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6eww2r589vzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
-            "desc": "Troops near Sumy tell the BBC they won't hesitate to act if Russian forces appear to be preparing to attack.",
-            "pubDate": "2026-12-24T20:56:02Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss"
+            "title": "Russia launches missile attack on Kyiv after Christmas ceasefire expires",
+            "desc": "Kyiv Mayor Vitaly Klitschko reported explosions in the city, urging residents to shelter.",
+            "pubDate": "2026-12-25T23:21:36Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "China warns of global economic chaos over US chip law",
@@ -74,9 +68,9 @@
             "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-            "desc": "The northeast has been hardest hit, and more than 1,800 flights are delayed and 360 others cancelled so far.",
-            "pubDate": "2026-12-25T17:30:13Z",
+            "title": "US storms leave thousands without power and travel disrupted on Christmas Day",
+            "desc": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+            "pubDate": "2026-12-25T21:15:05Z",
             "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -86,22 +80,28 @@
             "link": "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
+            "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
+            "pubDate": "2026-12-25T19:26:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Demand for cash jumps in Canada after cyber-attack warning",
             "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
             "pubDate": "2026-12-24T19:16:27Z",
             "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
-            "desc": "Police say Mpisane, a fitness influencer and reality TV star, had been stabbed.",
-            "pubDate": "2026-12-25T17:00:53Z",
-            "link": "https://www.bbc.co.uk/news/articles/c3ewwx2r91eko?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
             "desc": "Sheikh Hasina insists she will return, in spite of being sentenced to death after she was found guilty of crimes against humanity.",
             "pubDate": "2026-12-25T00:22:28Z",
             "link": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "DR Congo floods kill at least 115 in Kinshasa",
+            "desc": "Some of the victims drowned this week, while others were electrocuted or killed when buildings collapsed, officials say.",
+            "pubDate": "2026-12-24T23:14:26Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
@@ -112,10 +112,16 @@
             "link": "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Camilla misses traditional service at Sandringham due to flu",
-            "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
-            "pubDate": "2026-12-25T14:18:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
+            "title": "UK sees one of its mildest Christmas Days on record",
+            "desc": "After the mildest Christmas morning on record, Christmas Day came fractionally close to breaking the high for daytime temperatures set in 1920.",
+            "pubDate": "2026-12-25T19:24:16Z",
+            "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Strictly Come Dancing crowns its Christmas champions",
+            "desc": "The judges and audience voted for six couples, featuring celebrities who had all previously been on Strictly.",
+            "pubDate": "2026-12-25T18:38:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqn4ekpk9kk1o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Wham's Last Christmas makes history as the 75th Christmas number one",
@@ -124,10 +130,16 @@
             "link": "https://www.bbc.co.uk/news/articles/cqy778zkn448o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "UK records its mildest Christmas Day morning on record",
-            "desc": "After the mildest Christmas morning on record, more temperature records are at risk on Christmas Day, as Simon King explains",
-            "pubDate": "2026-12-25T10:48:04Z",
-            "link": "https://www.bbc.co.uk/weather/articles/cq74482xkpgzo?at_medium=RSS&at_campaign=rss"
+            "title": "UK player wins EuroMillions £44.8m Christmas Day jackpot",
+            "desc": "The lucky player becomes the fourth British winner of the EuroMillions jackpot this year.",
+            "pubDate": "2026-12-26T00:07:34Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqvggmdy33ryo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Camilla misses traditional service at Sandringham due to flu",
+            "desc": "Buckingham Palace says Queen Camilla has been advised by doctors to prioritise rest as she recovers.",
+            "pubDate": "2026-12-25T14:18:05Z",
+            "link": "https://www.bbc.co.uk/news/articles/crz66j8wze87o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Ignore talk of a divided society, Archbishop of Canterbury says",
@@ -140,21 +152,15 @@
             "desc": "Swimmers take to the waters at annual organised gatherings in England on Christmas Day morning.",
             "pubDate": "2026-12-25T12:21:04Z",
             "link": "https://www.bbc.co.uk/news/articles/cmy00nllz017o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Our story about an act of kindness went global last Christmas - we hope it inspired others",
-            "desc": "Rob and Dianne Parsons invited a man into their home and he lived with them for 45 years.",
-            "pubDate": "2026-12-25T08:31:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmkgvg97471xo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Stars back appeal so no-one dies alone in hospital",
-            "desc": "Sir Stephen Fry, Shobna Gulati, and Adjoa Andoh back volunteers who keep lonely end-of-life patients company.",
-            "pubDate": "2026-12-25T08:10:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/c8lydd7l0z6go?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
+          {
+            "title": "China warns of global economic chaos over US chip law",
+            "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+            "pubDate": "2026-12-25T14:01:20Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
             "desc": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
@@ -180,12 +186,6 @@
             "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Giant airship company goes into administration",
-            "desc": "The company says it has been unable to secure the necessary funding to take it into production.",
-            "pubDate": "2026-12-24T13:34:28Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Pet owners given more information on vet costs as reforms kick in",
             "desc": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
             "pubDate": "2026-12-23T15:14:00Z",
@@ -198,10 +198,10 @@
             "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Festive 1p supermarket veg sale causes farmer fury",
-            "desc": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-            "pubDate": "2026-12-22T15:02:11Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss"
+            "title": "Giant airship company goes into administration",
+            "desc": "The company says it has been unable to secure the necessary funding to take it into production.",
+            "pubDate": "2026-12-24T13:34:28Z",
+            "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "sport": [
@@ -242,30 +242,30 @@
             "link": "https://www.bbc.co.uk/sport/boxing/articles/cq4gg74kz9eyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "What is it like to play sport on Christmas Day?",
-            "desc": "The NBA and NFL both have long-standing traditions of hosting matches on Christmas Day.",
-            "pubDate": "2026-12-25T08:13:50Z",
-            "link": "https://www.bbc.co.uk/sport/articles/cqrmm2m1422jo?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Darts legend auctions toe 27 years after amputation",
             "desc": "Darts legend Bobby George puts his amputated toe - which has been preserved in vodka for more than 20 years - up for auction to raise money for charity.",
             "pubDate": "2026-12-02T13:14:27Z",
             "link": "https://www.bbc.co.uk/sport/darts/articles/c5n4eddv7n4eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Why penis injections became a Winter Olympics talking point",
+            "desc": "Norwegian ski jumpers are sceptical of reports that male athletes are injecting their penises in a bid to improve sporting performance.",
+            "pubDate": "2026-02-07T09:30:05Z",
+            "link": "https://www.bbc.co.uk/sport/articles/czeje06yk4eo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-25T18:42:14Z",
+      "fetchedAt": "2026-12-26T01:08:13Z",
       "sections": {
         "top": [
           {
-            "title": "Winter storms in U.S. jeopardize travel plans on Christmas Day",
+            "title": "Carney condemns what he says was 'highly likely' a Russian cruise missile in Finnish airspace",
             "desc": "",
-            "pubDate": "2026-12-24T15:22:54Z",
-            "link": "https://www.cbc.ca/news/world/storms-united-states-travel-flights-holidays-9.7474853?cmp=rss"
+            "pubDate": "2026-12-14T04:02:48Z",
+            "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
           },
           {
             "title": "King Charles reflects on state of humanity amid rapid technological change, in holiday message",
@@ -280,16 +280,16 @@
             "link": "https://www.cbc.ca/news/world/neuralese-ai-safety-doom-9.7472280?cmp=rss"
           },
           {
+            "title": "Winter storms in U.S. disrupt Christmas Day travel, with flight delays and road hazards",
+            "desc": "",
+            "pubDate": "2026-12-24T15:22:54Z",
+            "link": "https://www.cbc.ca/news/world/storms-united-states-travel-flights-holidays-9.7474853?cmp=rss"
+          },
+          {
             "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
             "desc": "A CBC crew filmed a documentary at the Cassidy family's rural homestead in Hawk Hills, Alta., deep in the Peace Country, in 1965. Gordon Cassidy died before it aired the following year. Now, the Cassidy kids have restored the 16-mm footage has since taken on a new life.",
             "pubDate": "2026-12-25T09:00:00Z",
             "link": "https://www.cbc.ca/news/canada/edmonton/lost-documentary-alberta-homesteaders-9.7464647?cmp=rss"
-          },
-          {
-            "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
-            "desc": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
-            "pubDate": "2026-12-25T07:11:28Z",
-            "link": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
           },
           {
             "title": "Timeline of major Canadian cyberattacks in 2026, the year our data was hacked",
@@ -298,19 +298,25 @@
             "link": "https://www.cbc.ca/news/canada/canadian-cyberattacks-2026-9.7471534?cmp=rss"
           },
           {
+            "title": "The Debut is totally going to win an Oscar",
+            "desc": "The Debut is a movie that blends comedy, horror and drama so effectively it’s impossible to define it as one. And it's a movie that does so by showcasing one of the most incredible, and endearing, acting tour-de-forces of a lifetime from Julianne Moore.",
+            "pubDate": "2026-09-13T20:20:00Z",
+            "link": "https://www.cbc.ca/news/entertainment/the-debut-review-9.7342381?cmp=rss"
+          },
+          {
             "title": "‘A very old Christmas tree’: Nova Scotian finds pine cones potentially from Cretaceous era",
             "desc": "A Nova Scotia man discovered what may be the oldest fossilized pine cones near Avalon, N.S.",
             "pubDate": "2026-12-25T05:00:00Z",
             "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotian-pine-cones-potentially-cretaceous-era-9.7472132?cmp=rss"
-          },
-          {
-            "title": "Using drones to grab whale snot is a new frontier in animal ecology",
-            "desc": "A new study shows how flying drones through whale 'blow' can reveal genetic information without posing a risk to the animals.",
-            "pubDate": "2026-12-25T04:00:00Z",
-            "link": "https://www.cbc.ca/news/science/drones-whale-blow-health-dna-9.7457838?cmp=rss"
           }
         ],
         "world": [
+          {
+            "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
+            "desc": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
+            "pubDate": "2026-12-25T15:41:35Z",
+            "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
+          },
           {
             "title": "Russia, Ukraine swap accusations over Christmas ceasefire",
             "desc": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
@@ -352,12 +358,6 @@
             "desc": "The scheduled start time for a 48-hour Christmas ceasefire came and went in Ukraine after a day of deadly Russian bombing.",
             "pubDate": "2026-12-23T18:49:56Z",
             "link": "https://www.cbc.ca/news/world/christmas-ceasefire-russia-ukraine-9.7473887?cmp=rss"
-          },
-          {
-            "title": "Spain boycotts 2027 Eurovision contest over Israel's presence",
-            "desc": "Spain will not take part in next year's edition of the Eurovision Song Contest to protest Israel's participation in the event, public broadcaster RTVE said on ‌Wednesday. Spain had already boycotted the 2026 edition after its government criticized Israel's military action in Gaza and Iran.",
-            "pubDate": "2026-12-23T14:12:41Z",
-            "link": "https://www.cbc.ca/news/entertainment/spain-boycotts-eurovision-israel-9.7473429?cmp=rss"
           }
         ],
         "canada": [
@@ -366,6 +366,12 @@
             "desc": "Edmonton astronomer Frank Florian says thousands of satellites are crowding the night sky and obscuring the stars. A recent analysis found 15,000 satellites cross the skies above 64 Canadian cities every night.",
             "pubDate": "2026-12-25T07:00:00Z",
             "link": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174?cmp=rss"
+          },
+          {
+            "title": "Toronto holiday food bank donations down from last year: Daily Bread CEO",
+            "desc": "The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.",
+            "pubDate": "2026-12-25T13:57:26Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/holiday-food-bank-donations-down-daily-bread-ceo-9.7474879?cmp=rss"
           },
           {
             "title": "Alberta family hears late father's voice for the first time in 60 years after restoring lost documentary",
@@ -386,6 +392,12 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998?cmp=rss"
           },
           {
+            "title": "Buffalo herds increase across Alberta as Indigenous-led treaty gains traction",
+            "desc": "European colonization in the 19th century nearly wiped out the bison herds, fracturing ecosystems and ways of life. But today, Indigenous nations are leading a push to bring them back, including in various communities across Alberta.",
+            "pubDate": "2026-12-25T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/buffalo-restoration-efforts-9.7461412?cmp=rss"
+          },
+          {
             "title": "Messy Christmas weather hits parts of Canada as storms, strong winds disrupt U.S. flights",
             "desc": "Heavy rainfall, wind and snow in parts of Canada and the U.S. may disrupt holiday travel plans, setting the stage for a messy Christmas.",
             "pubDate": "2026-12-24T09:00:45Z",
@@ -396,18 +408,6 @@
             "desc": "Former Woodbine Entertainment president, CEO and chairman David Willmot has died. Born in 1950 in St. Catharines, Ont., Willmot was president and CEO from 1995-2010 and chairman from 2001-2012.",
             "pubDate": "2026-12-24T18:35:00Z",
             "link": "https://www.cbc.ca/news/entertainment/david-willmot-dead-9.7474728?cmp=rss"
-          },
-          {
-            "title": "Why some Canadian banks have run low on cash this week",
-            "desc": "Some Canadians have run into problems withdrawing cash from their banks this week, after the federal government advised people to have enough cash on hand to cover essentials for 72 hours. Experts say people concerned about recent cyberattacks, coupled with a spike in withdrawals for holiday shopping, may have been enough to strain cash availability at some banks.",
-            "pubDate": "2026-12-24T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/canadian-bank-cash-shortages-9.7473491?cmp=rss"
-          },
-          {
-            "title": "Health Canada investigating London, Ont., peptide store after agency says claims of a raid are false",
-            "desc": "A London, Ont., store selling peptide products that are unapproved for human use is at the centre of a Health Canada investigation just a few days after someone purporting to be AminoHub's owner claimed it was raided by the agency. Health Canada denies it ever seized products from the store.",
-            "pubDate": "2026-12-24T16:58:37Z",
-            "link": "https://www.cbc.ca/news/canada/london/london-peptide-store-health-canada-9.7474384?cmp=rss"
           }
         ],
         "bc": [
@@ -418,34 +418,10 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/coastal-flooding-statement-bc-9.7474845?cmp=rss"
           },
           {
-            "title": "Lost island in northern B.C. lake — that appeared then disappeared — located, says B.C. Hydro",
-            "desc": "B.C. Hydro says a mini forest bigger than a Canadian football field landed ashore after drifting some 30 kilometres northwest of its last known location.",
-            "pubDate": "2026-12-25T11:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/island-found-williston-lake-bc-hydro-9.7327399?cmp=rss"
-          },
-          {
-            "title": "About 15,000 satellites cross Canadian city skies nightly—and astronomers say it’s getting worse",
-            "desc": "Edmonton astronomer Frank Florian says thousands of satellites are crowding the night sky and obscuring the stars. A recent analysis found 15,000 satellites cross the skies above 64 Canadian cities every night.",
-            "pubDate": "2026-12-25T07:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174?cmp=rss"
-          },
-          {
-            "title": "Why milder winter weather can still be dangerous — 4 things to check before heading out",
-            "desc": "With a relatively warm El Niño weather forecast between Christmas and New Year's Eve for much of B.C., it can be tempting to leave the heavy winter gear behind if you're headed outdoors. But Dave Merritt with Prince George Search and Rescue says that would be a mistake.",
-            "pubDate": "2026-12-25T10:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/mild-weather-search-and-rescue-9.7473876?cmp=rss"
-          },
-          {
-            "title": "From free Boxing Day hugs to Four Hugs a Day, here's how there's power in a simple embrace",
-            "desc": "Monique Saebels is offering free hugs to anyone who walks by on Boxing Day. It highlights the power of a simple gesture — one that a social psychologist and children's music icon Charlotte Diamond say can go a long way.",
-            "pubDate": "2026-12-25T09:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/hug-important-charlotte-diamond-kelowna-kindness-9.7473998?cmp=rss"
-          },
-          {
-            "title": "B.C.'s e-scooter pilot: 6 years in, advocates call for consistent rules",
-            "desc": "Electric scooters have become a familiar sight on B.C. streets but whether they're legal to ride can still depend on which municipality you're in. Six years after the province began testing electric kick scooters on public roads, some parents, cycling advocates and local governments say it's time to establish consistent rules across B.C.",
-            "pubDate": "2026-12-25T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/e-scooter-clearer-consistent-regulations-needed-in-b-c-9.7468399?cmp=rss"
+            "title": "'Suspicious death' in Kamloops prompts RCMP investigation",
+            "desc": "RCMP say they received a report of a man with a gunshot wound in downtown Kamloops early Christmas morning.",
+            "pubDate": "2026-12-25T16:18:06Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/suspicious-death-kamloops-bc-rcmp-9.7474362?cmp=rss"
           },
           {
             "title": "Vancouver's lone remaining motor inn captured in new gallery show",
@@ -458,56 +434,80 @@
             "desc": "Operators of four independent cinemas in B.C. say that younger people turned to film-going in a big way in 2026, and that watching movies together is increasingly being seen as a communal event in an age dominated by phones.",
             "pubDate": "2026-12-25T06:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/bc-independent-cinemas-gen-z-return-pandemic-9.7468620?cmp=rss"
+          },
+          {
+            "title": "CBC B.C.'s Make the Season Kind event has raised more than $2.2M for food banks",
+            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986.",
+            "pubDate": "2026-12-04T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
+          },
+          {
+            "title": "Squamish man uses motion-activated zombie to scare bears away from garbage",
+            "desc": "Dozens of bears have been killed by conservation officers in B.C. this year, including two that entered stores through automatic sliding doors in Hope and Squamish. It's led to creative solutions to keep the hungry animals away from attractants.",
+            "pubDate": "2026-12-25T14:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/zombie-scaring-bears-from-squamish-garbage-bin-9.7358769?cmp=rss"
+          },
+          {
+            "title": "Lost island in northern B.C. lake — that appeared then disappeared — located, says B.C. Hydro",
+            "desc": "B.C. Hydro says a mini forest bigger than a Canadian football field landed ashore after drifting some 30 kilometres northwest of its last known location.",
+            "pubDate": "2026-12-25T11:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/island-found-williston-lake-bc-hydro-9.7327399?cmp=rss"
+          },
+          {
+            "title": "About 15,000 satellites cross Canadian city skies nightly—and astronomers say it’s getting worse",
+            "desc": "Edmonton astronomer Frank Florian says thousands of satellites are crowding the night sky and obscuring the stars. A recent analysis found 15,000 satellites cross the skies above 64 Canadian cities every night.",
+            "pubDate": "2026-12-25T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/satellite-clutter-canadian-cities-9.7468174?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "A crush at a Christmas charity event in southern Nigeria leaves at least 19 dead",
-            "desc": "ABUJA, Nigeria (AP) — A stampede in southern  Nigeria  killed at least 19 people on Friday as crowds gathered to collect food and other items at a Christmas charity event, police said.",
-            "pubDate": "2026-12-25T18:19:34Z",
-            "link": "https://www.nsnews.com/world-news/a-crush-at-a-christmas-charity-event-in-southern-nigeria-leaves-at-least-19-dead-13171824"
+            "title": "Canadian universities release new measures to help Iranian students",
+            "desc": "The change is good news, but financial struggles and visa rejections still challenge prospective international students.",
+            "pubDate": "2026-12-26T01:00:00Z",
+            "link": "https://www.nsnews.com/highlights/canadian-universities-release-new-measures-to-help-iranian-students-13160987"
           },
           {
-            "title": "Toronto's largest food bank sees low holiday donations this year",
-            "desc": "TORONTO — The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.",
-            "pubDate": "2026-12-25T18:03:32Z",
-            "link": "https://www.nsnews.com/national-business/torontos-largest-food-bank-sees-low-holiday-donations-this-year-13171877"
+            "title": "LeBron James, Maxey lead 76ers past Lakers 126-104",
+            "desc": "LOS ANGELES (AP) — LeBron James had 24 points and 12 rebounds in his return to Los Angeles and his record 21st Christmas game while leading the Philadelphia 76ers to a 126-104 victory over the Lakers on Friday.",
+            "pubDate": "2026-12-26T00:59:44Z",
+            "link": "https://www.nsnews.com/national-sports/lebron-james-maxey-lead-76ers-past-lakers-126-104-13172058"
           },
           {
-            "title": "Toronto's largest food bank sees low holiday donations this year",
-            "desc": "TORONTO — The CEO of Toronto's largest food bank says food donations haven't reached the same levels this holiday season compared to previous years.",
-            "pubDate": "2026-12-25T18:03:32Z",
-            "link": "https://www.nsnews.com/the-mix/torontos-largest-food-bank-sees-low-holiday-donations-this-year-13171876"
+            "title": "'Million Dollar Baby' actor Hilary Swank announces the birth of her third child",
+            "desc": "BELLINGHAM, Wash. (AP) — Actor Hilary Swank has given birth to her third child, she announced Friday in Instagram posts captioned “best Christmas gift ever\" and “home at last.",
+            "pubDate": "2026-12-26T00:06:37Z",
+            "link": "https://www.nsnews.com/the-mix/million-dollar-baby-actor-hilary-swank-announces-the-birth-of-her-third-child-13172054"
           },
           {
-            "title": "Coastal flooding, snow statements in place for parts of B.C. on Christmas Day",
-            "desc": "VANCOUVER — Environment Canada says heavy snow could affect Christmas Day travel in British Columbia on the Sea to Sky Highway between Squamish and Whistler.",
-            "pubDate": "2026-12-25T17:58:19Z",
-            "link": "https://www.nsnews.com/bc-news/coastal-flooding-snow-statements-in-place-for-parts-of-bc-on-christmas-day-13171875"
-          },
-          {
-            "title": "Stormy Christmas morning for parts of Canada, thousands without power in Maritimes",
+            "title": "Stormy Christmas Day for parts of Canada, thousands regain power in the Maritimes",
             "desc": "It was a dark and stormy Christmas morning for many Canadians on the East Coast.",
-            "pubDate": "2026-12-25T17:54:01Z",
-            "link": "https://www.nsnews.com/national-news/stormy-christmas-morning-for-parts-of-canada-thousands-without-power-in-maritimes-13171652"
+            "pubDate": "2026-12-25T23:51:46Z",
+            "link": "https://www.nsnews.com/national-news/stormy-christmas-day-for-parts-of-canada-thousands-regain-power-in-the-maritimes-13171652"
           },
           {
-            "title": "Canadian astronaut Joshua Kutryk to conduct fourth spacewalk Sunday",
-            "desc": "The Canadian Space Agency says astronaut Joshua Kutryk is scheduled to conduct his fourth spacewalk on Sunday, just three days after completing his third.",
-            "pubDate": "2026-12-25T17:01:17Z",
-            "link": "https://www.nsnews.com/national-news/canadian-astronaut-joshua-kutryk-to-conduct-fourth-spacewalk-sunday-13171862"
+            "title": "Kamloops RCMP investigating suspicious death of man on Christmas Day",
+            "desc": "KAMLOOPS — Mounties in Kamloops say they are investigating the \"suspicious death\" of a man who suffered a gunshot wound and died in hospital on Christmas Day.",
+            "pubDate": "2026-12-25T22:47:44Z",
+            "link": "https://www.nsnews.com/bc-news/kamloops-rcmp-investigating-suspicious-death-of-man-on-christmas-day-13172034"
           },
           {
-            "title": "King Charles’s Christmas speech calls for compassion in an age of rapid tech advances",
-            "desc": "LONDON (AP) —  King Charles III  used his annual Christmas Day speech broadcast on Friday to remind people that in a world of rapidly advancing technology, compassion and selflessness are what sets humans apart from machines.",
-            "pubDate": "2026-12-25T16:45:07Z",
-            "link": "https://www.nsnews.com/the-mix/king-charless-christmas-speech-calls-for-compassion-in-an-age-of-rapid-tech-advances-13171592"
+            "title": "Tatum scores 30 points to carry Celtics to 131-85 rout over Heat in a battle of East's top teams",
+            "desc": "BOSTON (AP) — Jayson Tatum scored 30 points with nine assists, and the Boston Celtics extended their regular-season winning streak to 11 games by dismantling the Miami Heat 131-85 on Friday in a matchup of the East’s top two teams.",
+            "pubDate": "2026-12-25T22:30:29Z",
+            "link": "https://www.nsnews.com/national-sports/tatum-scores-30-points-to-carry-celtics-to-131-85-rout-over-heat-in-a-battle-of-easts-top-teams-13172021"
           },
           {
-            "title": "Opinion: 3 ways to help kids manage big feelings and avoid holiday meltdowns",
-            "desc": "Tantrums are predictable, so parents can get ahead of them instead of only reacting.",
-            "pubDate": "2026-12-25T16:00:00Z",
-            "link": "https://www.nsnews.com/highlights/opinion-3-ways-to-help-kids-manage-big-feelings-and-avoid-holiday-meltdowns-13155319"
+            "title": "How to fight fire when evacuation is impossible",
+            "desc": "On a remote B.C. island, residents are preparing for a wildfire they might not escape.",
+            "pubDate": "2026-12-25T22:00:00Z",
+            "link": "https://www.nsnews.com/highlights/how-to-fight-fire-when-evacuation-is-impossible-13160850"
+          },
+          {
+            "title": "HelloFresh says hackers used AI to access customer data across its brands",
+            "desc": "HelloFresh Group says unauthorized actors used artificial intelligence to gain access to some customer information across its brands.",
+            "pubDate": "2026-12-25T21:59:54Z",
+            "link": "https://www.nsnews.com/national-business/hellofresh-says-hackers-used-ai-to-access-customer-data-across-its-brands-13171977"
           }
         ]
       },
