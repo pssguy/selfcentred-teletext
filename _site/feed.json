@@ -2,70 +2,64 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-27T13:08:06Z",
+      "fetchedAt": "2026-12-27T19:42:49Z",
       "sections": {
         "top": [
           {
-            "title": "England faces more water restrictions this summer unless heavy rain falls",
-            "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-            "pubDate": "2026-12-27T05:08:33Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
             "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-            "pubDate": "2026-12-27T12:53:59Z",
+            "pubDate": "2026-12-27T17:51:10Z",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-            "desc": "Former Israeli Prime Minister Benjamin Netanyahu said rallies would continue until Gadi Eisenkot's new government was ousted.",
-            "pubDate": "2026-12-27T07:58:57Z",
-            "link": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-            "desc": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
-            "pubDate": "2026-12-27T11:17:00Z",
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "pubDate": "2026-12-27T19:16:26Z",
             "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-            "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-            "pubDate": "2026-12-27T12:01:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+            "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+            "desc": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+            "pubDate": "2026-12-27T19:07:14Z",
+            "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Who asked Taylor Swift and Travis Kelce to say 'I do'? Try part three of our Quiz of the Year",
-            "desc": "How much attention did you pay to what happened in the world between July and September?",
-            "pubDate": "2026-12-26T23:51:05Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
+            "title": "Two police motorcyclists seriously injured in M40 crash",
+            "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+            "pubDate": "2026-12-27T19:30:25Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Beau Greaves: How the 22-year-old darts player has seen her stock rise",
-            "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-            "pubDate": "2026-12-27T06:23:46Z",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+            "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
+            "desc": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
+            "pubDate": "2026-12-27T19:30:03Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Korean food is having a global moment but is struggling at home",
-            "desc": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
-            "pubDate": "2026-12-26T23:05:52Z",
-            "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss"
+            "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+            "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+            "pubDate": "2026-12-27T15:45:04Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Atkinson keeps England alive in gripping Test",
+            "desc": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
+            "pubDate": "2026-12-27T15:54:26Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+            "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+            "pubDate": "2026-12-27T18:18:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Funeral procession taking place for Hezbollah commander killed in Israeli strike",
+            "title": "Funeral held for Hezbollah commander killed in Israeli strike",
             "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-            "pubDate": "2026-12-27T12:53:59Z",
+            "pubDate": "2026-12-27T17:51:10Z",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-            "pubDate": "2026-12-27T09:13:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -74,37 +68,49 @@
             "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+            "desc": "President Rodrigo Paz says he's \"deeply saddened\" by the deaths, as temperatures reached 40C.",
+            "pubDate": "2026-12-27T13:34:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+            "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+            "pubDate": "2026-12-27T18:18:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+            "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+            "pubDate": "2026-12-27T15:37:15Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-27T09:13:58Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Historic Paris BHV department store closes after 170 years",
+            "desc": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+            "pubDate": "2026-12-27T16:09:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
             "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
             "pubDate": "2026-12-27T12:01:12Z",
             "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-            "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-            "pubDate": "2026-12-26T16:48:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Beirut flights to resume after street protests stopped air travel",
-            "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
-            "pubDate": "2026-12-27T09:18:03Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Nine people killed in crush at Cameroon stadium before Tiakola concert",
-            "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on.",
-            "pubDate": "2026-12-27T07:26:19Z",
-            "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-            "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-            "pubDate": "2026-12-26T20:45:16Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "pubDate": "2026-12-27T19:16:26Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "England faces more water restrictions this summer unless heavy rain falls",
             "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
@@ -112,16 +118,16 @@
             "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man charged with murdering woman on Christmas Day",
-            "desc": "The charge comes after a woman was pronounced dead at a house in Hartlepool, Teesside.",
-            "pubDate": "2026-12-27T09:20:18Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckj00r3050rro?at_medium=RSS&at_campaign=rss"
+            "title": "Two police motorcyclists seriously injured in M40 crash",
+            "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
+            "pubDate": "2026-12-27T19:30:25Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Rail passengers urged not to travel as 'extremely busy' services expected",
-            "desc": "Services are expected to be \"exceptionally busy\", rail authorities have said.",
-            "pubDate": "2026-12-27T11:17:00Z",
-            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+            "title": "Tributes to men killed in Christmas Day house fire",
+            "desc": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
+            "pubDate": "2026-12-27T19:27:49Z",
+            "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
@@ -130,31 +136,31 @@
             "link": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Boxing Day sales footfall down 11% year on year",
-            "desc": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-            "pubDate": "2026-12-26T18:08:04Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss"
+            "title": "Man charged with murder of teen stabbed in Eltham",
+            "desc": "Adam Salah is to appear in magistrates' court on Monday charged with the murder of Archie Cruxton.",
+            "pubDate": "2026-12-27T15:14:10Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv8eedpjkle5o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Rare The Hobbit book found in charity shop sells for £5,200",
-            "desc": "The Hobbit was found among donations given to the Oxfam bookshop on Portobello Road in west London.",
-            "pubDate": "2026-12-27T09:59:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5n44x07mrx8o?at_medium=RSS&at_campaign=rss"
+            "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+            "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+            "pubDate": "2026-12-27T15:45:04Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'My younger sister can win PDC World Championship'",
-            "desc": "Taylor Greaves, a talented darts player in his own right, believes sister Beau can go all the way.",
-            "pubDate": "2026-12-27T07:19:22Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvwj8kl2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Tribute to man killed when car hit pedestrians",
-            "desc": "Stephen Johnson, who died at the scene in Quinton, \"meant the absolute world to us\", his family says.",
-            "pubDate": "2026-12-27T11:19:02Z",
-            "link": "https://www.bbc.co.uk/news/articles/c693387q2124o?at_medium=RSS&at_campaign=rss"
+            "title": "Man arrested in Christmas Day murder investigation",
+            "desc": "Police are investigating after a man in his 40s was found dead in Newton Aycliffe on Friday.",
+            "pubDate": "2026-12-27T17:57:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
+          {
+            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+            "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+            "pubDate": "2026-12-27T19:16:26Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Boxing Day sales footfall down 11% year on year",
             "desc": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
@@ -166,6 +172,18 @@
             "desc": "From keeping labels intact to avoiding online scammers, experts share their tips.",
             "pubDate": "2026-12-26T09:50:53Z",
             "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Historic Paris BHV department store closes after 170 years",
+            "desc": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+            "pubDate": "2026-12-27T16:09:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Record rush to court before no-fault evictions ended",
+            "desc": "No-fault evictions were abolished in May but landlords who had served notice had until 31 July to start court proceedings.",
+            "pubDate": "2026-12-27T08:03:38Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "China warns of global economic chaos over US chip law",
@@ -180,85 +198,67 @@
             "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Sale of Meta smart glasses banned in Netherlands",
-            "desc": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-            "pubDate": "2026-12-24T16:40:54Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Demand for cash jumps in Canada after cyber-attack warning",
             "desc": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
             "pubDate": "2026-12-24T19:16:27Z",
             "link": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
-            "desc": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-            "pubDate": "2026-12-24T03:20:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "US and China agree to extend trade truce by six months",
-            "desc": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-            "pubDate": "2026-12-24T14:25:11Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "sport": [
           {
-            "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
-            "desc": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
-            "pubDate": "2026-12-26T23:41:23Z",
-            "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
+            "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
+            "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
+            "pubDate": "2026-12-27T18:24:04Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "The basketball player who has a whole tribe watching him",
-            "desc": "RaeQuan Battle was the first member of his tribe to play college basketball and, now a pro, is trying to help other Native Americans make the rare move into elite sport.",
-            "pubDate": "2026-12-27T06:16:51Z",
-            "link": "https://www.bbc.co.uk/sport/basketball/articles/cq8e0erdlez2o?at_medium=RSS&at_campaign=rss"
+            "title": "Captain's dream Atkinson a true all-rounder - Agnew",
+            "desc": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
+            "pubDate": "2026-12-27T16:40:12Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'She's world class' - Greaves' stock continues to rise",
-            "desc": "Beau Greaves' run to the PDC World Championship third round means she is provisionally in the world's top 64 - BBC Sport takes a look at her journey.",
-            "pubDate": "2026-12-27T06:23:46Z",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/c8lyywrkxzz3o?at_medium=RSS&at_campaign=rss"
+            "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
+            "desc": "Joao Pedro marked his Chelsea return after two months out with a goal.",
+            "pubDate": "2026-12-27T18:07:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
-            "desc": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
-            "pubDate": "2026-12-26T22:37:47Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
+            "title": "Tigers ransack Bath to storm back to top of Prem ",
+            "desc": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
+            "pubDate": "2026-12-27T19:25:47Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Contentious Hull equaliser earns draw with Liverpool ",
-            "desc": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
-            "pubDate": "2026-12-26T22:37:30Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
+            "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
+            "desc": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
+            "pubDate": "2026-12-27T16:20:12Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Hinshelwood stars as Brighton dominate struggling Fulham ",
-            "desc": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
-            "pubDate": "2026-12-26T22:37:14Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
+            "title": "Dekker stuns Doets to set up potential Littler tie",
+            "desc": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
+            "pubDate": "2026-12-27T16:48:58Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Gruev howler condemns Leeds to defeat at Villa",
-            "desc": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
-            "pubDate": "2026-12-26T22:37:06Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
+            "title": "South Africa apology after Markram's bat hits fan",
+            "desc": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
+            "pubDate": "2026-12-27T17:50:43Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
-            "desc": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
-            "pubDate": "2026-12-26T22:37:25Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
+            "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
+            "desc": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
+            "pubDate": "2026-12-27T17:16:53Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-27T13:08:06Z",
+      "fetchedAt": "2026-12-27T19:42:50Z",
       "sections": {
         "top": [
           {
@@ -268,49 +268,67 @@
             "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
           },
           {
+            "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+            "desc": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.",
+            "pubDate": "2026-12-27T08:32:25Z",
+            "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss"
+          },
+          {
+            "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+            "desc": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
+            "pubDate": "2026-12-27T13:29:32Z",
+            "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
+          },
+          {
+            "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+            "desc": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
+            "pubDate": "2026-12-27T09:49:28Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
+          },
+          {
+            "title": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
+            "desc": "Vancouver's outdated sewer system still offloads raw sewage into local waterways on rainy days. Sam Kohlmann has started a new project advocating for more green infrastructure to take the load off the sewers and stop them from overflowing. His videos of brown water churning around scenic False Creek have gone viral since November's king tide.",
+            "pubDate": "2026-12-27T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/combined-sewer-overflows-green-infrastructure-vancouver-bc-9.7465939?cmp=rss"
+          },
+          {
             "title": "Canadian Army testing use of robot dogs for bomb disposal",
             "desc": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
             "pubDate": "2026-12-27T04:00:00Z",
             "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
           },
           {
-            "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-            "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
+            "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
+            "desc": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
+            "pubDate": "2026-12-27T12:21:07Z",
+            "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss"
           },
           {
             "title": "From Artificial to Wildwood: The Top 26 movies of 2026. And a few more",
             "desc": "After years of bad news, 2026 is set to be the best box office year since 2019. How'd that happen? Well, through an almost unbelievable slew of fantastic stories. To help you wade through, here's a list of the top 26 films — with more than a few tied entries to show just how overstuffed the year was.",
             "pubDate": "2026-12-27T04:00:00Z",
             "link": "https://www.cbc.ca/news/entertainment/top-26-movies-of-2026-9.7461172?cmp=rss"
-          },
-          {
-            "title": "This Montreal lab is preparing Canada for the next pandemic",
-            "desc": "In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up,  whose goal is to fast-track vaccines and biomedical processes.",
-            "pubDate": "2026-12-27T08:00:00Z",
-            "link": "https://www.cbc.ca/player/play/9.7454145?cmp=rss"
-          },
-          {
-            "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-            "desc": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
-            "pubDate": "2026-12-26T20:43:55Z",
-            "link": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss"
-          },
-          {
-            "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
-            "desc": "",
-            "pubDate": "2026-12-09T04:19:12Z",
-            "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
-          },
-          {
-            "title": "Canada cruises past Switzerland in world junior opener",
-            "desc": "",
-            "pubDate": "2026-11-15T14:45:21Z",
-            "link": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074?cmp=rss"
           }
         ],
         "world": [
+          {
+            "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+            "desc": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
+            "pubDate": "2026-12-27T13:29:32Z",
+            "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
+          },
+          {
+            "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
+            "desc": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.",
+            "pubDate": "2026-12-27T08:32:25Z",
+            "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss"
+          },
+          {
+            "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
+            "desc": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a \"dangerous escalation.\"",
+            "pubDate": "2026-12-27T08:15:32Z",
+            "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss"
+          },
           {
             "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
             "desc": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
@@ -340,38 +358,32 @@
             "desc": "Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza.",
             "pubDate": "2026-12-26T10:54:48Z",
             "link": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012?cmp=rss"
-          },
-          {
-            "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
-            "desc": "The president of Chad, Mahamat Idriss Déby, said on Saturday that Boko Haram militants who killed 56 Chadian soldiers and wounded 145 others had fled to Niger.",
-            "pubDate": "2026-12-26T05:49:05Z",
-            "link": "https://www.cbc.ca/news/world/boko-haram-attack-chad-9.7474969?cmp=rss"
-          },
-          {
-            "title": "Kyiv hit by Russia after truce ends, Finland probes suspected Russian airspace breach",
-            "desc": "Russian missile strikes on Kyiv killed one person and wounded more than a dozen soon after a Christmas ceasefire ended, Ukrainian authorities said.",
-            "pubDate": "2026-12-26T08:22:13Z",
-            "link": "https://www.cbc.ca/news/world/russia-strikes-ukraine-finland-airspace-9.7474971?cmp=rss"
-          },
-          {
-            "title": "Carney condemns what he says was 'highly likely' to have been a Russian cruise missile in Finnish airspace",
-            "desc": "Canadian Prime Minister Mark Carney called the incursion of the cruise missile into Finland's territory \"Russia's latest provocation\" that serves as a warning about the ongoing threats that Canada and its allies face years after Russia invaded Ukraine.",
-            "pubDate": "2026-12-25T15:41:35Z",
-            "link": "https://www.cbc.ca/news/world/russia-cruise-missile-finland-9.7474885?cmp=rss"
           }
         ],
         "canada": [
-          {
-            "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
-            "desc": "At Canada's largest children's hospital, locally-built AI is helping to shorten dangerous wait times for patients — something doctors say they can do while keeping patient privacy a priority, a concern that is on the rise amid a wave of AI-driven cyberattacks.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
-          },
           {
             "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
             "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
             "pubDate": "2026-12-27T04:00:00Z",
             "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
+          },
+          {
+            "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+            "desc": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
+            "pubDate": "2026-12-27T09:49:28Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
+          },
+          {
+            "title": "The last tree on Sable Island is dead. But that's OK",
+            "desc": "The tree was one of two planted in the 1950s by Sable Island's meteorological staff. It has recently succumbed to the island's harsh growing conditions.",
+            "pubDate": "2026-12-27T05:00:21Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353?cmp=rss"
+          },
+          {
+            "title": "Radiology, ER wait times: How hospitals are integrating AI while trying to protect privacy",
+            "desc": "At Canada's largest children's hospital, locally-built AI is helping to shorten dangerous wait times for patients — something doctors say they can do while keeping patient privacy a priority, a concern that is on the rise amid a wave of AI-driven cyberattacks.",
+            "pubDate": "2026-12-27T04:00:00Z",
+            "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
           },
           {
             "title": "Canadian Army testing use of robot dogs for bomb disposal",
@@ -396,21 +408,39 @@
             "desc": "Rogers says it has identified a cybersecurity incident that may impact some of its internet and television customers.",
             "pubDate": "2026-12-26T09:42:59Z",
             "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
-          },
-          {
-            "title": "Vancouver businessman who signed Gretzky to 1st pro contract dies at 88",
-            "desc": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
-            "pubDate": "2026-12-26T16:28:03Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
-          },
-          {
-            "title": "More than 13,000 in N.B. still without power after storm",
-            "desc": "More than 40,000 New Brunswickers lost power on Christmas Day under rainfall and wind warnings. Many were still out on Boxing Day, though N.B. Power expects most customers back online by Dec. 27.",
-            "pubDate": "2026-12-25T11:06:15Z",
-            "link": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Kamloops, B.C., man found in stolen truck 5 days after being sentenced for previous theft",
+            "desc": "Kamloops RCMP said their crime reduction unit arrested a prolific offender over the holidays just five days after being sentenced in relation to another motor vehicle theft.",
+            "pubDate": "2026-12-27T14:10:30Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-man-stolen-truck-arrest-9.7475303?cmp=rss"
+          },
+          {
+            "title": "What has, and hasn't, changed about owning a home in your 30s",
+            "desc": "New Statistics Canada data confirms what has long been known — millennials today are more likely to live with their parents and less likely to own homes than baby boomers were at the same age. But the data also offers new insights into what hasn’t changed over the years: among married boomers and millennials between the ages of 25 and 39, rates of home ownership are essentially unchanged.",
+            "pubDate": "2026-12-27T14:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/home-owning-30s-vancouver-9.7193218?cmp=rss"
+          },
+          {
+            "title": "Bus fire in North Vancouver forces passengers to evacuate",
+            "desc": "A fire tore through a Translink bus in North Vancouver, forcing passengers to evacuate Saturday evening. A TransLink spokesperson said the bus was operating when the incident occurred but no injuries were reported.",
+            "pubDate": "2026-12-27T14:00:49Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/north-vancouver-bus-fire-forces-evacuation-9.7475320?cmp=rss"
+          },
+          {
+            "title": "'Hunted,' 'shattered,' 'scared': How victims say Canada's most prolific voyeur has altered their lives",
+            "desc": "CBC News has spent months going through court records and speaking with victims in the largest case of voyeurism ever reported in Canada. Victims say it has left them feeling shattered, hunted and struggling to continue on with their normal lives.",
+            "pubDate": "2026-12-27T11:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/voyeur-victim-impact-9.7329977?cmp=rss"
+          },
+          {
+            "title": "How a 'lava chicken' marinade made in B.C. became a viral sensation",
+            "desc": "Seven years ago, Tiffany Skoda had a life-changing food discovery while visiting B.C. The Winnipeg resident was given a marinated chicken thigh by a friend, and one bite was all it took to leave her wanting more. When she couldn’t find the same product locally, she went on a journey to find the chicken herself.",
+            "pubDate": "2026-12-27T09:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/lava-chicken-viral-spice-business-9.7472511?cmp=rss"
+          },
           {
             "title": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
             "desc": "Vancouver's outdated sewer system still offloads raw sewage into local waterways on rainy days. Sam Kohlmann has started a new project advocating for more green infrastructure to take the load off the sewers and stop them from overflowing. His videos of brown water churning around scenic False Creek have gone viral since November's king tide.",
@@ -428,86 +458,56 @@
             "desc": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
             "pubDate": "2026-12-26T16:28:03Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
-          },
-          {
-            "title": "Kamloops mall evacuated after alleged bear spray robbery: RCMP",
-            "desc": "A shopping mall in North Kamloops, B.C., was evacuated Saturday afternoon after a woman allegedly used bear spray while attempting to steal from a grocery store, police said.",
-            "pubDate": "2026-12-26T21:13:41Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-mall-evacuated-following-bear-spray-robbery-9.7475178?cmp=rss"
-          },
-          {
-            "title": "Stormy weather across parts of B.C. disrupts Boxing Day travel",
-            "desc": "Stormy weather on Boxing Day disrupted travel across B.C. After a series of weather-related ferry cancellations and delays, B.C. Ferries is gradually restoring service on some routes as weather conditions improve.",
-            "pubDate": "2026-12-26T12:15:21Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-boxing-day-weather-9.7475024?cmp=rss"
-          },
-          {
-            "title": "IHIT investigates Surrey, B.C., man's death on Christmas Day",
-            "desc": "The Integrated Homicide Investigation Team has taken over the investigation into a Christmas Day death in Surrey, B.C., after police made an arrest in the case. Police say a 41-year-old man died at a residence, where officers also took a suspect into custody.",
-            "pubDate": "2026-12-26T17:06:14Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/man-dies-on-christmas-die-investigation-starts-9.7475101?cmp=rss"
-          },
-          {
-            "title": "At 71, this B.C. man has donated blood 500 times. He hopes others will consider rolling up their sleeves",
-            "desc": "According to Canadian Blood Services, one in two Canadians will need blood or blood products at some point in their life, or know somebody who will need it. And while about half of all Canadians are eligible to donate blood, only about one in 76 actually do, it says.",
-            "pubDate": "2026-12-26T14:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/george-cavey-bc-500-blood-donation-9.7400309?cmp=rss"
-          },
-          {
-            "title": "Vancouver police dog sustained deep wounds while searching for break-in suspect",
-            "desc": "A Vancouver police service dog named Kolt was seriously injured while searching for the suspect in a West End break-in early Christmas morning.",
-            "pubDate": "2026-12-26T13:08:06Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-police-dog-kolt-seriously-injured-9.7475036?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Serbia votes in presidential election as students remove parts of Vucic's power structure",
-            "desc": "BELGRADE, Serbia (AP) — Voting was underway in  Serbia  's early presidential  election  Sunday that is seen as important for Serbia’s student movement as it assumes control over the country’s administration after recently toppling the government of",
-            "pubDate": "2026-12-27T12:59:16Z",
-            "link": "https://www.nsnews.com/world-news/serbia-votes-in-presidential-election-as-students-remove-parts-of-vucics-power-structure-13173076"
+            "title": "A stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
+            "desc": "YAOUNDÉ, Cameroon (AP) — A stampede in  Cameroon’s  capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday. It was the second show on the artist's African tour to face major issues.",
+            "pubDate": "2026-12-27T19:26:05Z",
+            "link": "https://www.nsnews.com/the-mix/a-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people-13173180"
           },
           {
-            "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-            "desc": "YAOUNDÉ, Cameroon (AP) — Several people were killed in a stampede in  Cameroon’s  capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday. This is the second show on his African tour to face major issues.",
-            "pubDate": "2026-12-27T12:24:34Z",
-            "link": "https://www.nsnews.com/the-mix/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-13173180"
+            "title": "Maritimes provinces bracing for more wet, windy weather and potential power outages",
+            "desc": "The Maritime provinces are bracing for more wet and windy weather after a storm knocked out power for tens of thousands of customers across the region on Christmas Day.",
+            "pubDate": "2026-12-27T19:23:23Z",
+            "link": "https://www.nsnews.com/national-business/maritimes-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173350"
           },
           {
-            "title": "Premier Danielle Smith and Alberta gear up for 2027 election after tumultuous year",
-            "desc": "EDMONTON — Alberta Premier Danielle Smith is up for re-election next year, running on four years that saw her deliver hope for a future pipeline, a tax cut, and a big budget surplus – alongside stuff nobody saw coming, including opening the door to b",
-            "pubDate": "2026-12-27T12:00:10Z",
-            "link": "https://www.nsnews.com/national-news/premier-danielle-smith-and-alberta-gear-up-for-2027-election-after-tumultuous-year-13173170"
+            "title": "Maritimes provinces bracing for more wet, windy weather and potential power outages",
+            "desc": "The Maritime provinces are bracing for more wet and windy weather after a storm knocked out power for tens of thousands of customers across the region on Christmas Day.",
+            "pubDate": "2026-12-27T19:23:23Z",
+            "link": "https://www.nsnews.com/the-mix/maritimes-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173348"
           },
           {
-            "title": "Several killed in stampede ahead of French rapper Tiakola's concert in Cameroon",
-            "desc": "YAOUNDÉ, Cameroon (AP) — Several people were killed in a stampede in Cameroon’s capital, Yaoundé, ahead of a concert by French rapper Tiakola, authorities said early Sunday.",
-            "pubDate": "2026-12-27T11:38:19Z",
-            "link": "https://www.nsnews.com/world-news/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-13173162"
+            "title": "A broken freezer spoiled a B.C. charity's Christmas dinner, but not its spirit",
+            "desc": "A Vancouver Island charity is crediting the kindness of its volunteers after a turkey dinner meant for nearly one thousand people was ruined due to a broken freezer.",
+            "pubDate": "2026-12-27T19:22:00Z",
+            "link": "https://www.nsnews.com/bc-news/a-broken-freezer-spoiled-a-bc-charitys-christmas-dinner-but-not-its-spirit-13173565"
+          },
+          {
+            "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
+            "desc": "BELGRADE, Serbia (AP) — Polls closed in  Serbia  's early presidential  election  Sunday, a vote seen as important for Serbia’s student movement as it assumes control over the country after recently toppling  strongman Aleksandar Vucic  following 14",
+            "pubDate": "2026-12-27T19:11:06Z",
+            "link": "https://www.nsnews.com/world-news/polls-close-in-serbias-presidential-election-as-students-remove-parts-of-vucics-power-structure-13173076"
+          },
+          {
+            "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
+            "desc": "Cybersecurity experts say Canadian companies need to adopt stronger security measures faster, following an incident that affected Rogers.",
+            "pubDate": "2026-12-27T18:45:10Z",
+            "link": "https://www.nsnews.com/national-news/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts-13173467"
+          },
+          {
+            "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
+            "desc": "Dwayne Johnson and his  “Jumanji” crew  were no match for the superhero extravaganza  “Avengers: Doomsday”  at movie theaters over the Christmas holiday.",
+            "pubDate": "2026-12-27T18:14:07Z",
+            "link": "https://www.nsnews.com/the-mix/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office-13173493"
           },
           {
             "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
             "desc": "Cleanup continues across British Columbia after a powerful windstorm and tidal flooding swept through the province this holiday weekend, triggering blackouts in several parts of the province.",
-            "pubDate": "2026-12-27T11:00:22Z",
+            "pubDate": "2026-12-27T18:00:26Z",
             "link": "https://www.nsnews.com/the-mix/cleanup-continues-across-bc-after-holiday-storm-triggers-outages-and-cancellations-13173150"
-          },
-          {
-            "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
-            "desc": "Cleanup continues across British Columbia after a powerful windstorm and tidal flooding swept through the province this holiday weekend, triggering blackouts in several parts of the province.",
-            "pubDate": "2026-12-27T11:00:22Z",
-            "link": "https://www.nsnews.com/bc-news/cleanup-continues-across-bc-after-holiday-storm-triggers-outages-and-cancellations-13173149"
-          },
-          {
-            "title": "How Prime Minister Carney's frequent foreign travel became a political issue in 2026",
-            "desc": "OTTAWA — Prime Minister Mark Carney's frequent trips abroad have yielded multiple strategic partnerships with other nations — along with a barrage of jokes and political barbs from his critics.",
-            "pubDate": "2026-12-27T11:00:12Z",
-            "link": "https://www.nsnews.com/the-mix/how-prime-minister-carneys-frequent-foreign-travel-became-a-political-issue-in-2026-13173151"
-          },
-          {
-            "title": "The key milestones coming down the pipe in 2027 for Canada's energy patch",
-            "desc": "CALGARY — It’s been a big year for Canada’s energy patch and 2027 is looking to be another eventful   one.",
-            "pubDate": "2026-12-27T11:00:08Z",
-            "link": "https://www.nsnews.com/the-mix/the-key-milestones-coming-down-the-pipe-in-2027-for-canadas-energy-patch-13173152"
           }
         ]
       },
