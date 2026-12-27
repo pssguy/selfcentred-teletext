@@ -2,32 +2,26 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-26T21:45:43Z",
+      "fetchedAt": "2026-12-27T05:38:38Z",
       "sections": {
         "top": [
           {
-            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
-            "desc": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
-            "pubDate": "2026-12-26T13:35:20Z",
-            "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "pubDate": "2026-12-27T05:08:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-            "desc": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-            "pubDate": "2026-12-26T16:48:08Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-            "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-            "pubDate": "2026-12-26T13:05:14Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
             "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-            "pubDate": "2026-12-26T21:38:10Z",
+            "pubDate": "2026-12-27T05:17:18Z",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-27T00:40:13Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Harry Potter streamed by 2.7m as UK Christmas viewing falls on TV channels",
@@ -36,25 +30,43 @@
             "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
+            "desc": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
+            "pubDate": "2026-12-26T13:35:20Z",
+            "link": "https://www.bbc.co.uk/news/articles/cj4ggx43ek5po?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
             "desc": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-            "pubDate": "2026-12-26T21:21:45Z",
+            "pubDate": "2026-12-27T02:07:06Z",
             "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Watch: Are Boxing Day sales as popular as they used to be?",
-            "desc": "BBC business reporter Ben King looks at what's affecting this year's Boxing Day sales, against the backdrop of lower high street sales predictions.",
-            "pubDate": "2026-12-26T16:45:35Z",
-            "link": "https://www.bbc.co.uk/news/videos/c39wwl2kqvyqo?at_medium=RSS&at_campaign=rss"
+            "title": "Rare 'wave clouds' captured along  Antrim coast on Christmas Day",
+            "desc": "The unusual sight saw a series of curling waves appear in the sky, mirroring those more commonly seen at sea.",
+            "pubDate": "2026-12-26T13:18:48Z",
+            "link": "https://www.bbc.co.uk/news/articles/c5wyyxdxrv12o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Quiz of the Year 2026, Part 2: Who was this mystery masked singer at the Met Gala?",
-            "desc": "How much attention did you pay to what happened in the world between April and June? Part 2 of our Quiz of the Year.",
-            "pubDate": "2026-12-26T00:00:29Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmgll2pn877eo?at_medium=RSS&at_campaign=rss"
+            "title": "Quiz of the Year 2026, Part 3: Who asked Taylor Swift and Travis Kelce to say 'I do'?",
+            "desc": "How much attention did you pay to what happened in the world over the past seven days?",
+            "pubDate": "2026-12-26T23:51:05Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmd773pyq2pyo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
+          {
+            "title": "Hezbollah's top military commander killed in Israeli air strike",
+            "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+            "pubDate": "2026-12-27T05:17:18Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-27T00:40:13Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
             "desc": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
@@ -68,43 +80,37 @@
             "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-            "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-            "pubDate": "2026-12-26T21:38:10Z",
-            "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
             "desc": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
             "pubDate": "2026-12-26T19:03:59Z",
             "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Hezbollah protests hit airport again after Christmas pause in Beirut",
-            "desc": "Travellers once again have to drag their cases as roads are blocked in the worst showdown between Hezbollah and the government in years.",
-            "pubDate": "2026-12-26T18:27:47Z",
+            "title": "Beirut suspends all flights as protests block roads again after Christmas pause ",
+            "desc": "Travellers were forced to drag luggage on foot amid worst showdown between Hezbollah and the government in years.",
+            "pubDate": "2026-12-26T23:03:13Z",
             "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-            "desc": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-            "pubDate": "2026-12-26T20:45:16Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss"
+            "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+            "desc": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+            "pubDate": "2026-12-27T05:20:03Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
             "desc": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
             "pubDate": "2026-12-26T16:14:23Z",
             "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
-            "desc": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
-            "pubDate": "2026-12-26T15:19:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "England faces more water restrictions this summer unless heavy rain falls",
+            "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
+            "pubDate": "2026-12-27T05:08:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Police investigating double murderer Simon Levy over new sexual assault reports",
             "desc": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
@@ -136,22 +142,16 @@
             "link": "https://www.bbc.co.uk/news/articles/cm2kkx4k04gko?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "The Papers: 'Pope Leo plans historic visit' and 'Russia hacks GPS of UK flights'",
+            "desc": "A first look at what is dominating Sunday's front page headlines.",
+            "pubDate": "2026-12-27T00:30:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6x22ywwq58eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Heavy rain and strong winds sweep in on Boxing Day",
             "desc": "After the exceptionally mild Christmas Day, heavy rain and strong winds took hold on Boxing Day in the UK, as Simon King explains.",
             "pubDate": "2026-12-26T20:38:06Z",
             "link": "https://www.bbc.co.uk/weather/articles/cq1kkelz982mo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Harry Potter HBO show streamed by 2.7m fans in UK as Christmas Day viewing falls on TV channels ",
-            "desc": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
-            "pubDate": "2026-12-26T16:34:51Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Two men die in Christmas Day house fire",
-            "desc": "Police and fire investigations are under way at a house on King Street in Gainsborough.",
-            "pubDate": "2026-12-26T14:16:51Z",
-            "link": "https://www.bbc.co.uk/news/articles/cq2eex1y23w4o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -206,61 +206,79 @@
         ],
         "sport": [
           {
-            "title": "Referee made 'lot of mistakes in a row' - Liverpool angry at Hull goal",
-            "desc": "Andoni Iraola says referee Darren England made \"a lot of mistakes in a row\" leading up to Hull's equaliser against Liverpool.",
-            "pubDate": "2026-12-26T21:16:32Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cxj00r620qvjo?at_medium=RSS&at_campaign=rss"
+            "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+            "desc": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for the first time since October.",
+            "pubDate": "2026-12-26T22:37:47Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-            "desc": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-            "pubDate": "2026-12-26T19:34:43Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss"
+            "title": "Contentious Hull equaliser earns draw with Liverpool ",
+            "desc": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul on Joe Gomez.",
+            "pubDate": "2026-12-26T22:37:30Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Bavuma battles before England dismiss South Africa for 247",
-            "desc": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-            "pubDate": "2026-12-26T16:04:16Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss"
+            "title": "Hinshelwood stars as Brighton dominate struggling Fulham ",
+            "desc": "Jack Hinshelwood scores twice as Brighton dispatch Fulham 4-0 at Craven Cottage to move up to second in the Premier League.",
+            "pubDate": "2026-12-26T22:37:14Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cq0l3ee763rdo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-            "desc": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-            "pubDate": "2026-12-26T19:22:15Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss"
+            "title": "Gruev howler condemns Leeds to defeat at Villa",
+            "desc": "Ilia Gruev's calamitous own goal helps Aston Villa to a 2-0 win over Leeds United at Villa Park, as Unai Emery's side leapfrog their opponents into fifth place in the Premier League table.",
+            "pubDate": "2026-12-26T22:37:06Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c65y1wwpkdyno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
-            "desc": "Manchester United and Barcelona are interested in Crystal Palace's Jean-Philippe Mateta, Barcelona left-back Alejandro Balde is keen joining Liverpool, Newcastle eye strikers in Germany and Croatia, plus more.",
-            "pubDate": "2026-12-26T20:21:21Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss"
+            "title": "Early Maddison strike gives Spurs narrow win over Bournemouth",
+            "desc": "James Maddison scores in back-to-back games as Tottenham leapfrog Bournemouth into 11th in the Premier League, as Marco Rose's side extend their winless run to seven games across all competitions.",
+            "pubDate": "2026-12-26T22:37:25Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c8p3vlllnx72o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Six-try Bristol beat Newcastle to go top of Prem",
-            "desc": "Bristol clinch a bonus point 36-14 win over Newcastle Red Bulls to move top of the Prem table.",
-            "pubDate": "2026-12-26T17:20:21Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/cwzr5d5gy838o?at_medium=RSS&at_campaign=rss"
+            "title": "Sunderland win at Everton as pressure mounts on Moyes",
+            "desc": "Sunderland earn a 2-0 away win over Everton to move four points clear of the relegation zone, as David Moyes' side suffer a third successive defeat in the Premier League.",
+            "pubDate": "2026-12-26T22:37:09Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c5j9m447w2vpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Lulamba becomes joint-youngest King George winner",
-            "desc": "Five-year-old Lulamba surges to a spectacular victory to become the youngest horse in 76 years to win the King George VI Chase.",
-            "pubDate": "2026-12-26T15:59:30Z",
-            "link": "https://www.bbc.co.uk/sport/horse-racing/articles/c94ggjdzrngvo?at_medium=RSS&at_campaign=rss"
+            "title": "Ipswich end four-match losing streak with goalless draw against Brentford",
+            "desc": "Ipswich Town begin life after Gary O'Neil by ending a run of four straight defeats in the Premier League, with a 0-0 draw against Brentford at home in caretaker head coach Sone Aluko's first game at the helm.",
+            "pubDate": "2026-12-26T22:37:20Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c68x077789pro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Rotherham apologise after music played as fan treated",
-            "desc": "Rotherham apologise after Christmas music is played over the tannoy during a medical emergency in Boxing Day's defeat by Rochdale.",
-            "pubDate": "2026-12-26T19:27:08Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6vgg70ejvjlo?at_medium=RSS&at_campaign=rss"
+            "title": "Another 'huge mistake' - even Maresca says Donnarumma may need rest",
+            "desc": "Manchester City boss Enzo Maresca concedes goalkeeper Gianluigi Donnarumma may need a rest after making another error against Newcastle.",
+            "pubDate": "2026-12-26T23:41:23Z",
+            "link": "https://www.bbc.co.uk/sport/articles/cv366e94dpn1o?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-26T21:45:44Z",
+      "fetchedAt": "2026-12-27T05:38:39Z",
       "sections": {
         "top": [
+          {
+            "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
+            "desc": "",
+            "pubDate": "2026-12-09T04:19:12Z",
+            "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
+          },
+          {
+            "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+            "desc": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-26T20:43:55Z",
+            "link": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss"
+          },
+          {
+            "title": "Canada cruises past Switzerland in world junior opener",
+            "desc": "",
+            "pubDate": "2026-11-15T14:45:21Z",
+            "link": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074?cmp=rss"
+          },
           {
             "title": "Canadians claimed $460M in EV rebates through November, but EV sales still lag",
             "desc": "",
@@ -268,16 +286,10 @@
             "link": "https://www.cbc.ca/news/politics/canadians-claim-ev-rebates-november-9.7474995?cmp=rss"
           },
           {
-            "title": "Watch the PWHL on CBC: Ottawa Charge at Montreal Victoire",
-            "desc": "Watch the Ottawa Charge take on the reigning Walter Cup champion Montreal Victoire today at Place Bell in Laval, Que. It is the first-ever Boxing Day game in Professional Women's Hockey League history and the first of three games happening today.",
-            "pubDate": "2026-12-26T14:02:04Z",
-            "link": "https://www.cbc.ca/sports/hockey/pwhl/pwhl-on-boxing-day-9.7475028?cmp=rss"
-          },
-          {
-            "title": "Crowd crush kills at least 20 in northern Nigeria, governor says",
-            "desc": "A crowd crush killed at least 20 people and injured several others in Nigeria's northern Bauchi state on Saturday as people gathered for an annual Christmas event where gifts were to be distributed, the state governor said.",
-            "pubDate": "2026-12-26T12:58:08Z",
-            "link": "https://www.cbc.ca/news/world/nigeria-crowd-crush-christmas-9.7475037?cmp=rss"
+            "title": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
+            "desc": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
+            "pubDate": "2026-12-26T16:28:03Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
           },
           {
             "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
@@ -286,48 +298,42 @@
             "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887?cmp=rss"
           },
           {
-            "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
+            "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+            "desc": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from the far right, including white nationalist Nick Fuentes, has some Republicans questioning whether McEntee can ever be a serious candidate.",
+            "pubDate": "2026-12-26T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss"
+          },
+          {
+            "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
             "desc": "",
-            "pubDate": "2026-12-09T04:19:12Z",
-            "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
+            "pubDate": "2026-12-26T04:00:00Z",
+            "link": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss"
+          }
+        ],
+        "world": [
+          {
+            "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
+            "desc": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-26T20:43:55Z",
+            "link": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss"
+          },
+          {
+            "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
+            "desc": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from the far right, including white nationalist Nick Fuentes, has some Republicans questioning whether McEntee can ever be a serious candidate.",
+            "pubDate": "2026-12-26T04:00:00Z",
+            "link": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss"
           },
           {
             "title": "Iraq puts nationwide security forces on highest alert after militia threat",
             "desc": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
             "pubDate": "2026-12-26T10:38:10Z",
             "link": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss"
-          },
-          {
-            "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
-            "desc": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from the far right, including white nationalist Nick Fuentes, has some Republicans questioning whether McEntee can ever be a serious candidate.",
-            "pubDate": "2026-12-26T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss"
-          },
-          {
-            "title": "Warm spell could sour Nova Scotia's maple syrup season",
-            "desc": "Warm weather, including some double-digit highs, is raising concerns over Nova Scotia's next maple syrup harvest.",
-            "pubDate": "2026-12-26T15:39:53Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss"
-          }
-        ],
-        "world": [
-          {
-            "title": "Ex Trump aide's speech drew cheers — and praise from a white supremacist. Could he be a dark horse in 2028?",
-            "desc": "The 36-year-old conservative social media influencer, who drew cheers for his speech at a recent Turning Point USA event, has captured media attention that's raising speculation about a possible 2028 presidential bid. But praise from the far right, including white nationalist Nick Fuentes, has some Republicans questioning whether McEntee can ever be a serious candidate.",
-            "pubDate": "2026-12-26T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/john-mcentee-possible-presidential-candidate-9.7472122?cmp=rss"
           },
           {
             "title": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
             "desc": "Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza.",
             "pubDate": "2026-12-26T10:54:48Z",
             "link": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012?cmp=rss"
-          },
-          {
-            "title": "Iraq puts nationwide security forces on highest alert after militia threat",
-            "desc": "Iraq put its security and military forces on the highest alert on Saturday after the Iran-backed militia Kataib Hezbollah told people living near the U.S. Embassy in Baghdad to move away and threatened business partners of Prime Minister Ali al-Zaidi.",
-            "pubDate": "2026-12-26T10:38:10Z",
-            "link": "https://www.cbc.ca/news/world/iraq-hezbollah-threat-us-embassy-9.7475004?cmp=rss"
           },
           {
             "title": "Boko Haram militants fled to Niger after killing 56 soldiers, Chadian president says",
@@ -352,12 +358,6 @@
             "desc": "Russia and Ukraine have accused each other of multiple violations of the first of three holiday pauses in fighting, although the Kremlin on Friday said it was respecting the truce.",
             "pubDate": "2026-12-25T07:11:28Z",
             "link": "https://www.cbc.ca/news/world/russia-ukraine-ceasefire-christmas-9.7474828?cmp=rss"
-          },
-          {
-            "title": "Controversy swirls around candidate for UN secretary general as organization appoints caretaker leader",
-            "desc": "There has rarely – if ever – been so much disagreement in an election for United Nations secretary general, say analysts and observers, who worry what the friction could mean for the future of the already faltering international organization.",
-            "pubDate": "2026-12-24T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/lana-nusseibeh-controversial-un-secretary-general-candidate-9.7472802?cmp=rss"
           }
         ],
         "canada": [
@@ -368,10 +368,10 @@
             "link": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss"
           },
           {
-            "title": "Warm spell could sour Nova Scotia's maple syrup season",
-            "desc": "Warm weather, including some double-digit highs, is raising concerns over Nova Scotia's next maple syrup harvest.",
-            "pubDate": "2026-12-26T15:39:53Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss"
+            "title": "Canada cruises past Switzerland in world junior opener",
+            "desc": "Braeden Cootes registered a hat trick in his hometown as Canada cruised past Switzerland 7-3 in the countries'opener at the world junior hockey championship Saturday.",
+            "pubDate": "2026-12-26T21:07:21Z",
+            "link": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074?cmp=rss"
           },
           {
             "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
@@ -380,34 +380,34 @@
             "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
           },
           {
+            "title": "Vancouver businessman who signed Gretzky to 1st pro contract dies at 88",
+            "desc": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
+            "pubDate": "2026-12-26T16:28:03Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
+          },
+          {
+            "title": "More than 13,000 in N.B. still without power after storm",
+            "desc": "More than 40,000 New Brunswickers lost power on Christmas Day under rainfall and wind warnings. Many were still out on Boxing Day, though N.B. Power expects most customers back online by Dec. 27.",
+            "pubDate": "2026-12-25T11:06:15Z",
+            "link": "https://www.cbc.ca/news/canada/new-brunswick/new-brunswick-power-outages-storm-christmas-9.7474847?cmp=rss"
+          },
+          {
+            "title": "Warm spell could sour Nova Scotia's maple syrup season",
+            "desc": "Warm weather, including some double-digit highs, is raising concerns over Nova Scotia's next maple syrup harvest.",
+            "pubDate": "2026-12-26T15:39:53Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/ns-maple-syrup-warm-weather-9.7475059?cmp=rss"
+          },
+          {
+            "title": "Ontario doctor urges permanent drug coverage for menopause cream after Pfizer pulls similar product",
+            "desc": "Ontario says it will temporarily extend drug coverage to a hormone-replacement vaginal cream after the previous one it covered was discontinued. Updates to the Ontario Drug Benefit program posted online say Estragyn vaginal cream will be temporarily covered beginning on Dec. 30.",
+            "pubDate": "2026-12-26T17:00:12Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/ontario-extend-drug-coverage-hormonal-vaginal-cream-9.7475081?cmp=rss"
+          },
+          {
             "title": "Indigenous services minister reflects on tough year, vows to shift away from Indian Act",
             "desc": "Indigenous Services Minister Mandy Gull-Masty is promising transformational reforms after a whirlwind year and a half in her role that has seen major challenges.",
             "pubDate": "2026-12-26T04:00:00Z",
             "link": "https://www.cbc.ca/news/politics/indigenous-services-minister-mandy-gull-masty-2026-9.7462982?cmp=rss"
-          },
-          {
-            "title": "Vancouver architect becomes 1st Canadian to win prestigious American Prize for Architecture",
-            "desc": "A Vancouver architect became the first Canadian to win the American Prize for Architecture earlier this month. Gregory Henriquez was presented with the award on Dec. 11 at the Chicago Athenaeum in Illinois.",
-            "pubDate": "2026-12-26T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/gregory-henriquez-architecture-prize-9.7471178?cmp=rss"
-          },
-          {
-            "title": "Why Nova Scotia said no to joining the American Revolution 250 years ago",
-            "desc": "This year marks 250 years since the siege of Fort Cumberland in late 1776 that helped decide whether Nova Scotia would join the American Revolution.",
-            "pubDate": "2026-12-26T05:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/nova-scotia-american-revolution-250-years-ago-9.7468887?cmp=rss"
-          },
-          {
-            "title": "How Dawson City, Yukon, is trying to keep its night skies dark",
-            "desc": "Dawson City doesn't have a formal dark-sky policy, but residents' concerns about light pollution have already prompted changes to plans for the town's new recreation centre. The city is balancing calls for more streetlights with residents' desire to preserve the darkness of the night sky.",
-            "pubDate": "2026-12-26T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/north/dawson-city-dark-skies-light-pollution-9.7472124?cmp=rss"
-          },
-          {
-            "title": "Inside the liquor thefts that plagued city hall after the Halifax Explosion",
-            "desc": "After repeated alcohol thefts from a liquor inspector's office following the Dec. 6, 1917, Halifax Explosion, the city held hearings to find out who was behind the brazen thefts after local newspapers accused city officials of stealing the liquor and drinking on the job.",
-            "pubDate": "2026-12-26T05:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/halifax-explosion-1917-halifax-city-hall-liquor-thefts-9.7464059?cmp=rss"
           }
         ],
         "bc": [
@@ -418,16 +418,28 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
           },
           {
+            "title": "Kamloops mall evacuated after alleged bear spray robbery: RCMP",
+            "desc": "A shopping mall in North Kamloops, B.C., was evacuated Saturday afternoon after a woman allegedly used bear spray while attempting to steal from a grocery store, police said.",
+            "pubDate": "2026-12-26T21:13:41Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-mall-evacuated-following-bear-spray-robbery-9.7475178?cmp=rss"
+          },
+          {
+            "title": "Stormy weather across parts of B.C. disrupts Boxing Day travel",
+            "desc": "Stormy weather on Boxing Day disrupted travel across B.C. After a series of weather-related ferry cancellations and delays, B.C. Ferries is gradually restoring service on some routes as weather conditions improve.",
+            "pubDate": "2026-12-26T12:15:21Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-boxing-day-weather-9.7475024?cmp=rss"
+          },
+          {
+            "title": "IHIT investigates Surrey, B.C., man's death on Christmas Day",
+            "desc": "The Integrated Homicide Investigation Team has taken over the investigation into a Christmas Day death in Surrey, B.C., after police made an arrest in the case. Police say a 41-year-old man died at a residence, where officers also took a suspect into custody.",
+            "pubDate": "2026-12-26T17:06:14Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/man-dies-on-christmas-die-investigation-starts-9.7475101?cmp=rss"
+          },
+          {
             "title": "At 71, this B.C. man has donated blood 500 times. He hopes others will consider rolling up their sleeves",
             "desc": "According to Canadian Blood Services, one in two Canadians will need blood or blood products at some point in their life, or know somebody who will need it. And while about half of all Canadians are eligible to donate blood, only about one in 76 actually do, it says.",
             "pubDate": "2026-12-26T14:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/george-cavey-bc-500-blood-donation-9.7400309?cmp=rss"
-          },
-          {
-            "title": "Stormy weather across parts of B.C. threatens Boxing Day travel",
-            "desc": "Stormy weather on Boxing Day is threatening to disrupt and delay travel across B.C. All B.C. Ferries' sailings between Campbell River and Quadra Island from 10 a.m. until 4 p.m. PT are at risk of being cancelled Saturday due to strong winds near the Strait of Georgia.",
-            "pubDate": "2026-12-26T12:15:21Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/bc-boxing-day-weather-9.7475024?cmp=rss"
           },
           {
             "title": "Vancouver police dog sustained deep wounds while searching for break-in suspect",
@@ -446,68 +458,56 @@
             "desc": "Vancouver police Sgt. Lee Marten is just the 26th person in the world to receive a Neuralink brain implant, which is being tested on people unable to move because of ALS.",
             "pubDate": "2026-12-26T11:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-neuralink-patient-als-vpd-sergeant-9.7253579?cmp=rss"
-          },
-          {
-            "title": "Vancouver architect becomes 1st Canadian to win prestigious American Prize for Architecture",
-            "desc": "A Vancouver architect became the first Canadian to win the American Prize for Architecture earlier this month. Gregory Henriquez was presented with the award on Dec. 11 at the Chicago Athenaeum in Illinois.",
-            "pubDate": "2026-12-26T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/gregory-henriquez-architecture-prize-9.7471178?cmp=rss"
-          },
-          {
-            "title": "How to limit your kids' screen time over the holidays",
-            "desc": "A pediatric occupational therapist says parents feeling guilty over allowing their kids too much screen time shouldn't focus on hard limits — but rather make sure to explore other activities too, like themed nights, crafts and playing outside.",
-            "pubDate": "2026-12-26T07:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/screen-time-holidays-christmas-children-9.7449369?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Israel says it targets Hezbollah official in the first strike near the Lebanese capital in months",
-            "desc": "BEIRUT (AP) — The  Israeli  military said it struck a senior member of  Hezbollah  ’s military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the  Lebanese  capital in several months.",
-            "pubDate": "2026-12-26T21:32:07Z",
-            "link": "https://www.nsnews.com/world-news/israel-says-it-targets-hezbollah-official-in-the-first-strike-near-the-lebanese-capital-in-months-13172661"
+            "title": "Bolduc scores in overtime as Canadiens send Leafs to seventh straight loss",
+            "desc": "MONTREAL — Zachary Bolduc scored at 2:44 of overtime as the Montreal Canadiens edged the Toronto Maple Leafs 3-2 on Saturday at the Bell Centre.  Toronto (12-21-7) has now dropped its last seven games.",
+            "pubDate": "2026-12-27T04:50:56Z",
+            "link": "https://www.nsnews.com/national-sports/bolduc-scores-in-overtime-as-canadiens-send-leafs-to-seventh-straight-loss-13172960"
           },
           {
-            "title": "IHIT investigating after man dies in Surrey, B.C., on Christmas Day",
-            "desc": "SURREY — The Integrated Homicide Investigation Team has taken over the investigation into a Christmas Day death in Surrey, B.C., after police made an arrest in the case.  Surrey police say they responded to a call around 4:15 p.m.",
-            "pubDate": "2026-12-26T20:31:58Z",
-            "link": "https://www.nsnews.com/bc-news/ihit-investigating-after-man-dies-in-surrey-bc-on-christmas-day-13172673"
+            "title": "Commanders defence keeps Vikings from clinching in 17-10 win",
+            "desc": "MINNEAPOLIS (AP) — Jayden Daniels threw the tiebreaking 22-yard touchdown pass to Antonio Williams with 6:25 left, as the  Washington Commanders  bounced back from a crushing loss to beat the  Minnesota Vikings  17-10 on Saturday night and stay alive",
+            "pubDate": "2026-12-27T04:47:58Z",
+            "link": "https://www.nsnews.com/national-sports/commanders-defence-keeps-vikings-from-clinching-in-17-10-win-13173031"
           },
           {
-            "title": "Is Canada's Boxing Day losing momentum and consumers?",
-            "desc": "TORONTO — Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.   At Toronto’s Eaton Centre on Saturday, customers wandered into stores, often coming back out with their hands empty.",
-            "pubDate": "2026-12-26T19:48:11Z",
-            "link": "https://www.nsnews.com/national-business/is-canadas-boxing-day-losing-momentum-and-consumers-13172597"
+            "title": "Cootes registers hat trick, Canada cruises past Switzerland in world junior opener",
+            "desc": "EDMONTON — Braeden Cootes could only smile as hats rained down in his hometown.",
+            "pubDate": "2026-12-27T03:41:26Z",
+            "link": "https://www.nsnews.com/national-sports/cootes-registers-hat-trick-canada-cruises-past-switzerland-in-world-junior-opener-13172909"
           },
           {
-            "title": "Is Canada's Boxing Day losing momentum and consumers?",
-            "desc": "TORONTO — Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.   At Toronto’s Eaton Centre on Saturday, customers wandered into stores, often coming back out with their hands empty.",
-            "pubDate": "2026-12-26T19:48:11Z",
-            "link": "https://www.nsnews.com/the-mix/is-canadas-boxing-day-losing-momentum-and-consumers-13172596"
+            "title": "Barron scores short-handed goal to lift Jets to 3-2 win over scuffling Wild",
+            "desc": "ST. PAUL, Minn. (AP) — Morgan Barron scored a short-handed goal with 4:19 left to give the Winnipeg Jets a 3-2 victory over the Minnesota Wild on Saturday night.",
+            "pubDate": "2026-12-27T03:35:38Z",
+            "link": "https://www.nsnews.com/national-sports/barron-scores-short-handed-goal-to-lift-jets-to-3-2-win-over-scuffling-wild-13173001"
           },
           {
-            "title": "Is Canada's Boxing Day losing momentum and consumers?",
-            "desc": "TORONTO — Shoppers across Canada brace for a hectic Boxing Day every year. But it’s starting to lose some of its magic.   At Toronto’s Eaton Centre on Saturday, customers wandered into stores, often coming back out with their hands empty.",
-            "pubDate": "2026-12-26T19:48:11Z",
-            "link": "https://www.nsnews.com/national-news/is-canadas-boxing-day-losing-momentum-and-consumers-13172568"
+            "title": "Sceptres slip past Havoc 3-2 in PWHL shootout",
+            "desc": "HAMILTON — There was good news and bad news for the Hamilton Havoc on Saturday at TD Coliseum.",
+            "pubDate": "2026-12-27T03:32:30Z",
+            "link": "https://www.nsnews.com/national-sports/sceptres-slip-past-havoc-3-2-in-pwhl-shootout-13172958"
           },
           {
-            "title": "Atlantic-leading Senators back to it after long, restful break following Germany trip",
-            "desc": "OTTAWA — For Tim Stutzle and the Ottawa Senators, the Christmas break offered a welcome opportunity to rest and recover after a whirlwind trip to Germany that left them with memories to last a lifetime.",
-            "pubDate": "2026-12-26T19:18:58Z",
-            "link": "https://www.nsnews.com/national-sports/atlantic-leading-senators-back-to-it-after-long-restful-break-following-germany-trip-13172646"
+            "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
+            "desc": "Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract and brought the Flames to Calgary, has died at the age of 88.",
+            "pubDate": "2026-12-27T03:28:50Z",
+            "link": "https://www.nsnews.com/national-sports/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172959"
           },
           {
-            "title": "20 women killed in second Nigeria stampede during Christmas food distribution, officials say",
-            "desc": "ABUJA, Nigeria (AP) — A new stampede in the northeastern Nigerian state of Bauchi left at least 20 women dead, the state governor and police said Saturday.",
-            "pubDate": "2026-12-26T19:09:37Z",
-            "link": "https://www.nsnews.com/world-news/20-women-killed-in-second-nigeria-stampede-during-christmas-food-distribution-officials-say-13172294"
+            "title": "Nelson Skalbania, who signed Gretzky to first pro-hockey contract, dies at 88",
+            "desc": "Nelson Skalbania, the Vancouver businessman who signed Wayne Gretzky to his first professional hockey contract and brought the Flames to Calgary, has died at the age of 88.",
+            "pubDate": "2026-12-27T03:28:50Z",
+            "link": "https://www.nsnews.com/national-news/nelson-skalbania-who-signed-gretzky-to-first-pro-hockey-contract-dies-at-88-13172983"
           },
           {
-            "title": "Thousands without power, ferries cancelled as wind whips B.C. coast",
-            "desc": "VANCOUVER — Thousands of customers on southern Vancouver Island, the Lower Mainland and the Sunshine Coast are without power after a windstorm wreaked havoc on British Columbia.",
-            "pubDate": "2026-12-26T19:03:03Z",
-            "link": "https://www.nsnews.com/bc-news/thousands-without-power-ferries-cancelled-as-wind-whips-bc-coast-13172549"
+            "title": "Rogers reports cyber security incident, warns customer data may have been accessed",
+            "desc": "Rogers says it has identified a cyber security incident that may impact some of its internet and television customers in Eastern Canada.",
+            "pubDate": "2026-12-27T03:05:52Z",
+            "link": "https://www.nsnews.com/national-news/rogers-reports-cyber-security-incident-warns-customer-data-may-have-been-accessed-13172279"
           }
         ]
       },
