@@ -2,56 +2,56 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-28T11:29:39Z",
+      "fetchedAt": "2026-12-28T22:23:20Z",
       "sections": {
         "top": [
           {
-            "title": "Why has the US struck Cuba and what do we know so far?",
+            "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe? ",
+            "desc": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+            "pubDate": "2026-12-28T21:15:46Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+            "desc": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+            "pubDate": "2026-12-28T20:14:24Z",
+            "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+            "desc": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+            "pubDate": "2026-12-28T20:12:48Z",
+            "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "What we know so far about US attack on Cuba",
             "desc": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-            "pubDate": "2026-12-28T10:28:26Z",
+            "pubDate": "2026-12-28T20:28:25Z",
             "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
-            "desc": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
-            "pubDate": "2026-12-28T09:35:35Z",
-            "link": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss"
+            "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+            "desc": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
+            "pubDate": "2026-12-28T21:49:34Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
-            "desc": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
-            "pubDate": "2026-12-28T11:09:35Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
+            "title": "Putin admits Russian cruise missile entered Finnish airspace",
+            "desc": "The Russian president claimed a technical error was responsible for the incursion after a phone call with Finnish President Alexander Stubb.",
+            "pubDate": "2026-12-28T20:03:17Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9m223jg817po?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Sir Tony Robinson to join EastEnders for special appearance",
+            "desc": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+            "pubDate": "2026-12-28T20:00:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care ",
             "desc": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
             "pubDate": "2026-12-28T09:09:15Z",
             "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
-            "desc": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
-            "pubDate": "2026-12-28T03:49:15Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-            "desc": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-            "pubDate": "2026-12-28T04:29:56Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
-            "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-            "pubDate": "2026-12-28T08:29:23Z",
-            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
-            "desc": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
-            "pubDate": "2026-12-28T03:37:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
@@ -106,9 +106,9 @@
         ],
         "uk": [
           {
-            "title": "UK should condemn US strike on Cuba as illegal, says senior Labour MP",
-            "desc": "US President Donald Trump says Monday's strike on Havana was to destroy Cuba's \"offensive drone and missile program\".",
-            "pubDate": "2026-12-28T11:09:35Z",
+            "title": "Cross-party MPs urge Burnham to condemn US strike on Cuba",
+            "desc": "The group of MPs and peers say the US strike on Havana \"bypasses the international rule of law\".",
+            "pubDate": "2026-12-28T21:49:34Z",
             "link": "https://www.bbc.co.uk/news/articles/cm1wweylqrpvo?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -118,40 +118,40 @@
             "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Sir Tony Robinson to join EastEnders for special appearance",
+            "desc": "The actor and broadcaster said he 'felt completely at home' on the set of the BBC soap.",
+            "pubDate": "2026-12-28T20:00:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c65yyv74y2vqo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Man accused of teen's murder appears in court",
+            "desc": "Adam Salah, 19, appears before Bromley Magistrates charged with murdering Archie Cruxton, 17.",
+            "pubDate": "2026-12-28T12:02:11Z",
+            "link": "https://www.bbc.co.uk/news/articles/c94gg365ge5eo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Parents urged to swap screens for balls and bats or risk skills crisis",
+            "desc": "Children are missing out on movement skills that could affect their long-term health, experts say.",
+            "pubDate": "2026-12-28T07:33:01Z",
+            "link": "https://www.bbc.co.uk/news/articles/cqrmm2492pgeo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'Fireball' meteor shower to end the year and start 2027",
+            "desc": "The Quadrantid meteor shower is active until 12 January 2027 with peak viewing expected between 3 and 4 January.",
+            "pubDate": "2026-12-28T14:16:14Z",
+            "link": "https://www.bbc.co.uk/weather/articles/cmewvj7g5k0xo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "British couple in Iran sign letter appealing for help",
+            "desc": "The pair have been held in Iran since January 2025, after being sentenced to 10 years in jail.",
+            "pubDate": "2026-12-28T18:24:06Z",
+            "link": "https://www.bbc.co.uk/news/articles/c63ee1yv4gy0o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Public sector workers can't afford pay cuts - TUC",
             "desc": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
             "pubDate": "2026-12-28T04:29:56Z",
             "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-            "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-            "pubDate": "2026-12-27T19:16:26Z",
-            "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Greaves makes history with win to reach last 16",
-            "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-            "pubDate": "2026-12-27T23:45:03Z",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
-            "desc": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
-            "pubDate": "2026-12-27T18:22:24Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Colder air to return to UK this week with chances for snow ",
-            "desc": "After very mild weather in December so far, temperatures will drop this week with some wintry hazards possible, as Simon King explains.",
-            "pubDate": "2026-12-28T03:12:53Z",
-            "link": "https://www.bbc.co.uk/weather/articles/cm788w68y0vdo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Don't miss vaccine deadline, say parents of uni student who died from meningitis ",
-            "desc": "Meg Draper was 18 when she died from meningitis while at university in October 2025.",
-            "pubDate": "2026-12-28T07:20:50Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckzd9dpdq9y6o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -206,116 +206,128 @@
         ],
         "sport": [
           {
-            "title": "Greaves makes history with win to reach last 16",
-            "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
-            "pubDate": "2026-12-27T23:45:03Z",
-            "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
+            "title": "Stokesian Sonny shows he can handle the heat",
+            "desc": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+            "pubDate": "2026-12-28T19:06:37Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Blundell hits century as New Zealand punish Australia - third Test scorecard",
-            "desc": "Latest scorecard as Australia face New Zealand in the third Test at Melbourne Cricket Ground.",
-            "pubDate": "2026-12-25T00:00:00Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/scorecard/e-237191?at_medium=RSS&at_campaign=rss"
+            "title": "Horner in the running to be Ferrari team boss",
+            "desc": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
+            "pubDate": "2026-12-28T16:25:32Z",
+            "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "England call up spinner Leach for third Test",
-            "desc": "England add Jack Leach to their squad for the third Test against South Africa, less than a week after the spinner travelled home with the England Lions.",
-            "pubDate": "2026-12-28T09:00:58Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/crkggxpkk2l2o?at_medium=RSS&at_campaign=rss"
+            "title": "Everton owners at heart of crisis - but Moyes must also take blame",
+            "desc": "Everton's absent owners are at the heart of the club's latest crisis - but manager David Moyes cannot escape responsibility, says chief football writer Phil McNulty.",
+            "pubDate": "2026-12-28T19:25:37Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6jrr8v1y9e5o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
-            "desc": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
-            "pubDate": "2026-12-28T07:15:18Z",
-            "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss"
+            "title": "Humphries shakes off slow start but Self, 17, bows out",
+            "desc": "Luke Humphries is safely through to the last 16 at the PDC World Championship after a commanding 4-0 win over former European champion Ritchie Edhouse.",
+            "pubDate": "2026-12-28T21:43:39Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'Player farming' and loyalty bonuses - inside football's loan market",
-            "desc": "Loans have become big business for clubs in the Premier League.",
-            "pubDate": "2026-12-28T08:46:22Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6gmr3140r9zo?at_medium=RSS&at_campaign=rss"
+            "title": "Sutton's predictions v superstar DJ Paul Oakenfold",
+            "desc": "BBC Sport football expert Chris Sutton takes on superstar DJ Paul Oakenfold, plus the BBC readers and AI, with his predictions for the midweek Premier League fixtures.",
+            "pubDate": "2026-12-28T16:21:26Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6700jl72718o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "From the sublime to the ridiculous - the A to Z of Scottish football in 2026",
-            "desc": "BBC Scotland's chief sports writer Tom English guides us through a dramatic and event-filled 12 months in Scottish football.",
-            "pubDate": "2026-12-28T10:48:42Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwd00z9jnz8lo?at_medium=RSS&at_campaign=rss"
+            "title": "McParland hat-trick helps Northampton past Quins",
+            "desc": "Prem champions Northampton Saints outlast a spirited Harlequins to win an 11-try shootout at Allianz Stadium.",
+            "pubDate": "2026-12-28T19:47:10Z",
+            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/ckpqqlrnwdjgo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Who has made Troy's Premier League team of the week?",
-            "desc": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-            "pubDate": "2026-12-27T23:56:04Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c9kggrzydz8ko?at_medium=RSS&at_campaign=rss"
+            "title": "Brilliant Bedingham leaves England needing history",
+            "desc": "England will need to make history to win the second Test against South Africa after an inspired 182 by David Bedingham on day three at Centurion Park.",
+            "pubDate": "2026-12-28T16:06:35Z",
+            "link": "https://www.bbc.co.uk/sport/cricket/articles/cqx22p5z2161o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
-            "desc": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
-            "pubDate": "2026-12-27T23:21:56Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
+            "title": "Sunderland great Kerr dies aged 79",
+            "desc": "Former Sunderland captain Bobby Kerr dies at the age of 79.",
+            "pubDate": "2026-12-28T15:41:22Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c3j448758708o?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-28T11:29:40Z",
+      "fetchedAt": "2026-12-28T22:23:21Z",
       "sections": {
         "top": [
           {
-            "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
-            "desc": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
-            "pubDate": "2026-12-28T05:29:35Z",
-            "link": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss"
-          },
-          {
-            "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
-            "desc": "U.S. auto industry analysts, and at least one executive, warn of a manufacturing standstill if U.S. President Donald Trump hikes import duties on Canadian vehicles, automobile parts and steel to 50 per cent.",
-            "pubDate": "2026-12-28T04:00:00Z",
-            "link": "https://www.cbc.ca/news/world/analysis-trump-auto-tariffs-doubling-canada-us-manufacturing-9.7474854?cmp=rss"
-          },
-          {
-            "title": "Why Canada was 'that girl' in 2026",
-            "desc": "Here's a look at the defining Canadian pop culture moments that had the world talking in 2026.",
-            "pubDate": "2026-12-28T04:00:00Z",
-            "link": "https://www.cbc.ca/news/entertainment/canada-pop-culture-2026-heated-rivalry-nathan-fielder-9.7461250?cmp=rss"
-          },
-          {
-            "title": "Here's how a Toronto breast milk bank is using AI to improve babies' nutrition",
-            "desc": "A Toronto hospital is working with AI technology that could help better feed babies during the first critical days and weeks of their lives by optimizing nutrients in donated breast milk.",
-            "pubDate": "2026-12-28T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/donor-milk-ai-premature-babies-9.7461067?cmp=rss"
-          },
-          {
-            "title": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
+            "title": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
             "desc": "",
-            "pubDate": "2026-12-27T04:03:32Z",
-            "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
+            "pubDate": "2026-12-28T09:02:46Z",
+            "link": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
           },
           {
-            "title": "Toronto Maple Leafs fire head coach Jim Hiller after 40 games",
-            "desc": "The Toronto Maple Leafs fired its first-year head coach on Sunday night as the Original Six franchise languishes in the Eastern Conference basement with a 12-21-7 record, including seven straight losses.",
-            "pubDate": "2026-12-28T06:08:02Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/jim-hiller-toronto-maple-leafs-fired-9.7475518?cmp=rss"
+            "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+            "desc": "Global Affairs Canada confirmed news of the death of a Canadian in Mexico in a statement Monday. The federal department also said it was aware that three Canadian citizens had been detained in Mexico.",
+            "pubDate": "2026-12-28T15:27:26Z",
+            "link": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss"
           },
           {
-            "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
-            "desc": "Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.",
-            "pubDate": "2026-12-27T17:07:21Z",
-            "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss"
+            "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
+            "desc": "Forced to take its booking systems offline, the agency said it has \"lost visibility needed to plan effectively\" and needs walk-in donors.",
+            "pubDate": "2026-12-28T16:28:03Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905?cmp=rss"
           },
           {
-            "title": "Trump says chips export control bill can become law, but he won't sign it",
-            "desc": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.",
-            "pubDate": "2026-12-27T17:36:33Z",
-            "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
+            "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
+            "desc": "Crews are working to recover a 29-metre yacht that partially sank Saturday at a dock on Nova Scotia's South Shore.",
+            "pubDate": "2026-12-28T12:23:06Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641?cmp=rss"
+          },
+          {
+            "title": "1 pedestrian dead, child and driver seriously hurt in Montreal after car veers into park",
+            "desc": "Montreal police say an 85-year-old driver hit two pedestrians, a 36-year-old man and a four-year-old child, after his vehicle veered into Macdonald Park in the city's Côte-des-Neiges–Notre-Dame-de-Grâce borough. The 36-year-old man was killed at the scene. The child and the 85-year-old driver are in hospital in critical condition.",
+            "pubDate": "2026-12-28T14:57:44Z",
+            "link": "https://www.cbc.ca/news/canada/montreal/collision-pedestrian-cote-des-neiges-9.7475820?cmp=rss"
+          },
+          {
+            "title": "She used to do manicures. Now she's building Canada's nuclear future",
+            "desc": "Canada's nuclear industry needs tens of thousands of new workers over the next 25 years as it grapples with a slew of new builds and refurbishments, a coming wave of retirements and growing competition for talent.",
+            "pubDate": "2026-12-28T00:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/canada-nuclear-workforce-shortage-9.7465151?cmp=rss"
+          },
+          {
+            "title": "Canadian musician Donnie Walsh, Downchild co-founder who inspired the Blues Brothers, dead at 79",
+            "desc": "Canadian musician Donnie Walsh, the co-founder and longtime leader of the Downchild Blues Band, has died at 79. Walsh, an Order of Canada appointee, won two Juno Awards with Downchild and was instrumental in the creation of the comedy music duo the Blues Brothers.",
+            "pubDate": "2026-12-28T10:37:13Z",
+            "link": "https://www.cbc.ca/news/entertainment/donnie-walsh-dies-at-79-9.7475603?cmp=rss"
+          },
+          {
+            "title": "Canada's new warships face the design dilemma Ottawa sought to avoid",
+            "desc": "A decade after Ottawa abandoned plans to design a warship from scratch, Canada finds itself grappling with the engineering challenges it sought to avoid. The navy is examining whether the hull of its new River-class destroyers needs to be modified to accommodate sophisticated combat systems, even as construction is underway.",
+            "pubDate": "2026-12-28T04:00:00Z",
+            "link": "https://www.cbc.ca/news/politics/navy-destroyers-construction-design-defence-funding-9.7470914?cmp=rss"
           }
         ],
         "world": [
           {
-            "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
-            "desc": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans.",
-            "pubDate": "2026-12-28T05:29:35Z",
-            "link": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss"
+            "title": "Putin apologizes to Finland president for Russian missile incursion, blames technical fault",
+            "desc": "Russian President Vladimir Putin admitted on Monday that a Russian missile had violated Finland's airspace last week and he blamed the incident on a technical malfunction, the two nations said.",
+            "pubDate": "2026-12-28T14:13:58Z",
+            "link": "https://www.cbc.ca/news/world/russia-putin-russian-cruise-missile-finland-9.7475785?cmp=rss"
+          },
+          {
+            "title": "U.S. strikes on Cuba draw international condemnation as Trump threatens further action",
+            "desc": "",
+            "pubDate": "2026-12-28T09:57:55Z",
+            "link": "https://www.cbc.ca/news/world/livestory/trump-speaks-us-precision-strike-on-cuba-9.7475609?cmp=rss"
+          },
+          {
+            "title": "Fact check: Old video does not show U.S. strikes on Cuba",
+            "desc": "The U.S. launched a military strike on Cuba early Monday morning, but that's not what this video shows. CBC's Fact Check team reviews the old video circulating online and verifies real videos filmed in Havana.",
+            "pubDate": "2026-12-28T15:53:52Z",
+            "link": "https://www.cbc.ca/player/play/9.7475864?cmp=rss"
           },
           {
             "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
@@ -324,93 +336,93 @@
             "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
           },
           {
+            "title": "Trump says the U.S. has carried out a 'precision strike' on Cuba",
+            "desc": "President Donald Trump says the U.S. has launched a military strike on Cuba, a dramatic escalation after threatening its government for months and tightening an economic stranglehold on the island that has dramatically worsened living conditions for ordinary Cubans. Canada says the situation is \"tense and could escalate quickly\" in new travel advisory.",
+            "pubDate": "2026-12-28T05:29:35Z",
+            "link": "https://www.cbc.ca/news/world/trump-us-cuba-9.7475509?cmp=rss"
+          },
+          {
+            "title": "What's the 'Donroe Doctrine,' the policy underpinning Trump's Cuba strikes?",
+            "desc": "As world leaders react to U.S. military strikes on Cuba, U.S. President Donald Trump has cited his administration's push to exert American dominance in the western hemisphere as part of his reasoning for the attack.",
+            "pubDate": "2026-12-28T11:43:33Z",
+            "link": "https://www.cbc.ca/news/world/us-strikes-cuba-donroe-doctrine-9.7475552?cmp=rss"
+          },
+          {
+            "title": "Palestinian death toll hits 75,000 since Israel-Hamas war began, Gaza officials say",
+            "desc": "The Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza's Health Ministry said Monday, as Israeli military operations continue under the new Israeli government of Prime Minister Gadi Eisenkot despite a fragile ceasefire.",
+            "pubDate": "2026-12-28T08:45:59Z",
+            "link": "https://www.cbc.ca/news/world/gaza-death-toll-israel-hamas-war-9.7475553?cmp=rss"
+          },
+          {
             "title": "Trump says chips export control bill can become law, but he won't sign it",
             "desc": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.",
             "pubDate": "2026-12-27T17:36:33Z",
             "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
-          },
-          {
-            "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-            "desc": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the station 17 years ago.",
-            "pubDate": "2026-12-27T21:16:33Z",
-            "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss"
-          },
-          {
-            "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-            "desc": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.",
-            "pubDate": "2026-12-27T08:32:25Z",
-            "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss"
-          },
-          {
-            "title": "Senior Hezbollah figure killed in Israeli strike near Beirut",
-            "desc": "Israel's military says it struck a senior member of Hezbollah's military wing near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in months. Israel also carried out a series of strikes in eastern Lebanon in what Lebanese President Joseph Aoun called a \"dangerous escalation.\"",
-            "pubDate": "2026-12-27T08:15:32Z",
-            "link": "https://www.cbc.ca/news/world/israel-lebanon-senior-hezbollah-figure-killed-9.7475205?cmp=rss"
-          },
-          {
-            "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-            "desc": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
-            "pubDate": "2026-12-27T12:21:07Z",
-            "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss"
-          },
-          {
-            "title": "Israeli police report 'severe violence' in clashes with pro-Netanyahu protesters",
-            "desc": "Israeli police reported \"severe violence\" as they struggled to calm a massive protest against the new government early Sunday, after some of the thousands of people summoned by former prime minister Benjamin Netanyahu clashed with officers and spilled onto Tel Aviv's main highway.",
-            "pubDate": "2026-12-26T20:43:55Z",
-            "link": "https://www.cbc.ca/news/world/police-protesters-israel-9.7475171?cmp=rss"
           }
         ],
         "canada": [
           {
-            "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
-            "desc": "Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.",
-            "pubDate": "2026-12-27T17:07:21Z",
-            "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss"
+            "title": "Canadian Blood Services issues urgent call for walk-in donors after cybersecurity incident",
+            "desc": "Forced to take its booking systems offline, the agency said it has \"lost visibility needed to plan effectively\" and needs walk-in donors.",
+            "pubDate": "2026-12-28T16:28:03Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/canadian-blood-services-walk-in-donors-cybersecurity-9.7475905?cmp=rss"
           },
           {
-            "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
-            "desc": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
-            "pubDate": "2026-12-27T09:49:28Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
+            "title": "Crews working to recover 29-metre yacht off Nova Scotia's South Shore",
+            "desc": "Crews are working to recover a 29-metre yacht that partially sank Saturday at a dock on Nova Scotia's South Shore.",
+            "pubDate": "2026-12-28T12:23:06Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/submerged-yacht-lunenburg-9.7475641?cmp=rss"
           },
           {
-            "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
-            "desc": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.",
-            "pubDate": "2026-12-27T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss"
+            "title": "Public avalanche warning for most of Canadian Rockies extended into 2027",
+            "desc": "A public avalanche warning for the Canadian Rockies has been extended into 2027. The first special public warning of the season was issued Dec. 23 to 28, but Avalanche Canada along with Parks Canada, Alberta Parks and British Columbia extended it to Jan. 4, 2027.",
+            "pubDate": "2026-12-23T19:09:40Z",
+            "link": "https://www.cbc.ca/news/canada/calgary/canadian-rockies-avalanche-canada-warning-9.7473944?cmp=rss"
           },
           {
-            "title": "Canadian astronaut Joshua Kutryk tackles International Space Station repairs on 4th spacewalk",
-            "desc": "During their latest spacewalk, Canadian astronaut Joshua Kutryk and NASA astronaut Anil Menon successfully removed a faulty pump weighing about 350 kilograms and bolted into place a spare that had been delivered to the station 17 years ago.",
-            "pubDate": "2026-12-27T21:16:33Z",
-            "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-international-space-station-9.7475458?cmp=rss"
+            "title": "Canadian tourist found dead, 3 Canadians arrested in Mexico",
+            "desc": "Global Affairs Canada confirmed news of the death of a Canadian in Mexico in a statement Monday. The federal department also said it was aware that three Canadian citizens had been detained in Mexico.",
+            "pubDate": "2026-12-28T15:27:26Z",
+            "link": "https://www.cbc.ca/news/canada/canadian-tourist-found-dead-mexico-arrests-9.7475844?cmp=rss"
           },
           {
-            "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
-            "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
+            "title": "Expect longer flight times to Caribbean, Latin America following U.S. strike on Cuba, Canadian airlines say",
+            "desc": "Air Canada, Porter, West Jet and Air Transat all say they are diverting around Cuba's airspace, which could lead to longer flight times for some Caribbean and Latin American routes. Canadian airlines had already indefinitely paused flying to Cuba before Monday morning's U.S. strike.",
+            "pubDate": "2026-12-28T14:47:00Z",
+            "link": "https://www.cbc.ca/news/business/travel-disruption-cuba-strike-9.7475767?cmp=rss"
           },
           {
-            "title": "Powerful B.C. storm topples Haida Gwaii's beloved Balance Rock",
-            "desc": "A powerful Boxing Day storm that battered British Columbia's coast has toppled one of Haida Gwaii's most recognizable natural landmarks, Balance Rock. The massive boulder had rested on the tip of a much smaller rock along the rocky shoreline north of Skidegate on Graham Island.",
-            "pubDate": "2026-12-27T19:49:16Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/haida-gwaii-s-beloved-balance-rock-toppled-amid-b-c-storm-9.7475439?cmp=rss"
+            "title": "Hope, fear and uncertainty for 2 Cubans in N.B. after strikes by U.S. military rock Havana harbour",
+            "desc": "Following U.S. strikes in Havana on Monday, two Cuban women in New Brunswick shared mixed feelings of hope and fear.",
+            "pubDate": "2026-12-28T16:56:04Z",
+            "link": "https://www.cbc.ca/news/canada/new-brunswick/cubans-in-nb-reax-us-strike-9.7475919?cmp=rss"
           },
           {
-            "title": "Canadian Army testing use of robot dogs for bomb disposal",
-            "desc": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
+            "title": "Cubans in Toronto react to U.S. airstrikes, voice mixed feelings about Trump administration's actions",
+            "desc": "Some Cubans in Toronto are sharing mixed reactions after the U.S. launched military strikes on a naval shipyard in the country's capital, Havana, early Monday morning.",
+            "pubDate": "2026-12-28T16:41:29Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/toronto-cuba-reaction-us-havana-strikes-9.7475933?cmp=rss"
           },
           {
-            "title": "The last tree on Sable Island is dead. But that's OK",
-            "desc": "The tree was one of two planted in the 1950s by Sable Island's meteorological staff. It has recently succumbed to the island's harsh growing conditions.",
-            "pubDate": "2026-12-27T05:00:21Z",
-            "link": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353?cmp=rss"
+            "title": "Winnipeggers rally for Cuba, condemn U.S. military strike on island nation",
+            "desc": "Winnipeggers opposed to the U.S. military strike on Cuba are speaking out and preparing to gather at Portage and Main on Monday afternoon.",
+            "pubDate": "2026-12-28T13:46:17Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/cuba-military-strike-u-s-winnipeg-reaction-9.7475723?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Holiday surprise from Ottawa for cold plunging B.C. flag keeper",
+            "desc": "A patriotic care package is making its way to White Rock, B.C., for a local man whose flag-raising efforts have endeared him to the community.",
+            "pubDate": "2026-12-28T15:33:49Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/white-rock-flag-gift-cold-plunge-9.7475740?cmp=rss"
+          },
+          {
+            "title": "B.C. man lost for 5 nights in mountains near Squamish shares survival story",
+            "desc": "A B.C. man who spent a gruelling five nights in the mountains near Squamish says he survived on gummy bears and wildflowers as he sheltered in a cave.",
+            "pubDate": "2026-12-28T14:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/stansilav-volo-survival-story-9.7333975?cmp=rss"
+          },
           {
             "title": "How some B.C. school districts are pushing back on SOGI 123",
             "desc": "The B.C. Conservative government’s directive to restrict an online resource about sexual orientation and gender identity has prompted protests and student walkouts. But in some of B.C.’s school districts, it’s unclear whether anything tangible will change.",
@@ -418,96 +430,84 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-school-districts-pushing-back-sogi-123-9.7464660?cmp=rss"
           },
           {
-            "title": "Powerful B.C. storm topples Haida Gwaii's beloved Balance Rock",
-            "desc": "A powerful Boxing Day storm that battered British Columbia's coast has toppled one of Haida Gwaii's most recognizable natural landmarks, Balance Rock. The massive boulder had rested on the tip of a much smaller rock along the rocky shoreline north of Skidegate on Graham Island.",
-            "pubDate": "2026-12-27T19:49:16Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/haida-gwaii-s-beloved-balance-rock-toppled-amid-b-c-storm-9.7475439?cmp=rss"
+            "title": "Ancient art of falconry used to solve modern problems around Salmon Arm, B.C.",
+            "desc": "A team of biologists and raptor trainers in Salmon Arm, B.C., are working to keep spaces free from pest birds.",
+            "pubDate": "2026-12-28T07:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/ancient-art-of-falconry-used-to-solve-modern-problems-around-salmon-arm-b-c-9.7473835?cmp=rss"
           },
           {
-            "title": "More storm threat, flooding risk for B.C. coast as thousands remain without power",
-            "desc": "Stormy, wet weather has caused prolonged power outages in coastal communities across B.C. over the weekend as coastal communities brace for another round of strong winds and an increased risk of flooding.",
-            "pubDate": "2026-12-27T17:43:20Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/stormy-weather-causes-prolonged-power-outages-9.7475386?cmp=rss"
+            "title": "Before becoming an alleged narco kingpin, Ryan Wedding was just a snowboard-loving kid from Coquitlam, B.C.",
+            "desc": "Before Ryan Wedding gained infamy as the Olympic snowboarder turned alleged murderous cocaine kingpin, he was just another kid growing up in Coquitlam, B.C., getting his name misspelled in his school year book.",
+            "pubDate": "2026-12-28T11:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/ryan-wedding-snowboard-loving-kid-coquitlam-9.7065625?cmp=rss"
           },
           {
-            "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
-            "desc": "Caleb Malhotra picked up a goal and an assist in Canada's 7-3 victory over Switzerland to open the worldjunior hockey championship Saturday. The 18-year-old from Toronto's lightning-quick push in a condensed time frame has turned plenty of heads.",
-            "pubDate": "2026-12-27T19:16:20Z",
-            "link": "https://www.cbc.ca/sports/hockey/canada-caleb-malhotra-world-juniors-rise-9.7475434?cmp=rss"
+            "title": "CBC B.C.'s Make the Season Kind event has raised more than $2.3M for food banks",
+            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986.",
+            "pubDate": "2026-12-04T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
           },
           {
-            "title": "Vancouver Island volunteers step up after 900 Christmas dinners spoil overnight",
-            "desc": "A Vancouver Island charity is crediting the kindness of its volunteers after a turkey dinner meant for nearly one thousand people was ruined due to a broken freezer.",
-            "pubDate": "2026-12-27T17:57:21Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/volunteers-help-out-after-broken-freezer-spoiled-a-b-c-charity-s-christmas-dinner-9.7475400?cmp=rss"
+            "title": "6 months after Richmond maritime disaster, a mother wants answers",
+            "desc": "Half a year after six boaters were lost at sea off the coast of Richmond, B.C., little is known about what happened. The sunken vessel has been located, but neither it nor the boaters' bodies have been recovered.",
+            "pubDate": "2026-12-28T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/richmond-maritime-disaster-mother-wants-answers-9.7464125?cmp=rss"
           },
           {
-            "title": "Kamloops, B.C., man found in stolen truck 5 days after being sentenced for previous theft",
-            "desc": "Kamloops RCMP said their crime reduction unit arrested a prolific offender over the holidays just five days after being sentenced in relation to another motor vehicle theft.",
-            "pubDate": "2026-12-27T14:10:30Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/kamloops-man-stolen-truck-arrest-9.7475303?cmp=rss"
-          },
-          {
-            "title": "What has, and hasn't, changed about owning a home in your 30s",
-            "desc": "New Statistics Canada data confirms what has long been known — millennials today are more likely to live with their parents and less likely to own homes than baby boomers were at the same age. But the data also offers new insights into what hasn’t changed over the years: among married boomers and millennials between the ages of 25 and 39, rates of home ownership are essentially unchanged.",
-            "pubDate": "2026-12-27T14:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/home-owning-30s-vancouver-9.7193218?cmp=rss"
-          },
-          {
-            "title": "Bus fire in North Vancouver forces passengers to evacuate",
-            "desc": "A fire tore through a Translink bus in North Vancouver, forcing passengers to evacuate Saturday evening. A TransLink spokesperson said the bus was operating when the incident occurred but no injuries were reported.",
-            "pubDate": "2026-12-27T14:00:49Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/north-vancouver-bus-fire-forces-evacuation-9.7475320?cmp=rss"
+            "title": "What are the green solutions to Vancouver's combined sewer problem?",
+            "desc": "City of Vancouver staff are finishing up the Healthy Waters Plan, which includes strategies for how to address combined sewer overflows that dump raw sewage and stormwater into the city's waterways during heavy rain. Here's what you need to know.",
+            "pubDate": "2026-12-28T09:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/vancouver-bc-combined-sewers-9.7470471?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "The year in flops, from 'Digger' to 'Madden,' and what lessons Hollywood can learn from them",
-            "desc": "The movie year has been full of smash hits —  “Spider-Man: Brand New Day,”  “The Odyssey,”  “Obsession”  — but the flops were just as revealing.   Sure, you could look at what’s worked and draw plenty of positive conclusions.",
-            "pubDate": "2026-12-28T11:01:03Z",
-            "link": "https://www.nsnews.com/the-mix/the-year-in-flops-from-digger-to-madden-and-what-lessons-hollywood-can-learn-from-them-13173972"
+            "title": "Transit bus evacuated after catching fire in North Vancouver",
+            "desc": "Flames were shooting through the windows of the bus when firefighters arrived at the Boxing Day blaze",
+            "pubDate": "2026-12-28T21:48:59Z",
+            "link": "https://www.nsnews.com/local-news/transit-bus-evacuated-after-catching-fire-in-north-vancouver-13175284"
           },
           {
-            "title": "Facing property damage? What to know about navigating an insurance claim",
-            "desc": "Insurance is something you buy in the hopes you never have to use it.",
-            "pubDate": "2026-12-28T11:00:06Z",
-            "link": "https://www.nsnews.com/national-business/facing-property-damage-what-to-know-about-navigating-an-insurance-claim-13173977"
+            "title": "Maple Leafs hold first practice since Hiller's firing, with new coach Gallant absent",
+            "desc": "ANAHEIM — The Toronto Maple Leafs held their first practice Monday since the firing of head coach Jim Hiller, with his replacement not on the ice.",
+            "pubDate": "2026-12-28T21:45:44Z",
+            "link": "https://www.nsnews.com/national-sports/maple-leafs-hold-first-practice-since-hillers-firing-with-new-coach-gallant-absent-13175484"
           },
           {
-            "title": "Facing property damage? What to know about navigating an insurance claim",
-            "desc": "Insurance is something you buy in the hopes you never have to use it.",
-            "pubDate": "2026-12-28T11:00:06Z",
-            "link": "https://www.nsnews.com/the-mix/facing-property-damage-what-to-know-about-navigating-an-insurance-claim-13173973"
+            "title": "Putin admits Russian missile crossed into Finland last week, says it was an ‘unintentional’ incident",
+            "desc": "Russia’s  President Vladimir Putin  on Monday confirmed that a Russian cruise missile crossed into  Finland  last week in what he called an “unintentional” incident.",
+            "pubDate": "2026-12-28T21:38:06Z",
+            "link": "https://www.nsnews.com/world-news/putin-admits-russian-missile-crossed-into-finland-last-week-says-it-was-an-unintentional-incident-13174776"
           },
           {
-            "title": "Behind the Montreal company testing medical technology in space",
-            "desc": "MONTREAL — In a room simulating a doctor’s office on a moon base, Frédéric Lemaire asks an artificial intelligence assistant which medications he can administer for pain relief.  “I’m here,” the masculine robotic voice responds.",
-            "pubDate": "2026-12-28T11:00:03Z",
-            "link": "https://www.nsnews.com/national-business/behind-the-montreal-company-testing-medical-technology-in-space-13173978"
+            "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+            "desc": "Wall Street gave back some of its recent gains Monday as several Big Tech stocks fell and shares in travel-related companies declined following  U.S. strikes  on Cuba’s drone and missile program.    The S&amp;P 500 index slipped 0.",
+            "pubDate": "2026-12-28T21:29:11Z",
+            "link": "https://www.nsnews.com/national-business/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks-13174290"
           },
           {
-            "title": "Behind the Montreal company testing medical technology in space",
-            "desc": "MONTREAL — In a room simulating a doctor’s office on a moon base, Frédéric Lemaire asks an artificial intelligence assistant which medications he can administer for pain relief.  “I’m here,” the masculine robotic voice responds.",
-            "pubDate": "2026-12-28T11:00:03Z",
-            "link": "https://www.nsnews.com/the-mix/behind-the-montreal-company-testing-medical-technology-in-space-13173974"
+            "title": "US stocks slip following US strikes on Cuba, pullback in Big Tech stocks",
+            "desc": "Wall Street gave back some of its recent gains Monday as several Big Tech stocks fell and shares in travel-related companies declined following  U.S. strikes  on Cuba’s drone and missile program.    The S&amp;P 500 index slipped 0.",
+            "pubDate": "2026-12-28T21:29:11Z",
+            "link": "https://www.nsnews.com/the-mix/us-stocks-slip-following-us-strikes-on-cuba-pullback-in-big-tech-stocks-13174287"
           },
           {
-            "title": "P.E.I. premier not planning early election call despite polling drop, party unrest",
-            "desc": "CHARLOTTETOWN — The Progressive Conservative premier of Prince Edward Island says he’s not planning to call an early election in the new year despite growing public support for the opposition and political unrest within his own party.",
-            "pubDate": "2026-12-28T11:00:00Z",
-            "link": "https://www.nsnews.com/national-news/pei-premier-not-planning-early-election-call-despite-polling-drop-party-unrest-13173981"
+            "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+            "desc": "HAVANA (AP) — The United States launched  predawn airstrikes  Monday on a naval shipyard in Cuba's capital, saying it targeted a missile and drone program that President Donald Trump claimed — without evidence — posed a “direct threat” to the U.S.",
+            "pubDate": "2026-12-28T21:23:09Z",
+            "link": "https://www.nsnews.com/world-news/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture-13173926"
           },
           {
-            "title": "US launches airstrikes on Cuba, a major escalation after threatening the island for months",
-            "desc": "HAVANA (AP) — President Donald Trump said Monday that the U.S.",
-            "pubDate": "2026-12-28T10:57:36Z",
-            "link": "https://www.nsnews.com/world-news/us-launches-airstrikes-on-cuba-a-major-escalation-after-threatening-the-island-for-months-13173926"
+            "title": "Montreal Alouettes sign all-star long snapper Bourassa to one-year contract",
+            "desc": "MONTREAL — The Montreal Alouettes signed all-star long snapper Louis-Philippe Bourassa to a one-year contract on Monday.  Bourassa, a 34-year-old native of Shawinigan, Que., was named to the All-CFL team last month.",
+            "pubDate": "2026-12-28T21:03:47Z",
+            "link": "https://www.nsnews.com/national-sports/montreal-alouettes-sign-all-star-long-snapper-bourassa-to-one-year-contract-13175266"
           },
           {
-            "title": "Bangladesh bars former Prime Minister Sheikh Hasina’s return as deadly violence erupts",
-            "desc": "NEW DELHI (AP) — Sheikh Hasina, the ousted former prime minister of Bangladesh, attempted Monday to return to her homeland from exile in India, but was prevented from entering the country.",
-            "pubDate": "2026-12-28T10:51:37Z",
-            "link": "https://www.nsnews.com/world-news/bangladesh-bars-former-prime-minister-sheikh-hasinas-return-as-deadly-violence-erupts-13173909"
+            "title": "Veteran DeMar DeRozan released from his contract with the Denver Nuggets, AP source says",
+            "desc": "DENVER (AP) — DeMar DeRozan has been released  from his contract  with the Denver Nuggets, a person with knowledge of the situation said Monday.",
+            "pubDate": "2026-12-28T20:51:46Z",
+            "link": "https://www.nsnews.com/national-sports/veteran-demar-derozan-released-from-his-contract-with-the-denver-nuggets-ap-source-says-13175267"
           }
         ]
       },
