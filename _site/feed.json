@@ -2,7 +2,7 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-27T19:42:49Z",
+      "fetchedAt": "2026-12-28T01:02:19Z",
       "sections": {
         "top": [
           {
@@ -10,6 +10,24 @@
             "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
             "pubDate": "2026-12-27T17:51:10Z",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
+            "desc": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+            "pubDate": "2026-12-27T22:57:46Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+            "desc": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+            "pubDate": "2026-12-27T23:05:52Z",
+            "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Beau Greaves makes history as first woman to reach last 16 of World Darts Championship",
+            "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+            "pubDate": "2026-12-27T23:45:03Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
@@ -24,15 +42,9 @@
             "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two police motorcyclists seriously injured in M40 crash",
-            "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-            "pubDate": "2026-12-27T19:30:25Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Polls close in Serbia's election for new president weeks after Vučić ousted",
-            "desc": "The campaign has been overshadowed by a factory explosion earlier this month, in which 20 people were killed and 1,800 were injured.",
-            "pubDate": "2026-12-27T19:30:03Z",
+            "title": "Serbia's student-led movement declares victory in presidential election",
+            "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+            "pubDate": "2026-12-27T21:08:48Z",
             "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -40,18 +52,6 @@
             "desc": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
             "pubDate": "2026-12-27T15:45:04Z",
             "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Atkinson keeps England alive in gripping Test",
-            "desc": "Gus Atkinson’s swashbuckling counter-attack keeps England alive on a thrilling second day of the second Test against South Africa at Centurion Park.",
-            "pubDate": "2026-12-27T15:54:26Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cm4ggxdxr5rpo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-            "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-            "pubDate": "2026-12-27T18:18:37Z",
-            "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
@@ -60,6 +60,12 @@
             "desc": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
             "pubDate": "2026-12-27T17:51:10Z",
             "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Serbia's student-led movement declares victory in presidential election",
+            "desc": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+            "pubDate": "2026-12-27T21:08:48Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
@@ -76,20 +82,14 @@
           {
             "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
             "desc": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
-            "pubDate": "2026-12-27T18:18:37Z",
+            "pubDate": "2026-12-27T22:37:54Z",
             "link": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
             "desc": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-            "pubDate": "2026-12-27T15:37:15Z",
+            "pubDate": "2026-12-27T21:55:31Z",
             "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
-            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-            "pubDate": "2026-12-27T09:13:58Z",
-            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Historic Paris BHV department store closes after 170 years",
@@ -98,10 +98,10 @@
             "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two women killed by intercepted Houthi missile debris in Riyadh, officials say",
-            "desc": "The deaths are the first in the Saudi capital as a consequence of fighting with the Iran-backed rebel group since October.",
-            "pubDate": "2026-12-27T12:01:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss"
+            "title": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+            "desc": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+            "pubDate": "2026-12-27T09:13:58Z",
+            "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
@@ -112,28 +112,22 @@
             "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "England faces more water restrictions this summer unless heavy rain falls",
-            "desc": "Most of England is in drought for the second year in a row with many of the reservoirs in the south sitting at less than half full.",
-            "pubDate": "2026-12-27T05:08:33Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmwyy8yg24pxo?at_medium=RSS&at_campaign=rss"
+            "title": "Greaves makes history with win to reach last 16",
+            "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+            "pubDate": "2026-12-27T23:45:03Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Two police motorcyclists seriously injured in M40 crash",
-            "desc": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-            "pubDate": "2026-12-27T19:30:25Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss"
+            "title": "'No basis' for border poll, reiterate UK officials, as Irish deputy PM says planning continues",
+            "desc": "Simon Harris says the Irish government will step up its planning for unification in the new year.",
+            "pubDate": "2026-12-27T18:22:24Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm2kk5qw33g9o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Tributes to men killed in Christmas Day house fire",
             "desc": "Lincolnshire Police say three people have been arrested in connection with the fire in Gainsborough.",
             "pubDate": "2026-12-27T19:27:49Z",
             "link": "https://www.bbc.co.uk/news/articles/c68005drrme8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Investigation launched after Royal Navy warship HMS Glasgow took on water",
-            "desc": "BAE Systems said it had worked with the fire service, at its yard in Scotstoun, and all of the water had now been pumped out.",
-            "pubDate": "2026-12-27T10:29:17Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvrllk3l9598o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Man charged with murder of teen stabbed in Eltham",
@@ -152,9 +146,21 @@
             "desc": "Police are investigating after a man in his 40s was found dead in Newton Aycliffe on Friday.",
             "pubDate": "2026-12-27T17:57:39Z",
             "link": "https://www.bbc.co.uk/news/articles/cmvggl8wzp8zo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
+            "desc": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
+            "pubDate": "2026-12-27T21:11:37Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
+          {
+            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
+            "desc": "Donald Trump said the bill will damage the US relationship with China, but that he will still allow it to move forward without his signature.",
+            "pubDate": "2026-12-27T22:57:46Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
             "desc": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
@@ -186,12 +192,6 @@
             "link": "https://www.bbc.co.uk/news/articles/cqvg2y8lz9pdo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "China warns of global economic chaos over US chip law",
-            "desc": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-            "pubDate": "2026-12-25T14:01:20Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
             "desc": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
             "pubDate": "2026-12-24T15:28:06Z",
@@ -206,61 +206,73 @@
         ],
         "sport": [
           {
-            "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-            "desc": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-            "pubDate": "2026-12-27T18:24:04Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss"
+            "title": "Disasi header earns Palace deserved draw against Arsenal",
+            "desc": "Arsenal are held to a frustrating draw by struggling Crystal Palace at Selhurst Park, meaning their advantage at the top of the Premier League is down to four points.",
+            "pubDate": "2026-12-27T21:32:28Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwww9nkno?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Captain's dream Atkinson a true all-rounder - Agnew",
-            "desc": "Gus Atkinson rescued England against South Africa and removed any doubts over his place for the Ashes, writes Jonathan Agnew.",
-            "pubDate": "2026-12-27T16:40:12Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/ckz66p30z2gpo?at_medium=RSS&at_campaign=rss"
+            "title": "Rashford scores stunner as Man Utd beat Forest",
+            "desc": "Manchester United climb out of the relegation zone after picking up just their third win of the season at the expense of Nottingham Forest at Old Trafford.",
+            "pubDate": "2026-12-27T21:32:23Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cr3wg3339eeyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'Lethal' Joao Pedro returns in style - did Rogers predict it with FPL reveal?",
-            "desc": "Joao Pedro marked his Chelsea return after two months out with a goal.",
-            "pubDate": "2026-12-27T18:07:23Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cwm221j3nvvjo?at_medium=RSS&at_campaign=rss"
+            "title": "Joao Pedro scores hat-trick as Chelsea win at Coventry",
+            "desc": "Joao Pedro's hat-trick fires Chelsea to a deserved win at Coventry to close the gap on the Premier League's top four.",
+            "pubDate": "2026-12-27T21:32:14Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cm5y1777qqrpo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Tigers ransack Bath to storm back to top of Prem ",
-            "desc": "Leicester blow Bath away with four tries before the break to return to the top of the Prem with a superb victory at The Rec.",
-            "pubDate": "2026-12-27T19:25:47Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c6x2e9emj5deo?at_medium=RSS&at_campaign=rss"
+            "title": "Should Arsenal's goal have been ruled out for handball?",
+            "desc": "Match of the Day pundits Dion Dublin and Martin Keown dissect the controversy in the build up to Kyle Havertz's goal for Arsenal at Crystal Palace.",
+            "pubDate": "2026-12-27T23:01:18Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cq233n1l1j0zo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Hearts find a way amid derby bedlam as Hibs' troubles laid bare",
-            "desc": "An X-factor moment from Jordi Altena highlights the gulf between Hearts and Hibernian in the Edinburgh derby, writes Tom English.",
-            "pubDate": "2026-12-27T16:20:12Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/crpddx49058zo?at_medium=RSS&at_campaign=rss"
+            "title": "How Rashford gave Man Utd something different in number nine role",
+            "desc": "Dion Dublin talks about how impressive Marcus Rashford was as he got his first goal back at Manchester United on Match of the Day.",
+            "pubDate": "2026-12-27T23:21:05Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cmn00ygz8y07o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Dekker stuns Doets to set up potential Littler tie",
-            "desc": "Norway's Cor Dekker produces a brilliant display to shock 17th seed Kevin Doets and reach the last 16 of the World Darts Championship.",
-            "pubDate": "2026-12-27T16:48:58Z",
+            "title": "Two wins and no clean sheets in nine - Arsenal keep giving other clubs hope",
+            "desc": "Arsenal are top of the Premier League, but nine games without a clean sheet has given their title rivals hope.",
+            "pubDate": "2026-12-27T23:21:56Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/ck86634eg437o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'VAR needs more cameras' - Frank unhappy but was Havertz goal handball?",
+            "desc": "Crystal Palace boss Thomas Frank praises his side's performance against Arsenal, but feels the Premier League leaders' goal should have been ruled out for handball.",
+            "pubDate": "2026-12-27T23:01:46Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cqrkkej1kjmro?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Greaves makes history with win to reach last 16",
+            "desc": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+            "pubDate": "2026-12-27T23:45:03Z",
             "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "South Africa apology after Markram's bat hits fan",
-            "desc": "South Africa apologise after a bat thrown by opener Aiden Markram rebounded and struck an England supporter on the second day of the second Test.",
-            "pubDate": "2026-12-27T17:50:43Z",
-            "link": "https://www.bbc.co.uk/sport/cricket/articles/cq233ngvy10go?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Glasgow edge tight 1872 Cup tussle to go top of URC",
-            "desc": "Glasgow Warriors edge out Edinburgh by a single late score at Murrayfield as they leapfrogged their Scottish rivals in the United Rugby Championship.",
-            "pubDate": "2026-12-27T17:16:53Z",
-            "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c65yyvg2z90yo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-27T19:42:50Z",
+      "fetchedAt": "2026-12-28T01:02:20Z",
       "sections": {
         "top": [
+          {
+            "title": "Trump says chips export control bill can become law, but he won't sign it",
+            "desc": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.",
+            "pubDate": "2026-12-27T17:36:33Z",
+            "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
+          },
+          {
+            "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+            "desc": "Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.",
+            "pubDate": "2026-12-27T17:07:21Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss"
+          },
           {
             "title": "Can AI shorten ER wait times? How hospitals are integrating AI while trying to protect privacy",
             "desc": "",
@@ -268,16 +280,16 @@
             "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
           },
           {
-            "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
-            "desc": "A stampede in Cameroon's capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead and 31 others injured, authorities said Sunday.",
-            "pubDate": "2026-12-27T08:32:25Z",
-            "link": "https://www.cbc.ca/news/world/cameroon-concert-stampede-tiakola-9.7475264?cmp=rss"
+            "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
+            "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
+            "pubDate": "2026-12-27T04:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
           },
           {
-            "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
-            "desc": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
-            "pubDate": "2026-12-27T13:29:32Z",
-            "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
+            "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+            "desc": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.",
+            "pubDate": "2026-12-27T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss"
           },
           {
             "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
@@ -286,28 +298,16 @@
             "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
           },
           {
-            "title": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
-            "desc": "Vancouver's outdated sewer system still offloads raw sewage into local waterways on rainy days. Sam Kohlmann has started a new project advocating for more green infrastructure to take the load off the sewers and stop them from overflowing. His videos of brown water churning around scenic False Creek have gone viral since November's king tide.",
-            "pubDate": "2026-12-27T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/combined-sewer-overflows-green-infrastructure-vancouver-bc-9.7465939?cmp=rss"
+            "title": "The last tree on Sable Island is dead. But that's OK",
+            "desc": "The tree was one of two planted in the 1950s by Sable Island's meteorological staff. It has recently succumbed to the island's harsh growing conditions.",
+            "pubDate": "2026-12-27T05:00:21Z",
+            "link": "https://www.cbc.ca/news/canada/nova-scotia/the-last-tree-on-sable-island-is-dead-but-that-s-ok-9.7452353?cmp=rss"
           },
           {
-            "title": "Canadian Army testing use of robot dogs for bomb disposal",
-            "desc": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
-          },
-          {
-            "title": "Russian attacks kill 12 in Ukraine as drone crashes, incursions reported in neighbouring countries",
-            "desc": "Ukrainian President Volodymyr Zelenskyy said Russia had launched more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week, which included a 48-hour ceasefire that ended on Christmas Day.",
-            "pubDate": "2026-12-27T12:21:07Z",
-            "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-drones-9.7475319?cmp=rss"
-          },
-          {
-            "title": "From Artificial to Wildwood: The Top 26 movies of 2026. And a few more",
-            "desc": "After years of bad news, 2026 is set to be the best box office year since 2019. How'd that happen? Well, through an almost unbelievable slew of fantastic stories. To help you wade through, here's a list of the top 26 films — with more than a few tied entries to show just how overstuffed the year was.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/entertainment/top-26-movies-of-2026-9.7461172?cmp=rss"
+            "title": "Dominican Republic seizes more than 250,000 litres of diesel from Cuba-bound ship",
+            "desc": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
+            "pubDate": "2026-12-27T13:29:32Z",
+            "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
           }
         ],
         "world": [
@@ -316,6 +316,12 @@
             "desc": "Authorities in the Dominican Republic on Saturday seized 70,000 gallons (around 265,000 litres) of diesel from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island's communist government that has fueled speculation about a possible U.S. military intervention.",
             "pubDate": "2026-12-27T13:29:32Z",
             "link": "https://www.cbc.ca/news/world/dominican-republic-diesel-seized-cuba-9.7475338?cmp=rss"
+          },
+          {
+            "title": "Trump says chips export control bill can become law, but he won't sign it",
+            "desc": "A package of new export controls, including tougher requirements for highly advanced computer chips leaving the U.S., will become law on Jan. 1 after President Donald Trump said Sunday he would refuse to sign the legislation but would allow it to move forward.",
+            "pubDate": "2026-12-27T17:36:33Z",
+            "link": "https://www.cbc.ca/news/world/trump-export-control-bill-signature-9.7475394?cmp=rss"
           },
           {
             "title": "At least 21 killed in stampede ahead of French rapper Tiakola's concert in Cameroon: authorities",
@@ -352,15 +358,27 @@
             "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
             "pubDate": "2026-12-27T04:00:00Z",
             "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
-          },
-          {
-            "title": "Israeli strikes kill 8 in Gaza, Palestinian Civil Defence says",
-            "desc": "Israeli strikes killed eight Palestinians, including one child, in Gaza on Saturday, according to the Palestinian Civil Defence in Gaza.",
-            "pubDate": "2026-12-26T10:54:48Z",
-            "link": "https://www.cbc.ca/news/world/israeli-strikes-gaza-9.7475012?cmp=rss"
           }
         ],
         "canada": [
+          {
+            "title": "Downtown Winnipeg Tim Hortons ends dine-in option citing 'security reasons'",
+            "desc": "Management at the Tim Hortons at 240 Graham Ave. posted signage over the weekend detailing the change in dining options, stating customers will no longer be able to dine in but that the full menu would still be available for takeout.",
+            "pubDate": "2026-12-27T17:07:21Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/downtown-winnipeg-tim-hortons-closing-dine-in-security-9.7475374?cmp=rss"
+          },
+          {
+            "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
+            "desc": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
+            "pubDate": "2026-12-27T09:49:28Z",
+            "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
+          },
+          {
+            "title": "Painting from northern artist, Indigenous tradition inspire Winnipeg Jets jerseys",
+            "desc": "The newest Winnipeg Jets alternate jersey has its roots in northern Manitoba — and in First Nations tradition. A painting by a Cree artist, and the northern lights, helped inspire the jersey.",
+            "pubDate": "2026-12-27T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-jets-jersey-northern-lights-9.7474017?cmp=rss"
+          },
           {
             "title": "The Force is strong in his family: Hollywood maestro John Williams and his surprise link to Ottawa and Calgary",
             "desc": "Star Wars. Jaws. Indiana Jones. John Williams has composed some of the most recognizable scores in film history. But did you know his grandfather performed at silent film theatres here in Canada? Not even Williams knew.",
@@ -368,10 +386,10 @@
             "link": "https://www.cbc.ca/news/canada/ottawa/force-strong-family-hollywood-maestro-john-williams-surprise-link-ottawa-calgary-9.7117658?cmp=rss"
           },
           {
-            "title": "Disturbances by more than 200 youths at Toronto-area mall prompted Boxing Day closure: police",
-            "desc": "Square One Shopping Centre closed early on Boxing Day after over 200 youths started fights and caused disturbances over 'several hours,' Peel police say. The Mississauga mall reopened as usual on Sunday with a heightened security presence, a spokesperson said.",
-            "pubDate": "2026-12-27T09:49:28Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/square-one-reopen-boxing-day-incident-peel-police-mississauga-9.7475291?cmp=rss"
+            "title": "Canadian Army testing use of robot dogs for bomb disposal",
+            "desc": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
+            "pubDate": "2026-12-27T04:00:00Z",
+            "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
           },
           {
             "title": "The last tree on Sable Island is dead. But that's OK",
@@ -386,31 +404,37 @@
             "link": "https://www.cbc.ca/news/health/ai-sickkids-hospital-wait-times-radiologists-9.7471581?cmp=rss"
           },
           {
-            "title": "Canadian Army testing use of robot dogs for bomb disposal",
-            "desc": "Hunters and their dogs frequent the woods in Central New Brunswick in the fall. But during an exercise in October at CFB Gagetown, Spot the robot dog showed off different skills than a well-bred retriever or beagle.",
-            "pubDate": "2026-12-27T04:00:00Z",
-            "link": "https://www.cbc.ca/news/politics/canadian-armed-forces-boston-dynamics-robot-dog-9.7465960?cmp=rss"
-          },
-          {
-            "title": "Foreign-trained doctors face many barriers. This program ensures 'medical English' isn't one of them",
-            "desc": "The process for an internationally-trained physician can be lengthy, expensive, and difficult to navigate. That's why Health Education Language Pro (HELP) was created to help newcomer health-care workers understand medical culture in Canada as they try to get a job in health care.",
-            "pubDate": "2026-12-26T04:00:00Z",
-            "link": "https://www.cbc.ca/radio/whitecoat/foreign-trained-doctors-medical-english-9.7470072?cmp=rss"
-          },
-          {
-            "title": "Canada cruises past Switzerland in world junior opener",
-            "desc": "Braeden Cootes registered a hat trick in his hometown as Canada cruised past Switzerland 7-3 in the countries'opener at the world junior hockey championship Saturday.",
-            "pubDate": "2026-12-26T21:07:21Z",
-            "link": "https://www.cbc.ca/sports/hockey/canada-switzerland-world-junior-2027-9.7475074?cmp=rss"
-          },
-          {
-            "title": "Rogers warns customer data may have been accessed in cybersecurity incident",
-            "desc": "Rogers says it has identified a cybersecurity incident that may impact some of its internet and television customers.",
-            "pubDate": "2026-12-26T09:42:59Z",
-            "link": "https://www.cbc.ca/news/canada/rogers-data-cybersecurity-9.7474997?cmp=rss"
+            "title": "This Montreal lab is preparing Canada for the next pandemic",
+            "desc": "In reaction to the COVID-19 pandemic, a biomedicine laboratory at Polytechnique Montréal has been working to prepare the country for future outbreaks. The research is part of Canada’s federal initiative, Ramp Up, whose goal is to fast-track vaccines and biomedical processes.",
+            "pubDate": "2026-12-27T08:00:00Z",
+            "link": "https://www.cbc.ca/player/play/9.7454145?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "Powerful B.C. storm topples Haida Gwaii's beloved Balance Rock",
+            "desc": "A powerful Boxing Day storm that battered British Columbia's coast has toppled one of Haida Gwaii's most recognizable natural landmarks, Balance Rock. The massive boulder had rested on the tip of a much smaller rock along the rocky shoreline north of Skidegate on Graham Island.",
+            "pubDate": "2026-12-27T19:49:16Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/haida-gwaii-s-beloved-balance-rock-toppled-amid-b-c-storm-9.7475439?cmp=rss"
+          },
+          {
+            "title": "Nearly 1,000 B.C. Hydro customers still without power since Boxing Day",
+            "desc": "Stormy, wet weather caused prolonged power outages in coastal communities across B.C. over the weekend. At least 975 B.C. Hydro customers in coastal communities were without power Sunday afternoon after losing it on Boxing Day, while more than 2,200 had their power restored after outages lasting 11 hours or longer.",
+            "pubDate": "2026-12-27T17:43:20Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/stormy-weather-causes-prolonged-power-outages-9.7475386?cmp=rss"
+          },
+          {
+            "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
+            "desc": "Caleb Malhotra picked up a goal and an assist in Canada's 7-3 victory over Switzerland to open the worldjunior hockey championship Saturday. The 18-year-old from Toronto's lightning-quick push in a condensed time frame has turned plenty of heads.",
+            "pubDate": "2026-12-27T19:16:20Z",
+            "link": "https://www.cbc.ca/sports/hockey/canada-caleb-malhotra-world-juniors-rise-9.7475434?cmp=rss"
+          },
+          {
+            "title": "Vancouver Island volunteers step up after 900 Christmas dinners spoil overnight",
+            "desc": "A Vancouver Island charity is crediting the kindness of its volunteers after a turkey dinner meant for nearly one thousand people was ruined due to a broken freezer.",
+            "pubDate": "2026-12-27T17:57:21Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/volunteers-help-out-after-broken-freezer-spoiled-a-b-c-charity-s-christmas-dinner-9.7475400?cmp=rss"
+          },
           {
             "title": "Kamloops, B.C., man found in stolen truck 5 days after being sentenced for previous theft",
             "desc": "Kamloops RCMP said their crime reduction unit arrested a prolific offender over the holidays just five days after being sentenced in relation to another motor vehicle theft.",
@@ -434,80 +458,56 @@
             "desc": "CBC News has spent months going through court records and speaking with victims in the largest case of voyeurism ever reported in Canada. Victims say it has left them feeling shattered, hunted and struggling to continue on with their normal lives.",
             "pubDate": "2026-12-27T11:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/voyeur-victim-impact-9.7329977?cmp=rss"
-          },
-          {
-            "title": "How a 'lava chicken' marinade made in B.C. became a viral sensation",
-            "desc": "Seven years ago, Tiffany Skoda had a life-changing food discovery while visiting B.C. The Winnipeg resident was given a marinated chicken thigh by a friend, and one bite was all it took to leave her wanting more. When she couldn’t find the same product locally, she went on a journey to find the chicken herself.",
-            "pubDate": "2026-12-27T09:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/lava-chicken-viral-spice-business-9.7472511?cmp=rss"
-          },
-          {
-            "title": "Raw sewage spills into Vancouver waterways when it rains — this advocate is tracking the flow",
-            "desc": "Vancouver's outdated sewer system still offloads raw sewage into local waterways on rainy days. Sam Kohlmann has started a new project advocating for more green infrastructure to take the load off the sewers and stop them from overflowing. His videos of brown water churning around scenic False Creek have gone viral since November's king tide.",
-            "pubDate": "2026-12-27T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/combined-sewer-overflows-green-infrastructure-vancouver-bc-9.7465939?cmp=rss"
-          },
-          {
-            "title": "British Columbians likely to continue avoiding U.S. travel in 2027, experts say",
-            "desc": "Statistics show that while Canadians made slightly more return trips from the U.S. in 2026, there has been a stark drop-off from the levels seen in 2024, the year U.S. President Donald Trump was elected for a second time.",
-            "pubDate": "2026-12-27T07:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/british-columbians-usa-border-crossings-travel-down-9.7456903?cmp=rss"
-          },
-          {
-            "title": "Nelson Skalbania, Vancouver businessman who signed Gretzky to 1st pro contract, dies at 88",
-            "desc": "Nelson Skalbania has died at the age of 88. He was best known for signing 17-year-old Gretzky to a contract to play for the Indianapolis Racers of the World Hockey Association, before selling his contract to the Edmonton Oilers.",
-            "pubDate": "2026-12-26T16:28:03Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/nelson-skalbania-dead-at-88-9.7475082?cmp=rss"
           }
         ],
         "local": [
           {
+            "title": "Bob Rae urges Ottawa to take stronger stance against U.S. intervention in Cuba",
+            "desc": "OTTAWA — Bob Rae, Canada's former ambassador to the United Nations, says Prime Minister Mark Carney's government should work with allies to convince the United States to end its blockade on Cuba and refrain from military intervention.",
+            "pubDate": "2026-12-28T00:25:31Z",
+            "link": "https://www.nsnews.com/national-news/bob-rae-urges-ottawa-to-take-stronger-stance-against-us-intervention-in-cuba-13173725"
+          },
+          {
             "title": "A stampede ahead of French rapper Tiakola's concert in Cameroon kills at least 21 people",
             "desc": "YAOUNDÉ, Cameroon (AP) — A stampede in  Cameroon’s  capital, Yaoundé, ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday. It was the second show on the artist's African tour to face major issues.",
-            "pubDate": "2026-12-27T19:26:05Z",
+            "pubDate": "2026-12-28T00:05:06Z",
             "link": "https://www.nsnews.com/the-mix/a-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-kills-at-least-21-people-13173180"
           },
           {
-            "title": "Maritimes provinces bracing for more wet, windy weather and potential power outages",
-            "desc": "The Maritime provinces are bracing for more wet and windy weather after a storm knocked out power for tens of thousands of customers across the region on Christmas Day.",
-            "pubDate": "2026-12-27T19:23:23Z",
-            "link": "https://www.nsnews.com/national-business/maritimes-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173350"
+            "title": "Balance Rock, a beloved Haida Gwaii landmark, topples amid B.C. storm",
+            "desc": "SKIDEGATE — Residents of a Haida Gwaii community say an iconic rock known for its perfect balance has finally toppled amid a stormy weekend that saw strong winds whip British Columbia's coast.",
+            "pubDate": "2026-12-28T00:03:10Z",
+            "link": "https://www.nsnews.com/bc-news/balance-rock-a-beloved-haida-gwaii-landmark-topples-amid-bc-storm-13173768"
           },
           {
-            "title": "Maritimes provinces bracing for more wet, windy weather and potential power outages",
-            "desc": "The Maritime provinces are bracing for more wet and windy weather after a storm knocked out power for tens of thousands of customers across the region on Christmas Day.",
-            "pubDate": "2026-12-27T19:23:23Z",
-            "link": "https://www.nsnews.com/the-mix/maritimes-provinces-bracing-for-more-wet-windy-weather-and-potential-power-outages-13173348"
+            "title": "'You don't quit': Malhotra's meteoric rise continuing with Canada at world juniors",
+            "desc": "EDMONTON — Caleb Malhotra wasn't where he wanted to be.  The lanky centre — 16 years old at the time — was playing junior in the independent BCHL.  Malhotra had big dreams that felt a long way from being realized.",
+            "pubDate": "2026-12-27T23:13:32Z",
+            "link": "https://www.nsnews.com/national-sports/you-dont-quit-malhotras-meteoric-rise-continuing-with-canada-at-world-juniors-13173753"
           },
           {
-            "title": "A broken freezer spoiled a B.C. charity's Christmas dinner, but not its spirit",
-            "desc": "A Vancouver Island charity is crediting the kindness of its volunteers after a turkey dinner meant for nearly one thousand people was ruined due to a broken freezer.",
-            "pubDate": "2026-12-27T19:22:00Z",
-            "link": "https://www.nsnews.com/bc-news/a-broken-freezer-spoiled-a-bc-charitys-christmas-dinner-but-not-its-spirit-13173565"
+            "title": "Habs forwards Larkin, Slafkovsky out 4-6 weeks with lower-body injuries",
+            "desc": "MONTREAL — The Montreal Canadiens say Dylan Larkin and Juraj Slafkovsky will miss four-to-six weeks with lower-body injuries.",
+            "pubDate": "2026-12-27T23:08:32Z",
+            "link": "https://www.nsnews.com/national-sports/habs-forwards-larkin-slafkovsky-out-4-6-weeks-with-lower-body-injuries-13173422"
           },
           {
-            "title": "Polls close in Serbia's presidential election as students remove parts of Vucic's power structure",
-            "desc": "BELGRADE, Serbia (AP) — Polls closed in  Serbia  's early presidential  election  Sunday, a vote seen as important for Serbia’s student movement as it assumes control over the country after recently toppling  strongman Aleksandar Vucic  following 14",
-            "pubDate": "2026-12-27T19:11:06Z",
-            "link": "https://www.nsnews.com/world-news/polls-close-in-serbias-presidential-election-as-students-remove-parts-of-vucics-power-structure-13173076"
+            "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+            "desc": "WEST PALM BEACH, Fla. (AP) — A package of new export controls including tougher requirements for highly advanced computer chips leaving the country will become law on Jan.",
+            "pubDate": "2026-12-27T21:57:37Z",
+            "link": "https://www.nsnews.com/national-business/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-13173647"
           },
           {
-            "title": "Companies need stronger cybersecurity measures after string of attacks: experts",
-            "desc": "Cybersecurity experts say Canadian companies need to adopt stronger security measures faster, following an incident that affected Rogers.",
-            "pubDate": "2026-12-27T18:45:10Z",
-            "link": "https://www.nsnews.com/national-news/companies-need-stronger-cybersecurity-measures-after-string-of-attacks-experts-13173467"
+            "title": "Trump says he won’t sign chips export control bill but it can become law without him",
+            "desc": "WEST PALM BEACH, Fla. (AP) — A package of new export controls including tougher requirements for highly advanced computer chips leaving the country will become law on Jan.",
+            "pubDate": "2026-12-27T21:57:37Z",
+            "link": "https://www.nsnews.com/the-mix/trump-says-he-wont-sign-chips-export-control-bill-but-it-can-become-law-without-him-13173644"
           },
           {
-            "title": "‘Avengers: Doomsday’ fights off newcomers ‘Jumanji’ and ‘Werwulf’ at the box office",
-            "desc": "Dwayne Johnson and his  “Jumanji” crew  were no match for the superhero extravaganza  “Avengers: Doomsday”  at movie theaters over the Christmas holiday.",
-            "pubDate": "2026-12-27T18:14:07Z",
-            "link": "https://www.nsnews.com/the-mix/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office-13173493"
-          },
-          {
-            "title": "Cleanup continues across B.C. after holiday storm triggers outages and cancellations",
-            "desc": "Cleanup continues across British Columbia after a powerful windstorm and tidal flooding swept through the province this holiday weekend, triggering blackouts in several parts of the province.",
-            "pubDate": "2026-12-27T18:00:26Z",
-            "link": "https://www.nsnews.com/the-mix/cleanup-continues-across-bc-after-holiday-storm-triggers-outages-and-cancellations-13173150"
+            "title": "Walk-in cooler malfunction spoils B.C. charity's Christmas dinner, but not its spirit",
+            "desc": "On Christmas Day, volunteers in British Columbia's Comox Valley were devastated to learn the meal they had spent days preparing for people in need had spoiled overnight.",
+            "pubDate": "2026-12-27T21:56:09Z",
+            "link": "https://www.nsnews.com/bc-news/walk-in-cooler-malfunction-spoils-bc-charitys-christmas-dinner-but-not-its-spirit-13173565"
           }
         ]
       },
