@@ -2,13 +2,13 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2026-12-30T23:33:48Z",
+      "fetchedAt": "2026-12-31T06:11:56Z",
       "sections": {
         "top": [
           {
             "title": "Wallace & Gromit's Nick Park, Strictly's Shirley Ballas and F1 star Lando Norris lead New Year Honours list",
             "desc": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
-            "pubDate": "2026-12-30T22:30:05Z",
+            "pubDate": "2026-12-30T23:56:58Z",
             "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -18,60 +18,72 @@
             "link": "https://www.bbc.co.uk/news/articles/c6qxx0z7x84xo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-            "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
-            "pubDate": "2026-12-30T21:03:27Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "pubDate": "2026-12-31T05:26:06Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Watch: Ukrainians hope for respite as two-day ceasefire begins",
-            "desc": "Russia and Ukraine have traded deadly strikes before a two-day ceasefire comes into effect to mark the new year.",
-            "pubDate": "2026-12-30T18:33:47Z",
-            "link": "https://www.bbc.co.uk/news/videos/c6233085kvjpo?at_medium=RSS&at_campaign=rss"
+            "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+            "desc": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+            "pubDate": "2026-12-31T00:07:05Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-            "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-            "pubDate": "2026-12-30T16:12:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+            "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
             "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-            "pubDate": "2026-12-30T20:19:05Z",
+            "pubDate": "2026-12-31T04:15:32Z",
             "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
-            "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
-            "pubDate": "2026-12-30T16:27:31Z",
-            "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+            "title": "The dogs that survived a house of 'horror' and found loving homes",
+            "desc": "Ten of the 83 dogs rescued from a house in Tickhill reunited for a special play date in Bawtry.",
+            "pubDate": "2026-12-31T00:03:27Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6lyy4qlpq10o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-            "desc": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-            "pubDate": "2026-12-30T19:17:46Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
+            "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+            "desc": "The world's longest managed coastal path is having to be moved inland because of the forces of nature.",
+            "pubDate": "2026-12-31T00:10:50Z",
+            "link": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Watch: On the ground in Cuba after US strikes",
+            "desc": "The BBC's Will Grant has landed on the island just days after the US attacked a warehouse in the Port of Havana, claiming it was an \"attack drone\" facility.",
+            "pubDate": "2026-12-30T19:59:03Z",
+            "link": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "pubDate": "2026-12-31T05:26:06Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
             "desc": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
             "pubDate": "2026-12-30T21:03:27Z",
             "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
-            "desc": "The Cuban president strikes a defiant note two days after the US military launched an attack against a shipyard in Havana.",
-            "pubDate": "2026-12-30T16:12:12Z",
-            "link": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss"
+            "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+            "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "pubDate": "2026-12-31T01:52:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
             "desc": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
             "pubDate": "2026-12-30T18:49:24Z",
             "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
+            "desc": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
+            "pubDate": "2026-12-31T04:03:45Z",
+            "link": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
@@ -88,27 +100,15 @@
           {
             "title": "Bishop says more than 30 Christians beheaded in Mozambique",
             "desc": "The latest attacks have drawn condemnation from countries around the world.",
-            "pubDate": "2026-12-30T15:35:16Z",
+            "pubDate": "2026-12-31T01:16:09Z",
             "link": "https://www.bbc.co.uk/news/articles/cm3vvwq30vx2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
-            "desc": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
-            "pubDate": "2026-12-30T19:17:46Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "California reels from another winter storm as New Year's parade faces uncertainty",
-            "desc": "Much of southern California is on flood watch as storms are expected to dump excessive rain and bring powerful winds.",
-            "pubDate": "2026-12-30T18:09:22Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
           {
-            "title": "Storm Eric to bring New Year's Day snow to parts of England and Wales",
+            "title": "Cold health alert as Storm Eric threatens to bring snow to some parts on New Year's Day",
             "desc": "Cold weather returns to the UK with a risk of ice and snow over the next few days across Scotland and parts of England into New Year's Eve.",
-            "pubDate": "2026-12-30T20:19:05Z",
+            "pubDate": "2026-12-31T04:15:32Z",
             "link": "https://www.bbc.co.uk/weather/articles/c5744kppl7l8o?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -142,24 +142,42 @@
             "link": "https://www.bbc.co.uk/news/articles/cvzee13j5lwzo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
+            "desc": "The Scottish singer's remarkable recovery from a stroke has given her a new lease of life and big ambitions.",
+            "pubDate": "2026-12-31T06:03:37Z",
+            "link": "https://www.bbc.co.uk/news/articles/c8933pzyr930o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Mother of Henry Nowak's killer launches legal challenge ahead of deportation",
             "desc": "Kiran Kaur will have a hearing to challenge a judge's decision which prevented her seeking an appeal against her deportation.",
             "pubDate": "2026-12-30T18:35:33Z",
             "link": "https://www.bbc.co.uk/news/articles/cm2dd4wnnnpko?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Former deputy head charged with drug trafficking",
-            "desc": "Danielle Fox, 40, was charged as part of an investigation into \"serious organised crime\".",
-            "pubDate": "2026-12-30T17:16:24Z",
-            "link": "https://www.bbc.co.uk/news/articles/cwjddx581707o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
+          {
+            "title": "Trump signs legislation to ban Chinese cars from US market",
+            "desc": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+            "pubDate": "2026-12-31T05:26:06Z",
+            "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
             "desc": "Kering told media outlets the comments \"do not reflect the substance or spirit of the discussion\".",
             "pubDate": "2026-12-30T16:27:31Z",
             "link": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Rising costs and fears of blackouts: Inside the battle to keep Britain's lights on",
+            "desc": "Questions are being raised about Britain's energy security and the system's increasing cost.",
+            "pubDate": "2026-12-31T00:07:05Z",
+            "link": "https://www.bbc.co.uk/news/articles/cwz0kze7zxjmo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+            "desc": "The retailer shut down its website earlier this month after hackers gained access to its systems.",
+            "pubDate": "2026-12-31T01:52:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
@@ -184,27 +202,21 @@
             "desc": "The firm now has 10 business days of breathing room from its creditors as efforts continue to find a new owner.",
             "pubDate": "2026-12-29T16:18:28Z",
             "link": "https://www.bbc.co.uk/news/articles/cq999y8ezkxxo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "India's biggest corporate feuds that went public in 2026",
-            "desc": "Two of India's most respected conglomerates, the Tata and TVS groups, are navigating well-publicised boardroom disputes.",
-            "pubDate": "2026-12-30T01:40:10Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqdr11k4ge82o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-            "desc": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-            "pubDate": "2026-12-28T09:25:52Z",
-            "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Trump says he will not sign bill that puts tight limits on AI chip exports ",
-            "desc": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-            "pubDate": "2026-12-28T08:29:23Z",
-            "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "sport": [
+          {
+            "title": "Why Man Utd's January agenda hangs on Rashford's future",
+            "desc": "Marcus Rashford's recent form has changed the mood around him - and whether he stays at Manchester United will dictate their January strategy.",
+            "pubDate": "2026-12-31T00:08:49Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c65yy5xl4k5qo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "A sliding doors moment - so will the real Liverpool now stand up?",
+            "desc": "Tyrone Mings' red card helps Liverpool to an improbable 5-2 comeback win at Aston Villa - but concerns remain over their persistent flaws.",
+            "pubDate": "2026-12-31T00:58:09Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmp331yd7r5lo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "MBEs for Weston, Stoecker and Norris in New Year Honours",
             "desc": "Winter Olympic gold medallists Matt Weston and Tabby Stoecker plus Formula One driver Lando Norris are awarded MBEs in the New Year Honours list.",
@@ -212,14 +224,26 @@
             "link": "https://www.bbc.co.uk/sport/articles/cre33l4leyvyo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Match of the Day: Premier League highlights",
-            "desc": "All the goals from the final round of Premier League fixtures in 2026.",
-            "pubDate": "2026-12-31T00:06:04Z",
-            "link": "https://www.bbc.co.uk/iplayer/episode/m0035zxm?at_medium=RSS&at_campaign=rss"
+            "title": "Goalkeeper howler or referee being unclear - unpicking Dundee's bizarre Ibrox red card",
+            "desc": "Dundee goalkeeper Owen Goodman was sent off in bizarre circumstances at Ibrox on Wednesday, but was he a victim of miscommunication?",
+            "pubDate": "2026-12-31T00:06:24Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c8dxxnqx9d0xo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "'He's a player I love' - Arteta rules out Lewis-Skelly move",
+            "desc": "Mikel Arteta says leaving Myles Lewis-Skelly out of the Arsenal matchday squad has been \"extremely painful\" - but he is still a player he \"loves\".",
+            "pubDate": "2026-12-30T23:45:38Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cx4gg2mj93lvo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Humphries powers through and Joyce wins thriller to complete last-eight line-up",
+            "desc": "Luke Humphries maintains his bid for a second PDC World Darts Championship with a commanding victory over Jermaine Wattimena.",
+            "pubDate": "2026-12-30T23:55:49Z",
+            "link": "https://www.bbc.co.uk/sport/darts/articles/cmkggdg16922o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Liverpool score five as they fight back to beat 10-man Villa ",
-            "desc": "Liverpool fight back from 2-0 down to beat Aston Villa 5-2 at Villa Park, as Andoni Iraola's side take advantage of Tyrone Mings being sent off for Villa before half-time and secure a win that moves them back into the Premier League top four.",
+            "desc": "Liverpool come from 2-0 down to beat Aston Villa 5-2 after Tyrone Mings is  sent off in the first half.",
             "pubDate": "2026-12-30T23:10:31Z",
             "link": "https://www.bbc.co.uk/sport/football/videos/cxlyldde3g24o?at_medium=RSS&at_campaign=rss"
           },
@@ -228,56 +252,38 @@
             "desc": "Marcus Rashford scores Manchester United's fastest goal of the season to help Mauricio Pochettino's side beat Sunderland 2-0 at Old Trafford and secure back-to-back wins for the first time since May.",
             "pubDate": "2026-12-30T22:28:36Z",
             "link": "https://www.bbc.co.uk/sport/football/videos/crkgv00eq2z2o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Arsenal extend lead at the top after fighting back to beat Fulham",
-            "desc": "Arsenal come from behind to beat Fulham 2-1 at Craven Cottage to move six points clear at the top of the Premier League, as Fulham suffer a fourth successive defeat.",
-            "pubDate": "2026-12-30T22:28:49Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/c5gm3eeepypro?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Nottingham Forest fight back to snatch draw against Newcastle",
-            "desc": "Nottingham Forest come from 2-0 behind to draw with Newcastle United in a four-goal thriller at St James' Park.",
-            "pubDate": "2026-12-30T22:42:19Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1770xlyeo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Rogers scores stunner as Chelsea add to Ipswich's woes",
-            "desc": "Morgan Rogers scores the pick of the goals with a brilliant curling effort as Chelsea beat Ipswich Town 4-0 at Portman Road to leave the home side rooted to the bottom of the Premier League.",
-            "pubDate": "2026-12-30T22:36:52Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/cm0rkxx0l85no?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Brentford get back to winning ways after beating Coventry",
-            "desc": "Brentford reignite their hopes of qualifying for European football after a comfortable 3-1 win against Coventry City in the Premier League.",
-            "pubDate": "2026-12-30T22:28:43Z",
-            "link": "https://www.bbc.co.uk/sport/football/videos/ckreg111019po?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2026-12-30T23:33:49Z",
+      "fetchedAt": "2026-12-31T06:11:56Z",
       "sections": {
         "top": [
           {
-            "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+            "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
             "desc": "",
-            "pubDate": "2026-12-28T09:02:46Z",
-            "link": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss"
+            "pubDate": "2026-12-30T14:22:57Z",
+            "link": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
+          },
+          {
+            "title": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
+            "desc": "The holiday season has gotten a little bit happier for a retired Winnipeg couple who lost $26,000 to fraudulent withdrawals from their credit union savings account before Christmas.",
+            "pubDate": "2026-12-30T17:10:15Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495?cmp=rss"
+          },
+          {
+            "title": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
+            "desc": "Maxime Tremblay, 42, faced 10 charges in court and was alleged to have hit, strangled, sexually assaulted and restrained 30-year-old Raphael Desrochers by force. He was released with conditions in late November. Five weeks later, both Desrochers and Tremblay are dead, with Tremblay suspected of killing her.",
+            "pubDate": "2026-12-30T18:54:59Z",
+            "link": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544?cmp=rss"
           },
           {
             "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
             "desc": "Liberal MP Bardish Chagger has tabled a petition in the House of Commons started by a constituent in her Waterloo, Ont., riding that calls for Canada to stop aid to Ukraine. Chagger's office says the MP authorizes petitions from constituents, regardless of her personal views.",
             "pubDate": "2026-12-30T14:30:49Z",
             "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
-          },
-          {
-            "title": "Nurses sound alarm over safety risks after nurse killed at Ottawa mental health centre",
-            "desc": "",
-            "pubDate": "2026-12-30T14:22:57Z",
-            "link": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
           },
           {
             "title": "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall",
@@ -292,22 +298,16 @@
             "link": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688?cmp=rss"
           },
           {
-            "title": "Massive winter storm brings flood, blizzard conditions to California",
-            "desc": "A massive winter storm slammed California with flash flooding for a second day Wednesday, threatening to disrupt New Year's plans across the state with several more days expected of soaking rains, powerful winds and blizzard conditions in mountain areas.",
-            "pubDate": "2026-12-30T16:22:52Z",
-            "link": "https://www.cbc.ca/news/world/california-winter-storm-9.7477473?cmp=rss"
+            "title": "How U.S. sanctions and oil restrictions unravelled Cuba's economy long before dropping bombs",
+            "desc": "",
+            "pubDate": "2026-12-28T09:02:46Z",
+            "link": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss"
           },
           {
-            "title": "Intense Russian bombardment in Ukraine precedes 2nd ceasefire, prompting questions about peace",
-            "desc": "The attacks appear to follow a pattern of Moscow and Kyiv intensifying missile and drone activity before and after short ceasefires brokered by U.S. peace efforts, prompting some observers to question whether the truces really are leading the two countries any closer to lasting peace.",
-            "pubDate": "2026-12-30T15:00:58Z",
-            "link": "https://www.cbc.ca/news/world/ukraine-russia-ceasefire-bombardment-9.7477093?cmp=rss"
-          },
-          {
-            "title": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
-            "desc": "Canadian astronaut Joshua Kutryk recounted the \"tremendous heaviness\" of facing down an emergency repair job after one of two cooling pumps failed abruptly a little over a week ago. He and NASA astronaut Anil Menon were tasked with replacing it, but their first spacewalk went wrong, upping the tension.",
-            "pubDate": "2026-12-30T16:17:12Z",
-            "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515?cmp=rss"
+            "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
+            "desc": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstein sexually abused and trafficked women and girls at Zorro Ranch.",
+            "pubDate": "2026-12-30T18:22:13Z",
+            "link": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss"
           }
         ],
         "world": [
@@ -322,6 +322,18 @@
             "desc": "An oil blockade and U.S. sanctions left Cuba's towering hotels void of tourists, and the economy crumbling. Experts say there's little economic activity left to be disrupted by this week's strike on Havana, and recovery won't be possible without co-operation from Washington.",
             "pubDate": "2026-12-30T16:30:25Z",
             "link": "https://www.cbc.ca/news/business/cuba-economy-collapse-tourism-sanctions-blockade-9.7477332?cmp=rss"
+          },
+          {
+            "title": "A defining moment: How hosting 2032 Olympics, Paralympics will forever change Brisbane",
+            "desc": "Long-time sports journalist says the Summer Games could redefine the Australian city, which once felt more like a small town.",
+            "pubDate": "2026-12-30T12:08:16Z",
+            "link": "https://www.cbc.ca/sports/olympics/brisbane-2032-olympics-how-brisbane-is-preparing-9.7467849?cmp=rss"
+          },
+          {
+            "title": "Staff at Epstein's New Mexico ranch saw young women but no red flags: report",
+            "desc": "Workers at Jeffrey Epstein's ranch in New Mexico saw young women coming and going, but in depositions given as part of an investigation by the state's truth commission, they denied seeing any who appeared underage or in trouble. However, the findings outlined in a final report were clear that Epstein sexually abused and trafficked women and girls at Zorro Ranch.",
+            "pubDate": "2026-12-30T18:22:13Z",
+            "link": "https://www.cbc.ca/news/world/esptein-new-mexico-final-report-9.7477622?cmp=rss"
           },
           {
             "title": "Massive winter storm brings flood, blizzard conditions to California",
@@ -346,44 +358,26 @@
             "desc": "Russia and Ukraine ‌each exchanged 350 of ​their military personnel ​in a prisoner swap, the Russian Ministry of Defence said, after the two countries carried out deadly strikes just hours before a U.S.-backed new year ceasefire is due to take effect.",
             "pubDate": "2026-12-30T06:16:06Z",
             "link": "https://www.cbc.ca/news/world/russia-ukraine-attacks-truce-prisoner-exchange-9.7476964?cmp=rss"
-          },
-          {
-            "title": "Pope Leo says it's 'more urgent than ever' for U.S., Cuba to have serious talks following airstrikes",
-            "desc": "Urgent talks between the United States and Cuba are needed following U.S. airstrikes on the island, ‌Pope Leo said during a weekly general audience at the Vatican in Rome on Wednesday, urging both sides to avoid steps that could ​further aggravate the situation.",
-            "pubDate": "2026-12-30T06:10:14Z",
-            "link": "https://www.cbc.ca/news/world/pope-leo-cuba-u-s-airstrikes-9.7476961?cmp=rss"
-          },
-          {
-            "title": "Heads of AI companies to face U.S. Congress in February as Democrats seek regulation",
-            "desc": "Elon Musk, Sam Altman and Dario Amodei are among the CEOs of leading U.S. AI companies who will testify before Congress on Feb. 9, in an early test of how aggressively the incoming Democratic majority intends to regulate the industry.",
-            "pubDate": "2026-12-30T08:54:03Z",
-            "link": "https://www.cbc.ca/news/world/artificial-intelligence-congress-company-leaders-9.7477021?cmp=rss"
           }
         ],
         "canada": [
+          {
+            "title": "Quebec man suspected of killing ex-partner was wearing ankle monitor",
+            "desc": "Maxime Tremblay, 42, faced 10 charges in court and was alleged to have hit, strangled, sexually assaulted and restrained 30-year-old Raphael Desrochers by force. He was released with conditions in late November. Five weeks later, both Desrochers and Tremblay are dead, with Tremblay suspected of killing her.",
+            "pubDate": "2026-12-30T18:54:59Z",
+            "link": "https://www.cbc.ca/news/canada/montreal/quebec-suspected-femicide-ankle-monitor-release-9.7477544?cmp=rss"
+          },
+          {
+            "title": "Retired Winnipeg couple to be reimbursed after fraudsters took $26K from savings account before Christmas",
+            "desc": "The holiday season has gotten a little bit happier for a retired Winnipeg couple who lost $26,000 to fraudulent withdrawals from their credit union savings account before Christmas.",
+            "pubDate": "2026-12-30T17:10:15Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/winnipeg-couple-fraud-reimbursed-steinbach-credit-union-9.7477495?cmp=rss"
+          },
           {
             "title": "Nurses sound alarm over safety risks after nurse killed at Royal Ottawa Mental Health Centre",
             "desc": "Nurses and officials are expressing their condolences and calling for increased safety measures for nurses following the death of a nurse at the Royal Ottawa Mental Health Centre.",
             "pubDate": "2026-12-30T12:44:44Z",
             "link": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-medical-health-centre-deaths-nurses-9.7477259?cmp=rss"
-          },
-          {
-            "title": "Canadian found dead in Mexico remembered as intelligent, exuberant, with a passion for soccer",
-            "desc": "Jordan de Leur, a 20-year-old from Kincardine, Ont., who was found dead in Mexico on Christmas Eve, is being remembered by his community as gregarious, intelligent and exuberant, with a passion for soccer.",
-            "pubDate": "2026-12-30T14:51:43Z",
-            "link": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688?cmp=rss"
-          },
-          {
-            "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
-            "desc": "Liberal MP Bardish Chagger has tabled a petition in the House of Commons started by a constituent in her Waterloo, Ont., riding that calls for Canada to stop aid to Ukraine. Chagger's office says the MP authorizes petitions from constituents, regardless of her personal views.",
-            "pubDate": "2026-12-30T14:30:49Z",
-            "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
-          },
-          {
-            "title": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
-            "desc": "Alberta's minister responsible for gambling says the rollout of the province's regulated online gaming market has made one thing clear: more Albertans had been making unregulated bets than he expected.",
-            "pubDate": "2026-12-30T10:47:51Z",
-            "link": "https://www.cbc.ca/news/canada/edmonton/year-online-gambling-9.7477023?cmp=rss"
           },
           {
             "title": "'Where are the parents?': Doug Ford points fingers after Boxing Day fights at Toronto-area mall",
@@ -392,25 +386,49 @@
             "link": "https://www.cbc.ca/news/canada/toronto/doug-ford-ontario-boxing-day-fights-square-one-9.7477348?cmp=rss"
           },
           {
+            "title": "Petition calling for end to Canadian aid to 'corrupt' Ukraine tabled by Ontario Liberal MP",
+            "desc": "Liberal MP Bardish Chagger has tabled a petition in the House of Commons started by a constituent in her Waterloo, Ont., riding that calls for Canada to stop aid to Ukraine. Chagger's office says the MP authorizes petitions from constituents, regardless of her personal views.",
+            "pubDate": "2026-12-30T14:30:49Z",
+            "link": "https://www.cbc.ca/news/canada/kitchener-waterloo/ontario-liberal-mp-bardish-chagger-constituent-petition-end-ukraine-aid-9.7477392?cmp=rss"
+          },
+          {
+            "title": "Canadian found dead in Mexico remembered as intelligent, exuberant, with a passion for soccer",
+            "desc": "Jordan de Leur, a 20-year-old from Kincardine, Ont., who was found dead in Mexico on Christmas Eve, is being remembered by his community as gregarious, intelligent and exuberant, with a passion for soccer.",
+            "pubDate": "2026-12-30T14:51:43Z",
+            "link": "https://www.cbc.ca/news/canada/london/canadian-man-dead-three-arrested-mexico-9.7476688?cmp=rss"
+          },
+          {
+            "title": "Alberta minister surprised at scope of online gambling as regulated system rolls out",
+            "desc": "Alberta's minister responsible for gambling says the rollout of the province's regulated online gaming market has made one thing clear: more Albertans had been making unregulated bets than he expected.",
+            "pubDate": "2026-12-30T10:47:51Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/year-online-gambling-9.7477023?cmp=rss"
+          },
+          {
             "title": "Canadian astronaut Joshua Kutryk recounts high-stakes emergency repair job on ISS",
             "desc": "Canadian astronaut Joshua Kutryk recounted the \"tremendous heaviness\" of facing down an emergency repair job after one of two cooling pumps failed abruptly a little over a week ago. He and NASA astronaut Anil Menon were tasked with replacing it, but their first spacewalk went wrong, upping the tension.",
             "pubDate": "2026-12-30T16:17:12Z",
             "link": "https://www.cbc.ca/news/science/joshua-kutryk-spacewalk-cooling-pump-replacement-borrowed-time-9.7477515?cmp=rss"
-          },
-          {
-            "title": "Toronto's wait for measurable snow is now the longest on record",
-            "desc": "Toronto's lack of snow has set a new record, according to an Environment Canada meteorologist, as the city continues to see mild winter weather.",
-            "pubDate": "2026-12-30T15:58:15Z",
-            "link": "https://www.cbc.ca/news/canada/toronto/lack-of-snow-toronto-sets-new-record-9.7477468?cmp=rss"
-          },
-          {
-            "title": "1 person injured after tree falls on chairlift at Vancouver Island ski resort",
-            "desc": "One person was seriously injured on Tuesday after a tree hit a chairlift at Mount Washington Alpine Resort on Vancouver Island.",
-            "pubDate": "2026-12-30T11:40:11Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/mount-washington-ski-resort-injury-bc-chair-lift-9.7477103?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "$300K Pokémon card theft in Vancouver showcases skyrocketing demand for collectibles",
+            "desc": "Collectible store owners say a recent $300,000 theft of Pokémon cards in Vancouver is a powerful demonstration of how coveted the products have become.",
+            "pubDate": "2026-12-30T23:04:39Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/300k-pokemon-card-theft-in-vancouver-showcases-skyrocketing-demand-for-collectibles-9.7477840?cmp=rss"
+          },
+          {
+            "title": "1 dead, 2 injured after stabbing in remote northwest Vancouver Island community: police",
+            "desc": "Police say they were called out to the remote community of Kyuquot just before 12:45 a.m. PT on Wednesday, after a 911 call reported a stabbing at a home.",
+            "pubDate": "2026-12-30T19:37:19Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/kyuquot-stabbing-vancouver-island-9.7477719?cmp=rss"
+          },
+          {
+            "title": "Environment Canada ends coastal flood warnings for southern B.C.",
+            "desc": "Environment Canada has ended its yellow-level coastal flooding warnings for southern B.C., following days of stormy weather. A wind warning remains in place for western Vancouver Island, and an avalanche advisory has been extended for the area bordering B.C. and Alberta.",
+            "pubDate": "2026-12-30T19:03:07Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/coastal-flood-warnings-avalanche-wind-vancouver-island-bc-9.7477688?cmp=rss"
+          },
           {
             "title": "No new contract for B.C.'s top scientific adviser on mental health, toxic drugs",
             "desc": "The B.C. Conservative government is parting ways with its chief scientific adviser for psychiatry, toxic drugs and concurrent disorders, Dr. Daniel Vigo.",
@@ -430,84 +448,66 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/bc-baby-names-2026-9.7477577?cmp=rss"
           },
           {
+            "title": "CBC B.C.'s Make the Season Kind event has raised more than $2.9M for food banks",
+            "desc": "More than $29 million has been raised for food banks since the CBC's annual fundraiser began in 1986.",
+            "pubDate": "2026-12-04T06:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
+          },
+          {
             "title": "1 person injured after tree falls on chairlift at Vancouver Island ski resort",
             "desc": "One person was seriously injured on Tuesday after a tree hit a chairlift at Mount Washington Alpine Resort on Vancouver Island.",
             "pubDate": "2026-12-30T11:40:11Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/mount-washington-ski-resort-injury-bc-chair-lift-9.7477103?cmp=rss"
-          },
-          {
-            "title": "How residents and engineers are adapting to rising sea levels in Richmond, B.C.",
-            "desc": "Richmond sits one metre above sea level, and engineers are constantly trying to find ways to keep water at bay.This has usually been done with dikes and pumps — but some flood management experts say it isn't a long-term solution.",
-            "pubDate": "2026-12-30T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/richmond-rising-sea-levels-king-tides-9.7461746?cmp=rss"
-          },
-          {
-            "title": "B.C. brings in new controls on private institution student loans",
-            "desc": "Following alleged irregularities and misconduct in disbursements of student loans to private colleges in British Columbia, the province has announced new safeguarding measures.",
-            "pubDate": "2026-12-30T14:24:36Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/new-controls-student-loans-b-c-9.7477277?cmp=rss"
-          },
-          {
-            "title": "B.C. businesses push back against 'AI slop' with pen-and-paper ads",
-            "desc": "A marketing professor says customers are gravitating towards authenticity, as artificial intelligence is making producing perfect graphics too easy.",
-            "pubDate": "2026-12-30T14:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/pen-paper-advertising-anti-artificial-intelligence-9.7409932?cmp=rss"
-          },
-          {
-            "title": "CBC B.C.'s Make the Season Kind event has raised more than $2.4M for food banks",
-            "desc": "More than $28 million has been raised for food banks since the CBC's annual fundraiser began in 1986.",
-            "pubDate": "2026-12-04T06:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/make-the-season-kind-british-columbia-2026-9.7445756?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "B.C.'s extreme weather fuelled by both El Niño and climate change: report",
-            "desc": "A new report says climate change drove four in five studied extreme weather events in 2026, amplifying a record-breaking El Niño",
-            "pubDate": "2026-12-30T23:30:00Z",
-            "link": "https://www.nsnews.com/environment/bcs-extreme-weather-fuelled-by-both-el-nino-and-climate-change-report-13183138"
+            "title": "Armia scores the winner, Panarin gets 1,000th NHL point, Kings rally for 3-2 win over Maple Leafs",
+            "desc": "LOS ANGELES (AP) — Joel Armia scored the winning goal with 5:49 remaining in the third period, Artemi Panarin got his 1,000th career point, and the Los Angeles Kings won their fourth straight game by overcoming a two-goal deficit to beat the Toronto",
+            "pubDate": "2026-12-31T05:54:35Z",
+            "link": "https://www.nsnews.com/national-sports/armia-scores-the-winner-panarin-gets-1000th-nhl-point-kings-rally-for-3-2-win-over-maple-leafs-13183623"
           },
           {
-            "title": "Most wind and flood warnings lifted for B.C. coast, although marine alerts remain",
-            "desc": "VICTORIA — Wind and coastal flooding advisories have been lifted for most of British Columbia's south coast after days of battering, although gale and storm advisories remain up for mariners from southern Vancouver Island to the Alaska border.",
-            "pubDate": "2026-12-30T23:04:47Z",
-            "link": "https://www.nsnews.com/bc-news/most-wind-and-flood-warnings-lifted-for-bc-coast-although-marine-alerts-remain-13180914"
+            "title": "O'Connor, Gallagher set the tone as Canucks jump on Kraken early in 3-1 victory",
+            "desc": "VANCOUVER — The Vancouver Canucks scored two quick first-period goals then hung on to defeat the Seattle Kraken 3-1 Wednesday night.",
+            "pubDate": "2026-12-31T05:22:29Z",
+            "link": "https://www.nsnews.com/national-sports/oconnor-gallagher-set-the-tone-as-canucks-jump-on-kraken-early-in-3-1-victory-13183614"
           },
           {
-            "title": "Staff at Epstein’s New Mexico ranch saw young women but no red flags, report says",
-            "desc": "ALBUQUERQUE, N.M.",
-            "pubDate": "2026-12-30T22:48:43Z",
-            "link": "https://www.nsnews.com/world-news/staff-at-epsteins-new-mexico-ranch-saw-young-women-but-no-red-flags-report-says-13183087"
+            "title": "Ex-girlfriend of rapper Future files lawsuit accusing him of rape and assault",
+            "desc": "LOS ANGELES (AP) — An ex-girlfriend of rapper Future has filed a lawsuit accusing him of raping and assaulting her over several years, including when she was pregnant with his child.",
+            "pubDate": "2026-12-31T04:59:10Z",
+            "link": "https://www.nsnews.com/the-mix/ex-girlfriend-of-rapper-future-files-lawsuit-accusing-him-of-rape-and-assault-13183596"
           },
           {
-            "title": "Lightning suspend star Nikita Kucherov without pay, tell him to stay away until they can trade him",
-            "desc": "The Tampa Bay Lightning suspended star winger Nikita Kucherov without pay on Wednesday and told the reigning NHL MVP to stay away from the only NHL team he has ever played for until a trade can be arranged.",
-            "pubDate": "2026-12-30T22:48:40Z",
-            "link": "https://www.nsnews.com/national-sports/lightning-suspend-star-nikita-kucherov-without-pay-tell-him-to-stay-away-until-they-can-trade-him-13182940"
+            "title": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
+            "desc": "The New Year’s Day Rose Parade has been postponed — possibly by a day — due to a storm that is expected to bring heavy rain and  dangerous winds to Southern California , organizers announced Wednesday.",
+            "pubDate": "2026-12-31T03:39:43Z",
+            "link": "https://www.nsnews.com/the-mix/powerful-storm-forces-unprecedented-postponement-of-californias-rose-parade-13183439"
           },
           {
-            "title": "A 'Wallace & Gromit' triumph: Nick Park knighted in UK New Year honors",
-            "desc": "LONDON (AP) — The Oscar-winning creator of  “Wallace &amp; Gromit”  is being knighted for his contribution to the animation industry.",
-            "pubDate": "2026-12-30T22:32:11Z",
-            "link": "https://www.nsnews.com/the-mix/a-wallace-gromit-triumph-nick-park-knighted-in-uk-new-year-honors-13183182"
+            "title": "Brazeau, Bouchard score early power-play goals in the Oilers' 4-1 victory over the Bruins",
+            "desc": "BOSTON (AP) — Justin Brazeau and Evan Bouchard each scored on first-period power plays, Connor McDavid extended his points streak to 18 games with two assists and the Edmonton Oilers beat the Boston Bruins 4-1 on Wednesday night for their 12th win in",
+            "pubDate": "2026-12-31T03:37:23Z",
+            "link": "https://www.nsnews.com/national-sports/brazeau-bouchard-score-early-power-play-goals-in-the-oilers-4-1-victory-over-the-bruins-13183580"
           },
           {
-            "title": "Liberal MP tables constituent's petition to end aid to Ukraine, probe corruption",
-            "desc": "OTTAWA — A Liberal MP has   tabled a constituent's petition that calls on Canada to stop all financial and military support for Ukraine and to audit billions of dollars in aid over corruption claims.",
-            "pubDate": "2026-12-30T22:28:39Z",
-            "link": "https://www.nsnews.com/national-news/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption-13180840"
+            "title": "North Vancouver firefighters rescue dog tangled in branches in Lynn Creek",
+            "desc": "The dog was swimming in the creek when it got caught in some branches and could not escape, acting assistant fire chief says",
+            "pubDate": "2026-12-31T03:30:00Z",
+            "link": "https://www.nsnews.com/local-news/north-vancouver-firefighters-rescue-dog-tangled-in-branches-in-lynn-creek-13183396"
           },
           {
-            "title": "'A bright future': Swiss forward Neuenschwander not focusing on NHL draft",
-            "desc": "EDMONTON — Jonah Neuenschwander got a tap on the shoulder he wasn't expecting.  It was November 2024 and his club in Switzerland needed help dealing with a rash of injuries.  Neuenschwander, at age 15, was getting called up to the senior roster.",
-            "pubDate": "2026-12-30T22:27:30Z",
-            "link": "https://www.nsnews.com/national-sports/a-bright-future-swiss-forward-neuenschwander-not-focusing-on-nhl-draft-13183185"
+            "title": "Canada's RJ Barrett scores season-high 35 points as Raptors beat Wizards 113-100",
+            "desc": "TORONTO — RJ Barrett of Mississauga, Ont., scored a season-high 35 points to power the Toronto Raptors past the Washington Wizards 113-100 on Wednesday.",
+            "pubDate": "2026-12-31T03:18:45Z",
+            "link": "https://www.nsnews.com/national-sports/canadas-rj-barrett-scores-season-high-35-points-as-raptors-beat-wizards-113-100-13183365"
           },
           {
-            "title": "B.C. sets new conditions for student loans at private institutions to prevent fraud",
-            "desc": "VICTORIA — British Columbia's government has set out new safeguards for private post-secondary institutions in a bid to target fraud and misuse as student-loan payments resume.",
-            "pubDate": "2026-12-30T22:21:14Z",
-            "link": "https://www.nsnews.com/national-business/bc-sets-new-conditions-for-student-loans-at-private-institutions-to-prevent-fraud-13181327"
+            "title": "Editorial: The North Shore News wishes you a happy new year",
+            "desc": "In the era of AI-generated noise and trickery competing for your eyes and ears, attention and trust on local issues are treasured commodities.",
+            "pubDate": "2026-12-31T02:30:00Z",
+            "link": "https://www.nsnews.com/opinion/editorial-the-north-shore-news-wishes-you-a-happy-new-year-13178733"
           }
         ]
       },
