@@ -2,9 +2,21 @@
   "channels": {
     "uk": {
       "source": "BBC News",
-      "fetchedAt": "2027-01-01T17:21:06Z",
+      "fetchedAt": "2027-01-01T23:33:13Z",
       "sections": {
         "top": [
+          {
+            "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "desc": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+            "pubDate": "2027-01-01T23:06:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+            "pubDate": "2027-01-01T19:31:21Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Energy bills rise for millions as price cap jumps by 26%",
             "desc": "Regulator Ofgem's new price cap has now taken effect, pushing up the cost of domestic energy by 26% for those on variable tariffs in England, Scotland and Wales.",
@@ -12,65 +24,59 @@
             "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Watch: BBC reports from inside Havana shipyard targeted by US strikes",
+            "title": "Inside the Havana shipyard targeted by US strikes",
             "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
             "pubDate": "2027-01-01T17:12:38Z",
             "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "desc": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+            "pubDate": "2027-01-01T18:18:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
             "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-            "pubDate": "2027-01-01T13:10:09Z",
+            "pubDate": "2027-01-01T17:37:50Z",
             "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says",
-            "desc": "The Ukrainian military says six civilians have been killed since the 48-hour truce began on Wednesday evening.",
-            "pubDate": "2027-01-01T14:22:43Z",
+            "title": "Nigel Farage marries long-term partner Laure Ferrari",
+            "desc": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+            "pubDate": "2027-01-01T19:33:30Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
+            "desc": "Air raid alerts are sounding again in Kyiv after the 48-hour ceasefire ended.",
+            "pubDate": "2027-01-01T21:47:59Z",
             "link": "https://www.bbc.co.uk/news/articles/ckq6692g1yg4o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'Every step we take is a victory': One year on from deadly Swiss ski resort fire",
-            "desc": "As Crans-Montana remembers the 41 people killed, those left with life-changing injuries are still rebuilding their lives.",
-            "pubDate": "2027-01-01T15:21:46Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "In pictures: World rings in new year with spectacular celebrations",
-            "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
-            "pubDate": "2027-01-01T11:47:07Z",
-            "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
-            "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-            "pubDate": "2027-01-01T16:22:45Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Teen dies after car carrying seven people crashes",
-            "desc": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
-            "pubDate": "2027-01-01T12:26:53Z",
-            "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "world": [
           {
-            "title": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
-            "desc": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
-            "pubDate": "2027-01-01T10:41:37Z",
-            "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
             "title": "Kashmir villagers tell BBC they dug for avalanche survivors for days",
             "desc": "Local people were left to search for survivors on their own as mobile networks were down and roads blocked.",
-            "pubDate": "2027-01-01T13:10:09Z",
+            "pubDate": "2027-01-01T17:37:50Z",
             "link": "https://www.bbc.co.uk/news/articles/cmx22q790zl6o?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Israeli attacks kill 18 Palestinians in Gaza, medics and witnesses say",
+            "title": "Inside Havana shipyard targeted by US strikes",
+            "desc": "BBC correspondent Will Grant sees inside the destroyed Cuban military facility and naval shipyard, days after a US strike.",
+            "pubDate": "2027-01-01T17:12:38Z",
+            "link": "https://www.bbc.co.uk/news/videos/c6pww7z5782ko?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Cuba says drones targeted in US strikes were for 'defensive' use",
+            "desc": "The head of the military complex said it housed up to 30 aerial and 50 naval drones, none of which were intended for offensive use.",
+            "pubDate": "2027-01-01T18:18:02Z",
+            "link": "https://www.bbc.co.uk/news/articles/c94ggked2rzjo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
             "desc": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-            "pubDate": "2027-01-01T16:22:45Z",
+            "pubDate": "2027-01-01T22:20:53Z",
             "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
           },
           {
@@ -80,36 +86,42 @@
             "link": "https://www.bbc.co.uk/news/articles/cmy44k8v3pk1o?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "desc": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+            "pubDate": "2027-01-01T23:06:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "In pictures: World rings in new year with spectacular celebrations",
             "desc": "People around the world ushered in 2027 with a riot of colour - see some of the best pictures.",
             "pubDate": "2027-01-01T11:47:07Z",
             "link": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "'Nothing imminent' planned against Iran, Trump says after reports he was weighing strikes",
-            "desc": "President Trump accuses Iran of \"misbehaving\" after Tehran said it was \"locked and loaded\" to confront any new aggression.",
-            "pubDate": "2027-01-01T06:13:43Z",
-            "link": "https://www.bbc.co.uk/news/articles/ckeqqr4qwpv7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Trump raises US auto tariffs on Canada in trade war escalation",
-            "desc": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
-            "pubDate": "2027-01-01T04:10:27Z",
-            "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver ",
-            "desc": "Sutherland has previously denied the allegations, arguing he was acting in self-defence in the Hollywood incident.",
-            "pubDate": "2027-01-01T01:08:55Z",
-            "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss"
+            "title": "Truck explosion in New York City injures eight people",
+            "desc": "The blast, which appears to be accidental according to authorities, happened in the East Village neighbourhood at midday.",
+            "pubDate": "2027-01-01T20:38:39Z",
+            "link": "https://www.bbc.co.uk/news/articles/ck3008qlzrg3o?at_medium=RSS&at_campaign=rss"
           }
         ],
         "uk": [
+          {
+            "title": "Storm Eric brings snow and ice for parts of the UK",
+            "desc": "New ice warnings are issued and the Cheltenham New Year's Day meet is cancelled as snow, wind and rain cause disruption.",
+            "pubDate": "2027-01-01T19:31:21Z",
+            "link": "https://www.bbc.co.uk/news/articles/c9vgg7l80jjdo?at_medium=RSS&at_campaign=rss"
+          },
           {
             "title": "Energy bills rise for millions as price cap jumps by 26%",
             "desc": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
             "pubDate": "2027-01-01T10:43:50Z",
             "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+            "desc": "The move came before reports in Iran of explosions in cities across the country on Friday night.",
+            "pubDate": "2027-01-01T23:06:33Z",
+            "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
@@ -118,40 +130,28 @@
             "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss"
           },
           {
+            "title": "Nigel Farage marries long-term partner Laure Ferrari",
+            "desc": "The couple have been in a relationship for a number of years but had not previously announced their engagement.",
+            "pubDate": "2027-01-01T19:33:30Z",
+            "link": "https://www.bbc.co.uk/news/articles/c6pww7dl7ldgo?at_medium=RSS&at_campaign=rss"
+          },
+          {
             "title": "Lifelong smoking ban for under-18s starts in UK",
             "desc": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
             "pubDate": "2027-01-01T00:03:29Z",
             "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Man arrested over attempted rape of girl, 14 ",
-            "desc": "A man in his 30s is being questioned by detectives over the incident in the early hours in Stockport.",
-            "pubDate": "2027-01-01T15:33:11Z",
-            "link": "https://www.bbc.co.uk/news/articles/cqdjj9d17wnlo?at_medium=RSS&at_campaign=rss"
+            "title": "Five-year-old boy dies in parents' arms after developing sepsis",
+            "desc": "Archer Silver, from Wrexham, was diagnosed with sepsis and type 1 diabetes after having a mild fever.",
+            "pubDate": "2027-01-01T21:48:58Z",
+            "link": "https://www.bbc.co.uk/news/articles/cvwy0dr4rrwko?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Teen dies after car carrying seven people crashes",
             "desc": "Police make five arrests in connection with the crash in the early hours of New Year's Day.",
             "pubDate": "2027-01-01T12:26:53Z",
             "link": "https://www.bbc.co.uk/news/articles/cvzeeln1w4x8o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Poker player, pilot and part-time wrestler among new Traitors contestants",
-            "desc": "The 23 contestants also include a political assistant, an A&E nurse, a bus driver, a farmer and a primary school teacher.",
-            "pubDate": "2027-01-01T02:07:11Z",
-            "link": "https://www.bbc.co.uk/news/articles/cxlyyqglyr4jo?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Two arrested after man dies in Slough triple stabbing",
-            "desc": "Another man is in hospital in a serious condition, while a woman suffered injuries to an arm, police say.",
-            "pubDate": "2027-01-01T06:39:10Z",
-            "link": "https://www.bbc.co.uk/news/articles/cm4gg7g9n3v7o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "'Christmas ruined' after woman's car locked in car park",
-            "desc": "A woman was unable to visit her mother on Christmas Day after her car was trapped in a car park.",
-            "pubDate": "2027-01-01T07:26:56Z",
-            "link": "https://www.bbc.co.uk/news/articles/c9144xpyk8rjo?at_medium=RSS&at_campaign=rss"
           }
         ],
         "business": [
@@ -206,16 +206,34 @@
         ],
         "sport": [
           {
-            "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
-            "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
-            "pubDate": "2027-01-01T15:44:39Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
+            "title": "My family received death threats - Calvert-Lewin",
+            "desc": "Leeds United striker Dominic Calvert-Lewin says that his family received death threats when he left Everton in 2025.",
+            "pubDate": "2027-01-01T23:00:55Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/crgqq3ny2q4no?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Superb Smith dismantles Anderson to book Joyce semi-final",
-            "desc": "Ross Smith produces a superb display to beat Gary Anderson and make his first World Darts Championship semi-final, where he will face Ryan Joyce.",
-            "pubDate": "2027-01-01T16:12:40Z",
+            "title": "Littler to face Humphries in huge semi-final clash",
+            "desc": "Luke Littler beats Rob Cross to set-up huge semi-final with Luke Humphries at the World Darts Championship, with Ross Smith facing Ryan Joyce in the other tie.",
+            "pubDate": "2027-01-01T22:49:28Z",
             "link": "https://www.bbc.co.uk/sport/darts/articles/cqdjj9g7pgg3o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Leeds beat struggling Everton to jump into top four",
+            "desc": "Dominic Calvert-Lewin scores against his former side as Leeds United cruise past struggling Everton to go fourth in the Premier League and pile more pressure on David Moyes.",
+            "pubDate": "2027-01-01T22:39:12Z",
+            "link": "https://www.bbc.co.uk/sport/football/videos/cwkggnxm5n25o?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Key man Rice is Arsenal's 'thermostat', says Arteta",
+            "desc": "Arsenal manager Mikel Arteta says midfielder Declan Rice is the \"thermostat\" of the team.",
+            "pubDate": "2027-01-01T23:17:56Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cm200xdy25yzo?at_medium=RSS&at_campaign=rss"
+          },
+          {
+            "title": "Brazilian striker Sales, 24, dies after suffering head injury in training",
+            "desc": "Brazilian striker Arthur Sales dies at the age of 24 after suffering a serious head injury during a training session last month.",
+            "pubDate": "2027-01-01T19:08:26Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cwm223yggr3no?at_medium=RSS&at_campaign=rss"
           },
           {
             "title": "Patterson-White can handle decider - Atkinson",
@@ -224,66 +242,42 @@
             "link": "https://www.bbc.co.uk/sport/cricket/articles/cqz00drllv9ro?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "We discussed following legends - Maresca on Moyes chat",
-            "desc": "Manchester City manager Enzo Maresca says he spoke to Everton counterpart David Moyes about the challenge of succeeding a club legend , admitting it is \"very difficult to do better\" than predecessor Pep Guardiola.",
-            "pubDate": "2027-01-01T12:50:54Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/c6r77zny7jd7o?at_medium=RSS&at_campaign=rss"
+            "title": "Man Utd's Quansah interest dismissed - Saturday's gossip",
+            "desc": "England defender Jarell Quansah is on Manchester United's radar, Rayan Ait-Nouri is set to leave Manchester City and Harvey Elliott could move to Hull.",
+            "pubDate": "2027-01-01T20:17:58Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/cmy88dpn8g7po?at_medium=RSS&at_campaign=rss"
           },
           {
-            "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-            "desc": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-            "pubDate": "2027-01-01T16:52:59Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Eyeing top six & facing relegation at same time - the Premiership paradox",
-            "desc": "New year, new hope and dreams, but the same enjoyably chaotic Scottish Premiership.",
-            "pubDate": "2027-01-01T16:52:59Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cmwyy7wlzd25o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "The surprise contenders in Europe's top leagues",
-            "desc": "Lazio, Paris FC, Bayer Leverkusen and Sevilla are hunting titles or Champions League places, but some would say they are overperformers. Will they keep it going into 2027?",
-            "pubDate": "2027-01-01T09:50:10Z",
-            "link": "https://www.bbc.co.uk/sport/football/articles/cw200zp08yl3o?at_medium=RSS&at_campaign=rss"
-          },
-          {
-            "title": "Is this really a 'weak ATP era'?",
-            "desc": "Going into the 2027 season, the quality of the ATP top 10 and Alexander Zverev's status as world number one remains under question - so is this a weak era?",
-            "pubDate": "2027-01-01T09:41:17Z",
-            "link": "https://www.bbc.co.uk/sport/tennis/articles/c6rmym3djmvpo?at_medium=RSS&at_campaign=rss"
+            "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
+            "desc": "Manchester United boss Mauricio Pochettino praises Harry Maguire and Luke Shaw, but says contract talks are not a priority at the moment.",
+            "pubDate": "2027-01-01T15:44:39Z",
+            "link": "https://www.bbc.co.uk/sport/football/articles/c6geenzn487zo?at_medium=RSS&at_campaign=rss"
           }
         ]
       }
     },
     "ca": {
       "source": "CBC News",
-      "fetchedAt": "2027-01-01T17:21:07Z",
+      "fetchedAt": "2027-01-01T23:33:14Z",
       "sections": {
         "top": [
           {
-            "title": "Canada reviewing new U.S. tariff hikes, will not hesitate to act if implemented, Carney says",
+            "title": "U.S. launches fresh attack on Iran, Trump says",
+            "desc": "U.S. President Donald Trump said Friday that Washington has launched new attacks on Iran.",
+            "pubDate": "2027-01-01T18:08:00Z",
+            "link": "https://www.cbc.ca/news/world/explosions-reported-iran-tehran-mashhad-9.7479076?cmp=rss"
+          },
+          {
+            "title": "Counting on Democrats to save Canada from Trump's tariffs? One trade lawyer calls it 'pure fantasy'",
             "desc": "",
             "pubDate": "2025-10-10T06:26:20Z",
-            "link": "https://www.cbc.ca/news/world/white-house-plans-tariffs-hike-on-canadian-automobiles-parts-to-35-9.7478575?cmp=rss"
+            "link": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss"
           },
           {
-            "title": "There's a good chance you'll fail at your New Year's resolutions. Here's what to do if that happens",
-            "desc": "",
-            "pubDate": "2027-01-01T09:13:35Z",
-            "link": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971?cmp=rss"
-          },
-          {
-            "title": "B.C. premier says he supports expanding the use of involuntary care",
-            "desc": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
-            "pubDate": "2027-01-01T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss"
-          },
-          {
-            "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
-            "desc": "",
-            "pubDate": "2026-12-28T09:02:46Z",
-            "link": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss"
+            "title": "Baby zebra on the loose near Hamilton has been found, police say",
+            "desc": "A four-month-old zebra that was on the loose in the Hamilton area has been found and returned to the facility it escaped from, police said Friday.",
+            "pubDate": "2027-01-01T12:22:40Z",
+            "link": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954?cmp=rss"
           },
           {
             "title": "New year, new tax measures: What to expect in 2027",
@@ -292,25 +286,43 @@
             "link": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125?cmp=rss"
           },
           {
-            "title": "Going method: Stars dazzle by dressing the part on the red carpet",
-            "desc": "Method dressing for movie premieres, where stars channel a film's vibes or themes in their outfits, was everywhere this past year. Here's a peek of some standout moments.",
-            "pubDate": "2027-01-01T04:00:00Z",
-            "link": "https://www.cbc.ca/news/entertainment/2026-method-fashion-9.7461517?cmp=rss"
+            "title": "Kiefer Sutherland charged with 3 misdemeanours in assault case involving ride-share driver",
+            "desc": "A Los Angeles prosecutor has charged Canadian actor Kiefer Sutherland with three misdemeanour offences, one each for criminal threats, battery and assault likely to produce great bodily injury, related to an alleged incident dating back to January 2026.",
+            "pubDate": "2027-01-01T14:58:27Z",
+            "link": "https://www.cbc.ca/news/entertainment/kiefer-sutherland-assault-charges-9.7478999?cmp=rss"
           },
           {
-            "title": "Ottawa mental health centre to expand use of metal detectors, security screening following nurse's fatal stabbing",
-            "desc": "The Royal Ottawa Mental Health Centre is expanding its use of metal detectors and security screening, days after a nurse was fatally stabbed inside.",
-            "pubDate": "2027-01-01T09:54:35Z",
-            "link": "https://www.cbc.ca/news/canada/ottawa/royal-ottawa-announces-new-security-measures-following-nurse-s-fatal-stabbing-9.7478823?cmp=rss"
+            "title": "LeBlanc calls U.S. tariff hikes 'not helpful,' with talks expected to continue over weekend",
+            "desc": "Minister for Canada-U.S. Trade Dominic LeBlanc made the remarks in an interview with CBC Power & Politics host David Cochrane, following U.S. President Donald Trump's announcement that he intends to raise tariffs on Canadian passenger vehicles from 25 to 35 per cent at an undetermined date and extend that charge to auto parts, further escalating a trade war that has roiled Canadian industry for the last two years.",
+            "pubDate": "2027-01-01T12:37:31Z",
+            "link": "https://www.cbc.ca/news/politics/leblanc-trump-tariff-hikes-not-helpful-9.7478911?cmp=rss"
           },
           {
-            "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-            "desc": "Russian attacks across Ukraine killed six people and wounded 15 after the start of a  U.S.-brokered ceasefire to mark the New Year's holiday, Ukraine's General Staff said Friday.",
-            "pubDate": "2027-01-01T10:45:47Z",
-            "link": "https://www.cbc.ca/news/world/russia-ukraine-war-new-years-day-ceasefire-9.7478906?cmp=rss"
+            "title": "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008",
+            "desc": "The United Kingdom's forever ban on tobacco sales to anyone born on or after Jan. 1, 2009, took effect today. Some British teens are welcoming it and encouraging other countries to follow suit, but raise question about whether it could lead to issues including an unregulated black market.",
+            "pubDate": "2027-01-01T13:40:33Z",
+            "link": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935?cmp=rss"
+          },
+          {
+            "title": "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
+            "desc": "A Manitoba family was overwhelmed with joy after an unexpected gift from Santa Claws — a surprise phone call from a local animal rescue saying their cat who went missing nearly three years ago had been found.",
+            "pubDate": "2027-01-01T13:30:46Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933?cmp=rss"
           }
         ],
         "world": [
+          {
+            "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes",
+            "desc": "House and Senate majorities plan to repeal duties on furniture, dairy and other goods next week. But some of his Canadian trade war's most punishing measures may be out of their legislative reach.",
+            "pubDate": "2027-01-01T16:35:00Z",
+            "link": "https://www.cbc.ca/news/world/democrats-combat-tariffs-congress-9.7479037?cmp=rss"
+          },
+          {
+            "title": "What London teens think of the U.K.'s ban on tobacco sales to those born after 2008",
+            "desc": "The United Kingdom's forever ban on tobacco sales to anyone born on or after Jan. 1, 2009, took effect today. Some British teens are welcoming it and encouraging other countries to follow suit, but raise question about whether it could lead to issues including an unregulated black market.",
+            "pubDate": "2027-01-01T13:40:33Z",
+            "link": "https://www.cbc.ca/news/world/uk-tobacco-ban-what-teens-think-9.7478935?cmp=rss"
+          },
           {
             "title": "Why Trump can't use the Venezuela model for regime change in Cuba",
             "desc": "U.S. President Donald Trump will face significant obstacles if he believes he can impose a new U.S.-friendly regime on to Cuba in much the same way he installed new leadership in Venezuela, some experts warn.",
@@ -318,8 +330,8 @@
             "link": "https://www.cbc.ca/news/world/cuba-venezuela-change-trump-9.7477921?cmp=rss"
           },
           {
-            "title": "7 members of same family among 18 killed in Israeli strikes across Gaza: health officials",
-            "desc": "Israeli strikes in Gaza killed at least 18 people on New Year's Day, Palestinian officials said, the highest single-day death toll since Israeli Prime Minister Gadi Eisenkot took office more than three weeks ago.",
+            "title": "7 members of same family among 20 killed in Israeli strikes across Gaza: health officials",
+            "desc": "Israeli strikes in Gaza killed at least 20 people on Friday, Palestinian officials said, the highest single-day death toll in the devastated territory since Gadi Eisenkot replaced Benjamin Netanyahu as Israeli prime minister more than three weeks ago.",
             "pubDate": "2027-01-01T05:54:22Z",
             "link": "https://www.cbc.ca/news/world/israeli-strikes-gaza-january-1-9.7478867?cmp=rss"
           },
@@ -346,26 +358,32 @@
             "desc": "Canadian astronaut Joshua Kutryk is entering the new year with a new challenge: shaving his beard aboard the International Space Station.",
             "pubDate": "2027-01-01T11:24:39Z",
             "link": "https://www.cbc.ca/news/canada/edmonton/cda-space-kutryk-9.7478903?cmp=rss"
-          },
-          {
-            "title": "New Year starts in California with more drenching rains and blizzard conditions in mountains",
-            "desc": "Another powerful winter storm battered California on New Year's Day with downpours that flooded streets and caused mudslides across southern areas, while more blinding snow fell in the mountains.",
-            "pubDate": "2027-01-01T04:49:22Z",
-            "link": "https://www.cbc.ca/news/world/storms-california-tornado-9.7478860?cmp=rss"
-          },
-          {
-            "title": "California court rejects Gov. Gavin Newsom's bid to commute every death sentence in the state",
-            "desc": "The California Supreme Court on Thursday rejected Gov. Gavin Newsom's request to commute hundreds of prisoners' death sentences to life in prison without the possibility of parole.",
-            "pubDate": "2026-12-31T22:26:50Z",
-            "link": "https://www.cbc.ca/news/world/newsom-death-sentences-court-rejects-9.7478834?cmp=rss"
           }
         ],
         "canada": [
           {
-            "title": "New Year's resolutions: What to do if you fail to achieve your 2027 goals",
-            "desc": "Making resolutions is common at New Year's given it's seen as a time for fresh beginnings. The bad news is, based on research, there's a good chance of failing at achieving those goals. So what do you do if you fail, stumble or falter? CBC News spoke to experts on self-control, goal setting and resilience to get their thoughts on how to recover.",
-            "pubDate": "2027-01-01T04:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971?cmp=rss"
+            "title": "Manitoba family gets purrfect Christmas present as cat missing for nearly 3 years returns home for holidays",
+            "desc": "A Manitoba family was overwhelmed with joy after an unexpected gift from Santa Claws — a surprise phone call from a local animal rescue saying their cat who went missing nearly three years ago had been found.",
+            "pubDate": "2027-01-01T13:30:46Z",
+            "link": "https://www.cbc.ca/news/canada/manitoba/missing-cat-la-broquerie-9.7478933?cmp=rss"
+          },
+          {
+            "title": "'Small explosion' injures 2 firefighters at Black's Harbour fireworks show, says chief",
+            "desc": "Two firefighters who were helping set off fireworks during the New Year's Eve fireworks show in Black’s Harbour, N.B., have been treated and released from hospital.",
+            "pubDate": "2027-01-01T14:17:13Z",
+            "link": "https://www.cbc.ca/news/canada/new-brunswick/firefighters-injured-fireworks-display-blacks-harbour-9.7478980?cmp=rss"
+          },
+          {
+            "title": "Baby zebra on the loose near Hamilton has been found, police say",
+            "desc": "A four-month-old zebra that was on the loose in the Hamilton area has been found and returned to the facility it escaped from, police said Friday.",
+            "pubDate": "2027-01-01T12:22:40Z",
+            "link": "https://www.cbc.ca/news/canada/hamilton/zebra-on-the-loose-new-year-s-day-flamborough-9.7478954?cmp=rss"
+          },
+          {
+            "title": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
+            "desc": "Dozens of signed NHL jerseys and other sports memorabilia have been stolen from a car dealership in Kelowna, B.C.",
+            "pubDate": "2027-01-01T13:39:41Z",
+            "link": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988?cmp=rss"
           },
           {
             "title": "New year, new tax measures: What to expect in 2027",
@@ -374,54 +392,36 @@
             "link": "https://www.cbc.ca/news/politics/tax-changes-new-2027-9.7467125?cmp=rss"
           },
           {
+            "title": "Suspect in northern Alberta shootings arrested in Edmonton following RCMP manhunt",
+            "desc": "A northern Alberta shooting suspect who was the subject of a days-long manhunt which spanned communities across the province was arrested Thursday in Edmonton’s inner city.",
+            "pubDate": "2027-01-01T10:58:58Z",
+            "link": "https://www.cbc.ca/news/canada/edmonton/alta-manhunt-9.7478887?cmp=rss"
+          },
+          {
+            "title": "New Year's resolutions: What to do if you fail to achieve your 2027 goals",
+            "desc": "Making resolutions is common at New Year's given it's seen as a time for fresh beginnings. The bad news is, based on research, there's a good chance of failing at achieving those goals. So what do you do if you fail, stumble or falter? CBC News spoke to experts on self-control, goal setting and resilience to get their thoughts on how to recover.",
+            "pubDate": "2027-01-01T04:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/new-year-s-resolutions-failures-9.7477971?cmp=rss"
+          },
+          {
             "title": "Technology minister says Alberta government 'moving at speed' to strengthen security after cyberattack",
             "desc": "Alberta’s technology minister says his department is working to enhance and improve its security systems following a cyberattack earlier this month.",
             "pubDate": "2026-12-31T18:41:11Z",
             "link": "https://www.cbc.ca/news/canada/edmonton/alberta-technology-minister-cybersecurity-breach-9.7478655?cmp=rss"
-          },
-          {
-            "title": "Content creators are shaping the Canadian political conversation. Are guardrails needed?",
-            "desc": "Influencers and social media content creators are playing a growing role in Canadian politics as governments and political parties see them as a way to reach Canadians who don't rely on traditional media sources for their news. However, experts say their role is rising faster than rules to guide them.",
-            "pubDate": "2026-12-31T04:00:00Z",
-            "link": "https://www.cbc.ca/news/politics/canadian-politics-influencers-content-creators-9.7469765?cmp=rss"
-          },
-          {
-            "title": "Heavily redacted reports leave activities, results of Manitoba's U.S. trade office unclear",
-            "desc": "The province of Manitoba has refused to divulge information about the activities of its U.S. trade office, releasing heavily redacted documents in response to a retired reporter's freedom of information request.",
-            "pubDate": "2026-12-31T13:36:17Z",
-            "link": "https://www.cbc.ca/news/canada/manitoba/trade-office-reports-redacted-freedom-of-information-9.7478167?cmp=rss"
-          },
-          {
-            "title": "Unsafe ice conditions prompt warnings in parts of northern Ontario",
-            "desc": "Warmer temperatures this winter are creating dangerous conditions on lakes, ponds and waterways in parts of northern Ontario, prompting warnings from fire officials and police to stay off the ice.",
-            "pubDate": "2026-12-31T05:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/sudbury/ice-conditions-northern-ontario-9.7477516?cmp=rss"
-          },
-          {
-            "title": "Musicians push plane after brake ices up during northern Ontario stopover",
-            "desc": "An Indigenous Elvis impersonator, a hip-hop artist from south Miami and a handful of other passengers on a charter plane got to know each other with the ultimate ice-breaker.",
-            "pubDate": "2026-12-31T11:46:49Z",
-            "link": "https://www.cbc.ca/news/canada/manitoba/frozen-brake-airplane-northern-ontario-9.7477961?cmp=rss"
-          },
-          {
-            "title": "Some of our most-read original stories of 2026",
-            "desc": "The reporting that resonated most with our readers this year included stories on the way tariffs transfer wealth, the debate driving Alberta politics and deep dives into mysteries old and new.",
-            "pubDate": "2026-12-31T04:00:07Z",
-            "link": "https://www.cbc.ca/news/canada/cbc-news-fifth-estate-most-read-stories-of-2026-9.7434785?cmp=rss"
           }
         ],
         "bc": [
+          {
+            "title": "B.C. premier says he supports expanding the use of involuntary care",
+            "desc": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
+            "pubDate": "2027-01-01T08:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss"
+          },
           {
             "title": "2 babies born exactly at midnight on New Year's Day 2027, B.C. gov't says",
             "desc": "The B.C. government says two babies were born exactly at midnight on New Year's Day, as the province welcomes its first babies of 2027.",
             "pubDate": "2027-01-01T11:46:21Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/british-columbia-new-years-babies-9.7478931?cmp=rss"
-          },
-          {
-            "title": "'Scientifically not a good idea,' says researcher whose work informed B.C.'s daylight-time decision",
-            "desc": "Scientists who study sleep are warning B.C.'s decision to adopt permanent daylight time will disrupt sleep patterns and have a negative effect on overall health, especially for children, for whom adequate sleep is critical for brain development.",
-            "pubDate": "2027-01-01T11:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/bc-daylight-saving-health-concerns-9.7114947?cmp=rss"
           },
           {
             "title": "B.C. starts cashing in on new oil and gas royalty regime",
@@ -430,10 +430,10 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/oil-gas-royalty-regime-british-columbia-9.7469792?cmp=rss"
           },
           {
-            "title": "B.C. premier says he supports expanding the use of involuntary care",
-            "desc": "Premier Lorne Doerkson says one of his priorities for the year ahead is making improvements to B.C.'s mental health and addictions system. Doerkson says it's an especially urgent need for people living in rural and remote parts of the province.",
-            "pubDate": "2027-01-01T08:00:00Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/b-c-premier-says-he-supports-expanding-the-use-of-involuntary-care-9.7472048?cmp=rss"
+            "title": "A swordfish was found on Haida Gwaii. Will more follow?",
+            "desc": "A University of British Columbia researcher says the finding is unusual but no longer unexpected due to warming waters worldwide, including in Canada.",
+            "pubDate": "2027-01-01T14:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/british-columbia/swordfish-captain-quinn-haida-gwaii-9.7368033?cmp=rss"
           },
           {
             "title": "'Shoulder to shoulder': Tumbler Ridge Men's Shed offers coffee and camaraderie",
@@ -442,72 +442,72 @@
             "link": "https://www.cbc.ca/news/canada/british-columbia/tumbler-ridge-mens-shed-seeking-support-9.7453540?cmp=rss"
           },
           {
+            "title": "57 Signed NHL jerseys, replica Stanley Cup stolen from B.C. car dealership: RCMP",
+            "desc": "Dozens of signed NHL jerseys and other sports memorabilia have been stolen from a car dealership in Kelowna, B.C.",
+            "pubDate": "2027-01-01T13:39:41Z",
+            "link": "https://www.cbc.ca/sports/hockey/nhl/signed-nhl-jerseys-stolen-from-car-dealership-9.7478988?cmp=rss"
+          },
+          {
+            "title": "'Scientifically not a good idea,' says researcher whose work informed B.C.'s daylight-time decision",
+            "desc": "Scientists who study sleep are warning B.C.'s decision to adopt permanent daylight time will disrupt sleep patterns and have a negative effect on overall health, especially for children, for whom adequate sleep is critical for brain development.",
+            "pubDate": "2027-01-01T11:00:00Z",
+            "link": "https://www.cbc.ca/news/canada/bc-daylight-saving-health-concerns-9.7114947?cmp=rss"
+          },
+          {
             "title": "What's going to cost more for British Columbians in 2027",
             "desc": "From food and utilities to rent, transit and ferries, here’s what British Columbians can expect to pay more for in the new year.",
             "pubDate": "2027-01-01T06:00:00Z",
             "link": "https://www.cbc.ca/news/canada/british-columbia/what-will-cost-more-in-2027-9.7458596?cmp=rss"
-          },
-          {
-            "title": "Kelowna, B.C., supervised drug consumption site's exemption to federal drug laws not renewed",
-            "desc": "In a statement, Health Canada said it determined that the Interior Health Authority hadn't sufficiently addressed public safety concerns surrounding the Outreach Urban Health site in downtown Kelowna, B.C.",
-            "pubDate": "2026-12-31T20:28:15Z",
-            "link": "https://www.cbc.ca/news/canada/british-columbia/kelowna-outeach-urban-health-supervised-drug-consumption-site-9.7478785?cmp=rss"
-          },
-          {
-            "title": "Celebrate New Year's Eve with CBC | Cross-Canada Countdown Live!",
-            "desc": "Our live cross-Canada New Year's Eve 2027 countdown special is hosted by CBC News chief correspondent Adrienne Arsenault and award-winning recording artist Jann Arden in Toronto, and CBC's Ian Hanomansing and comedian Andrew Phung in Edmonton.",
-            "pubDate": "2026-12-31T19:55:00Z",
-            "link": "https://www.cbc.ca/player/play/9.7467988?cmp=rss"
           }
         ],
         "local": [
           {
-            "title": "Alexis Sanchez, CF Montréal mutually agree to terminate contract, ending brief tenure",
-            "desc": "MONTREAL — Alexis Sanchez’s time at CF Montréal is already over.",
-            "pubDate": "2027-01-01T16:06:24Z",
-            "link": "https://www.nsnews.com/national-sports/alexis-sanchez-cf-montreal-mutually-agree-to-terminate-contract-ending-brief-tenure-13186976"
+            "title": "Manitoba Workers Compensation Board hit by cyberattack, personal information exposed",
+            "desc": "WINNIPEG — The Workers Compensation Board of Manitoba says it was the victim of a cyberattack and that personal information has been breached.",
+            "pubDate": "2027-01-01T23:19:27Z",
+            "link": "https://www.nsnews.com/national-news/manitoba-workers-compensation-board-hit-by-cyberattack-personal-information-exposed-13187591"
           },
           {
-            "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-            "desc": "WASHINGTON (AP) — United States intelligence agencies on Friday told Congress that Cuba has been developing drones since at least 2023 and with more urgency over the past year to protect against potential U.S. military action.",
-            "pubDate": "2027-01-01T15:56:36Z",
-            "link": "https://www.nsnews.com/world-news/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike-13186937"
+            "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+            "desc": "CAIRO (AP) — Iranian state media reported explosions across the nation, including the capital, Tehran, early Saturday, as tensions between the U.S. and Iran have ratcheted up.",
+            "pubDate": "2027-01-01T23:02:37Z",
+            "link": "https://www.nsnews.com/world-news/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up-13187566"
           },
           {
-            "title": "How will El Niño impact Metro Vancouver weather in January and February 2027?",
-            "desc": "To snow more or not to snow, that is the question.",
-            "pubDate": "2027-01-01T13:15:00Z",
-            "link": "https://www.nsnews.com/highlights/vancouver-weather-el-nino-january-february-2027-13185305"
+            "title": "Calgary Flames sign AHL winger Alex Gallant to one-year contract",
+            "desc": "CALGARY — The Calgary Flames have signed forward Alex Gallant to a one-year, two-way contract.  The 34-year-old from Summerside, P.E.I., has two goals and 33 penalty minutes for the AHL's Calgary Wranglers.",
+            "pubDate": "2027-01-01T22:53:15Z",
+            "link": "https://www.nsnews.com/national-sports/calgary-flames-sign-ahl-winger-alex-gallant-to-one-year-contract-13187567"
           },
           {
-            "title": "Canadians in several cities set to kick off new year with icy swim",
-            "desc": "Hundreds of Canadians across the country are expected to kick off the new year today with an icy swim — though some in less than polar conditions.  Groups in Halifax, Vancouver, Toronto and Oakville, Ont.",
-            "pubDate": "2027-01-01T11:00:06Z",
-            "link": "https://www.nsnews.com/national-news/canadians-in-several-cities-set-to-kick-off-new-year-with-icy-swim-13186794"
+            "title": "Steven Stamkos scores shootout winner as Predators defeat Panthers 4-3",
+            "desc": "NASHVILLE, Tenn. (AP) — Steven Stamkos scored in the fifth round of the shootout to lead the Nashville Predators to a 4-3 victory over the Florida Panthers on Friday.",
+            "pubDate": "2027-01-01T22:35:02Z",
+            "link": "https://www.nsnews.com/national-sports/steven-stamkos-scores-shootout-winner-as-predators-defeat-panthers-4-3-13187568"
           },
           {
-            "title": "Canadians in several cities set to kick off new year with icy swim",
-            "desc": "Hundreds of Canadians across the country are expected to kick off the new year today with an icy swim — though some in less than polar conditions.  Groups in Halifax, Vancouver, Toronto and Oakville, Ont.",
-            "pubDate": "2027-01-01T11:00:06Z",
-            "link": "https://www.nsnews.com/the-mix/canadians-in-several-cities-set-to-kick-off-new-year-with-icy-swim-13186788"
+            "title": "Rose Bowl postponed until Saturday due to major rainstorm in Southern California",
+            "desc": "PASADENA, Calif. (AP) — The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday because of the  powerful rainstorm raging across Southern California .",
+            "pubDate": "2027-01-01T22:05:25Z",
+            "link": "https://www.nsnews.com/national-sports/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california-13187209"
           },
           {
-            "title": "'Duck and hide': Canada could be pulled into Washington's power struggle in 2027",
-            "desc": "WASHINGTON — A political power struggle between a lame duck president still looking to project force and a Democrat-controlled Congress determined to keep him in check is set to unfold this year in Washington — and Canada could be dragged into the fr",
-            "pubDate": "2027-01-01T11:00:04Z",
-            "link": "https://www.nsnews.com/national-news/duck-and-hide-canada-could-be-pulled-into-washingtons-power-struggle-in-2027-13186795"
+            "title": "Rose Bowl postponed until Saturday due to major rainstorm in Southern California",
+            "desc": "PASADENA, Calif. (AP) — The Rose Bowl Game has been postponed for the first time, with organizers moving the game from Friday to Saturday because of the  powerful rainstorm raging across Southern California .",
+            "pubDate": "2027-01-01T22:05:25Z",
+            "link": "https://www.nsnews.com/world-news/rose-bowl-postponed-until-saturday-due-to-major-rainstorm-in-southern-california-13187208"
           },
           {
-            "title": "'Duck and hide': Canada could be pulled into Washington's power struggle in 2027",
-            "desc": "WASHINGTON — A political power struggle between a lame duck president still looking to project force and a Democrat-controlled Congress determined to keep him in check is set to unfold this year in Washington — and Canada could be dragged into the fr",
-            "pubDate": "2027-01-01T11:00:04Z",
-            "link": "https://www.nsnews.com/the-mix/duck-and-hide-canada-could-be-pulled-into-washingtons-power-struggle-in-2027-13186789"
+            "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
+            "desc": "OTTAWA — The voice of Canada's auto parts industry says the White House's plan to increase tariffs on Canadian passenger vehicles and core parts to 35 per cent has \"no upside\" for the United States.",
+            "pubDate": "2027-01-01T21:36:08Z",
+            "link": "https://www.nsnews.com/national-news/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187110"
           },
           {
-            "title": "'Duck and hide': Canada could be pulled into Washington's power struggle in 2027",
-            "desc": "WASHINGTON — A political power struggle between a lame duck president still looking to project force and a Democrat-controlled Congress determined to keep him in check is set to unfold this year in Washington — and Canada could be dragged into the fr",
-            "pubDate": "2027-01-01T11:00:04Z",
-            "link": "https://www.nsnews.com/national-business/duck-and-hide-canada-could-be-pulled-into-washingtons-power-struggle-in-2027-13186790"
+            "title": "Trump threat to boost auto tariffs on Canada has 'no upside' for United States: Volpe",
+            "desc": "OTTAWA — The voice of Canada's auto parts industry says the White House's plan to increase tariffs on Canadian passenger vehicles and core parts to 35 per cent has \"no upside\" for the United States.",
+            "pubDate": "2027-01-01T21:36:08Z",
+            "link": "https://www.nsnews.com/national-business/trump-threat-to-boost-auto-tariffs-on-canada-has-no-upside-for-united-states-volpe-13187099"
           }
         ]
       },
